@@ -1,194 +1,200 @@
 {
-  "generated_at": "2026-12-02T18:14:28.337809+08:00",
-  "total_titles_processed": 313,
+  "generated_at": "2026-12-03T14:46:52.807134+08:00",
+  "total_titles_processed": 315,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "特朗普",
-      "match_count": 6,
-      "titles": [
-        {
-          "title": "特朗普：美国不再寻求与伊朗达成协议",
-          "url": "https://original.ifeng.com/c/8yWU60k13JY",
-          "source": "凤凰网",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "舒默连任美国参议院民主党领袖，特朗普称赞其“实至名归”",
-          "url": "https://news.ifeng.com/c/8yWYkvo3LpK",
-          "source": "凤凰网",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "特朗普：美国已无意与伊朗达成协议以结束冲突",
-          "url": "https://wallstreetcn.com/articles/3787136",
-          "source": "华尔街见闻",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "特朗普称土耳其将放弃俄S-400，以换取美F-35",
-          "url": "https://news.ifeng.com/c/8yWMki7xZeT",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "特朗普再谈黄仁勋回归：我避免了一场市场崩盘！",
-          "url": "https://www.cls.cn/detail/2550349",
-          "source": "财联社热门",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "黄仁勋结束 12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？",
-          "url": "https://www.zhihu.com/question/2111444233164953561",
-          "source": "知乎",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        }
-      ]
-    },
-    {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
+      "match_count": 7,
       "titles": [
-        {
-          "title": "DeepSeek为什么坚持国产化",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96",
-          "source": "bilibili 热搜",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？",
-          "url": "https://www.zhihu.com/question/2111232289988244549",
-          "source": "知乎",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
-        },
         {
           "title": "DeepSeek披露，昇腾950DT推理性能约为B200四成",
           "url": "https://wallstreetcn.com/articles/3787164",
           "source": "华尔街见闻",
           "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
+          "url": "https://wallstreetcn.com/articles/3787173",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
+          "url": "https://wallstreetcn.com/articles/3787189",
+          "source": "华尔街见闻",
+          "ranks": [
             9
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
+        },
+        {
+          "title": "券商晨会精华：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
+          "url": "https://www.cls.cn/detail/2551355",
+          "source": "财联社热门",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "DeepSeek开源昇腾推理代码 国产算力明年或“挑大梁” 产能瓶颈成决胜关键|深度",
+          "url": "https://www.cls.cn/detail/2551431",
+          "source": "财联社热门",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "DeepSeek为什么坚持国产化",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96",
+          "source": "bilibili 热搜",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
         },
         {
           "title": "吧友被DeepSeek封禁100年",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
           "source": "贴吧",
           "ranks": [
-            23
+            25
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
-          "title": "伊朗议会副议长：美国正寻求扩大对伊朗的封锁。我们必须不惜一切代价打破封锁。",
-          "url": "https://flash.jin10.com/detail/20261202175705383800",
-          "source": "金十数据",
+          "title": "伊朗军方首次集中展示击落的多款美以无人机残骸",
+          "url": "https://original.ifeng.com/c/8yXxuU2p51o",
+          "source": "凤凰网",
           "ranks": [
-            4
+            7
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         },
         {
-          "title": "伊朗股市今日收盘创下历史性涨幅",
-          "url": "https://flash.jin10.com/detail/20261202175209066800",
-          "source": "金十数据",
+          "title": "摩萨德局长：没有美国点头，不应单独打击伊朗",
+          "url": "https://news.ifeng.com/c/8yY06XKmGZ1",
+          "source": "凤凰网",
           "ranks": [
-            9
+            8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         },
         {
-          "title": "伊拉克国家安全顾问：我们已告知伊朗，伊拉克国家的未来属于伊拉克，而不属于各派别和武装团体。如果形势所迫，政府将对伊朗武装反对派动用武力。",
-          "url": "https://flash.jin10.com/detail/20261202174453138800",
+          "title": "一批原油要换手多次才能出海！伊朗袭击迫使霍尔木兹运输链条重构",
+          "url": "https://flash.jin10.com/detail/20261203141551238800",
           "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "美国国务卿称目前无需重启对伊朗打击",
+          "url": "https://wallstreetcn.com/livenews/3209811",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34607038",
+          "source": "澎湃新闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        },
+        {
+          "title": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%。此前OpenAI、Anthropic等八大科技巨头联合声明称“超级智能正在动摇现有密码学，全网防御必须立刻重构”。",
+          "url": "https://wallstreetcn.com/livenews/3209819",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时46分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "谷歌发布Gemini 4 Live",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83Gemini%204%20Live",
+          "source": "bilibili 热搜",
           "ranks": [
             20
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         }
       ]
     },
     {
-      "keyword_group": "美债",
-      "match_count": 2,
+      "keyword_group": "金价",
+      "match_count": 1,
       "titles": [
         {
-          "title": "英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨",
-          "url": "https://wallstreetcn.com/articles/3787069",
+          "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
+          "url": "https://wallstreetcn.com/articles/3787163",
           "source": "华尔街见闻",
           "ranks": [
-            3
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
-        },
-        {
-          "title": "美联储加息预期全面引爆！10年期美债收益率重新升破5%",
-          "url": "https://www.cls.cn/detail/2550251",
-          "source": "财联社热门",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         }
       ]
     },
@@ -197,15 +203,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "美股盘前，科技股多数走低，英伟达跌超2%，Anthropic跌近3%，美光科技跌超2.8%，闪迪跌超5%。迈威尔科技跌超8%，此前公布2027财年Q4指引低于分析师最高预期。",
-          "url": "https://wallstreetcn.com/livenews/3209248",
-          "source": "华尔街见闻-快讯",
+          "title": "【早报】美股AI概念股，集体回落；黄仁勋最新发声；原油、黄金，双双走强；富时罗素中国指数系列调整，涉及兆易创新、天孚通信等",
+          "url": "https://www.cls.cn/detail/2551346",
+          "source": "财联社热门",
           "ranks": [
-            16
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "18时14分"
+          "time_info": "14时46分"
         }
       ]
     }
