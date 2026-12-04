@@ -1,256 +1,149 @@
 {
-  "generated_at": "2026-12-03T20:10:04.877750+08:00",
-  "total_titles_processed": 553,
+  "generated_at": "2026-12-04T16:14:27.012584+08:00",
+  "total_titles_processed": 313,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 7,
+      "keyword_group": "特朗普",
+      "match_count": 10,
       "titles": [
         {
-          "title": "DeepSeek披露，昇腾950DT推理性能约为B200四成",
-          "url": "https://wallstreetcn.com/articles/3787164",
+          "title": "特朗普激烈抨击拷问黄仁勋的议员，施压国会停止调查",
+          "url": "https://news.ifeng.com/c/8yZgzkK0x87",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "16时14分"
+        },
+        {
+          "title": "特朗普隔空声援“黄仁勋听证会”：若无违规，就赶紧让他回去工作！",
+          "url": "https://www.cls.cn/detail/2552787",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "16时14分"
+        },
+        {
+          "title": "特朗普对比中美基建速度：中国4年建11座，美国40年建了1座",
+          "url": "https://news.ifeng.com/c/8yZqsw86Sfo",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "16时14分"
+        },
+        {
+          "title": "首度公开听证！黄仁勋“再战”国会，会后特朗普“态度松动”，Warren提出“拆分英伟达”",
+          "url": "https://wallstreetcn.com/articles/3787316",
           "source": "华尔街见闻",
           "ranks": [
             5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "吧友被DeepSeek封禁100年",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
-          "source": "贴吧",
+          "title": "黄仁勋出席美国参议院听证会 特朗普要求美联储降低利率 | 环球市场",
+          "url": "https://www.cls.cn/detail/2552572",
+          "source": "财联社热门",
           "ranks": [
-            25,
-            28
+            5
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时46分 ~ 20时10分]"
+          "appearance_count": 1,
+          "time_info": "16时14分"
         },
         {
-          "title": "DeepSeek推理验证昇腾950DT：低并发性能逼近竞品，高并发仍有差距",
-          "url": "https://wallstreetcn.com/articles/3787173",
-          "source": "华尔街见闻",
+          "title": "特朗普：中国4年建11座 美国40年1座",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B8%AD%E5%9B%BD4%E5%B9%B4%E5%BB%BA11%E5%BA%A7+%E7%BE%8E%E5%9B%BD40%E5%B9%B41%E5%BA%A7",
+          "source": "百度热搜",
           "ranks": [
             6
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "首位破解iPhone的那个黑客：梁文锋这样的人，会是这个时代的英雄",
-          "url": "https://wallstreetcn.com/articles/3787189",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时46分"
-        },
-        {
-          "title": "券商晨会精华：DeepSeek昇腾推理进入规模化应用 关注国产推理算力及配套软件生态",
-          "url": "https://www.cls.cn/detail/2551355",
-          "source": "财联社热门",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时46分"
-        },
-        {
-          "title": "DeepSeek开源昇腾推理代码 国产算力明年或“挑大梁” 产能瓶颈成决胜关键|深度",
-          "url": "https://www.cls.cn/detail/2551431",
-          "source": "财联社热门",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时46分"
-        },
-        {
-          "title": "DeepSeek为什么坚持国产化",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96",
+          "title": "黄仁勋否认特朗普通过交易助其复职",
+          "url": "https://search.bilibili.com/all?keyword=%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%A6%E8%AE%A4%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%9A%E8%BF%87%E4%BA%A4%E6%98%93%E5%8A%A9%E5%85%B6%E5%A4%8D%E8%81%8C",
           "source": "bilibili 热搜",
           "ranks": [
-            16
+            6
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "伊朗首次集中展示美以无人机残骸，释放何种信号？",
-          "url": "https://original.ifeng.com/c/8yYXCaRF2TE",
-          "source": "凤凰网",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
+          "time_info": "16时14分"
         },
         {
-          "title": "伊朗军方首次集中展示击落的多款美以无人机残骸",
-          "url": "https://original.ifeng.com/c/8yXxuU2p51o",
-          "source": "凤凰网",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时46分"
-        },
-        {
-          "title": "摩萨德局长：没有美国点头，不应单独打击伊朗",
-          "url": "https://news.ifeng.com/c/8yY06XKmGZ1",
-          "source": "凤凰网",
+          "title": "特朗普非农前夕再催美联储降息 炮轰FED患有“通胀焦虑”",
+          "url": "https://www.cls.cn/detail/2552595",
+          "source": "财联社热门",
           "ranks": [
             8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "一批原油要换手多次才能出海！伊朗袭击迫使霍尔木兹运输链条重构",
-          "url": "https://flash.jin10.com/detail/20261203141551238800",
-          "source": "金十数据",
+          "title": "特朗普称打算撤换防长的报道不实",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34618678",
+          "source": "澎湃新闻",
           "ranks": [
-            10
+            18
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "美国国务卿称目前无需重启对伊朗打击",
-          "url": "https://wallstreetcn.com/livenews/3209811",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时46分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
-          "url": "https://wallstreetcn.com/articles/3787163",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时46分 ~ 20时10分]"
-        },
-        {
-          "title": "金价或跌至3000美元",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%88%96%E8%B7%8C%E8%87%B33000%E7%BE%8E%E5%85%83%23&t=31&band_rank=16&Refer=top",
-          "source": "微博",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
-        },
-        {
-          "title": "油价金价银价全涨了",
-          "url": "https://www.douyin.com/hot/2777433",
-          "source": "抖音",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
-        },
-        {
-          "title": "金价卡住了",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E5%8D%A1%E4%BD%8F%E4%BA%86%23&t=31&band_rank=28&Refer=top",
-          "source": "微博",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "怎么看亚马逊、 Anthropic 、苹果、谷歌、微软、 OpenAI 呼吁迁移到 NIST 后量子密码标准？",
-          "url": "https://www.zhihu.com/question/2111808670300364928",
-          "source": "知乎",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
-        },
-        {
-          "title": "谷歌发布Gemini 4 Live",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%8F%91%E5%B8%83Gemini%204%20Live",
-          "source": "bilibili 热搜",
+          "title": "特朗普签署基建提速法案",
+          "url": "https://www.toutiao.com/trending/7715236663018127899/",
+          "source": "今日头条",
           "ranks": [
             20
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         }
       ]
     },
     {
-      "keyword_group": "Tibo chatgpt openai",
+      "keyword_group": "DeepSeek 梁文锋",
       "match_count": 2,
       "titles": [
         {
-          "title": "AI破解加密传言反转，但OpenAI模型仅用五小时完成高难度网攻测试",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34607038",
-          "source": "澎湃新闻",
+          "title": "券商晨会精华：DeepSeek+昇腾引领，国模配国芯加速",
+          "url": "https://www.cls.cn/detail/2552589",
+          "source": "财联社热门",
           "ranks": [
-            10
+            12
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "A股量子科技概念异动拉升，科大国创、吉大正元午后涨停，神州信息此前封板，国盾量子、东方中科涨超5%。此前OpenAI、Anthropic等八大科技巨头联合声明称“超级智能正在动摇现有密码学，全网防御必须立刻重构”。",
-          "url": "https://wallstreetcn.com/livenews/3209819",
-          "source": "华尔街见闻-快讯",
+          "title": "梁文锋身价近1.1万亿",
+          "url": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%96%87%E9%94%8B%E8%BA%AB%E4%BB%B7%E8%BF%911.1%E4%B8%87%E4%BA%BF&t=31&band_rank=16&Refer=top",
+          "source": "微博",
           "ranks": [
-            19
+            16
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         }
       ]
     },
@@ -259,54 +152,77 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "【早报】美股AI概念股，集体回落；黄仁勋最新发声；原油、黄金，双双走强；富时罗素中国指数系列调整，涉及兆易创新、天孚通信等",
-          "url": "https://www.cls.cn/detail/2551346",
+          "title": "【早报】深夜爆发，美股光通信、存储板块全线大涨；特朗普：美联储应该降低利率；原油大跌，黄金走强",
+          "url": "https://www.cls.cn/detail/2552577",
           "source": "财联社热门",
           "ranks": [
             1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时46分"
+          "time_info": "16时14分"
         },
         {
-          "title": "美股股指期货跌幅扩大，纳指期货、标普500指数期货均跌超1%。",
-          "url": "https://wallstreetcn.com/livenews/3210044",
-          "source": "华尔街见闻-快讯",
+          "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
+          "url": "https://www.cls.cn/detail/2552678",
+          "source": "财联社热门",
           "ranks": [
-            2
+            6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时10分"
+          "time_info": "16时14分"
         }
       ]
     },
     {
-      "keyword_group": "特朗普",
-      "match_count": 2,
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 1,
       "titles": [
         {
-          "title": "特朗普索赔100亿美元案：BBC上诉失败",
-          "url": "https://news.ifeng.com/c/8yYiQ1UHZAM",
-          "source": "凤凰网",
+          "title": "受OpenAI业绩影响，法国和比荷卢地区人工智能相关半导体及电气类股票下跌3.7%至6.2%。",
+          "url": "https://flash.jin10.com/detail/20261204160841001800",
+          "source": "金十数据",
           "ranks": [
-            7
+            13
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时09分 ~ 20时10分]"
-        },
-        {
-          "title": "特朗普索赔100亿美元案：BBC上诉失败",
-          "url": "https://wallstreetcn.com/livenews/3210010",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
           "appearance_count": 1,
-          "time_info": "20时10分"
+          "time_info": "16时14分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "现货黄金价格强势拉升，站上3760美元",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34618507",
+          "source": "澎湃新闻",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "16时14分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美众院民主党领袖：应立即结束对伊朗行动，撤换防长",
+          "url": "https://news.ifeng.com/c/8ya8b5dLAyM",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "16时14分"
         }
       ]
     }
