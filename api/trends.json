@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-05T08:21:33.624910+08:00",
-  "total_titles_processed": 456,
+  "generated_at": "2026-12-05T16:37:38.396658+08:00",
+  "total_titles_processed": 705,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 10,
+      "match_count": 15,
       "titles": [
         {
           "title": "今夜非农悬念拉满！华尔街预期降温，特朗普却暗示数据将“前所未见”",
@@ -31,13 +31,35 @@
           "time_info": "[01时32分 ~ 08时21分]"
         },
         {
+          "title": "特朗普称“有权撤回支持”，黄仁勋再次离职概率飙升",
+          "url": "https://news.ifeng.com/c/8ybOXOg39Tg",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "黄仁勋谈特朗普：只要他来电，我随时听候差遣",
+          "url": "https://news.ifeng.com/c/8ybgS3vaNXI",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
           "title": "美国总统特朗普谈及中期选举，称：人们对共和党感到愤怒，而不是针对我。",
           "url": "https://wallstreetcn.com/livenews/3210922",
           "source": "华尔街见闻-快讯",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
         },
@@ -59,9 +81,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
+        },
+        {
+          "title": "如何看待特朗普称「中国在过去 4 年里建成了 11 座核电站，而美国在 40 年里才建成了一座」？",
+          "url": "https://www.zhihu.com/question/2112199853606434033",
+          "source": "知乎",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
         },
         {
           "title": "美国总统特朗普：可能黄仁勋就应该遭到国会议员们的苛刻对待。",
@@ -70,7 +103,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
         },
@@ -93,7 +126,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
         },
@@ -109,6 +142,17 @@
           "time_info": "01时32分"
         },
         {
+          "title": "特朗普证实一架F16坠毁",
+          "url": "https://news.ifeng.com/c/8ybJ9tdGXuw",
+          "source": "凤凰网",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
           "title": "特朗普盟友与SPAC掌门人同步收缩近20亿美元IPO计划",
           "url": "https://wallstreetcn.com/livenews/3210796",
           "source": "华尔街见闻-快讯",
@@ -118,117 +162,23 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "01时32分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 9,
-      "titles": [
-        {
-          "title": "美股下周迈入23小时交易时代 亚洲投资者将迎来哪些变化？",
-          "url": "https://www.cls.cn/detail/2553320",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时32分 ~ 08时21分]"
         },
         {
-          "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
-          "url": "https://www.cls.cn/detail/2552678",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
-        },
-        {
-          "title": "美股三大指数收跌 英伟达大幅下挫",
-          "url": "https://www.toutiao.com/trending/7715590867746033190/",
+          "title": "特朗普宣布新任白宫新闻秘书",
+          "url": "https://www.toutiao.com/trending/7715674154247356955/",
           "source": "今日头条",
           "ranks": [
-            2
+            22
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "美股收盘：纳指跌超2% 英伟达跌近8%",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25",
-          "source": "百度热搜",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低",
-          "url": "https://www.cls.cn/detail/2553719",
-          "source": "财联社热门",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "纳指ETF收跌超2.6%，与新兴市场ETF领跌美股大类资产类ETF",
-          "url": "https://wallstreetcn.com/livenews/3210914",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件",
-          "url": "https://www.cls.cn/detail/2553727",
-          "source": "财联社热门",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "周五（12月4日），美股行业ETF多数收跌，半导体ETF跌6.05%，全球科技股指数ETF、科技行业ETF至多跌3.82%，网络股指数ETF跌0.7%，医疗业ETF涨1.57%。 标普500指数的11个板块中，信息技术/科技板块跌3.84%——成分股高意公司Coherent跌9.53%、甲骨文跌9.44%跌幅第二大，电信板块跌1.32%，可选消费板块跌1.09%。",
-          "url": "https://wallstreetcn.com/livenews/3210912",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "ModExus Solutions股价在美股盘后飙升60%，消息面上据称三星即将以150亿美元将其收购。",
-          "url": "https://flash.jin10.com/detail/20261205051730008800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
+          "time_info": "16时37分"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 5,
+      "match_count": 14,
       "titles": [
         {
           "title": "美众院民主党领袖：应立即结束对伊朗行动，撤换防长",
@@ -248,9 +198,31 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
+        },
+        {
+          "title": "伊朗议员：应打破战争、停火与谈判的恶性循环",
+          "url": "https://flash.jin10.com/detail/20261205155051671800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "伊朗称俘获一艘美军无人艇",
+          "url": "https://wallstreetcn.com/livenews/3210993",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
         },
         {
           "title": "据伊朗学生通讯社：伊朗与阿曼外长在德黑兰举行会晤和会谈。",
@@ -264,6 +236,39 @@
           "time_info": "01时32分"
         },
         {
+          "title": "据伊朗国家媒体：伊朗革命卫队海军称其夜间俘获了一艘美国无人艇。",
+          "url": "https://flash.jin10.com/detail/20261205153456420800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇",
+          "url": "https://flash.jin10.com/detail/20261205152813635800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队称扣押一艘美军无人舰艇",
+          "url": "https://wallstreetcn.com/livenews/3210985",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
           "title": "伊朗外长：伊朗将根据自身利益决定是否接受斡旋",
           "url": "https://flash.jin10.com/detail/20261205005240773800",
           "source": "金十数据",
@@ -275,15 +280,300 @@
           "time_info": "01时32分"
         },
         {
+          "title": "伊朗称美军F-16战机发生“误击”事件",
+          "url": "https://wallstreetcn.com/livenews/3210983",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "伊朗称击落美军F-16战机",
+          "url": "https://wallstreetcn.com/livenews/3210980",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
           "title": "美军称又摧毁伊朗一艘布雷无人艇",
           "url": "https://www.toutiao.com/trending/7715545915897446921/",
           "source": "今日头条",
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
+        },
+        {
+          "title": "伊朗媒体Fars News：伊朗革命卫队海军扣押一艘属于美军的无人舰艇。",
+          "url": "https://flash.jin10.com/detail/20261205151756385800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "伊朗总统说伊朗从未离开过谈判桌",
+          "url": "https://wallstreetcn.com/livenews/3210976",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 9,
+      "titles": [
+        {
+          "title": "美股下周迈入23小时交易时代 亚洲投资者将迎来哪些变化？",
+          "url": "https://www.cls.cn/detail/2553320",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 16时37分]"
+        },
+        {
+          "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
+          "url": "https://www.cls.cn/detail/2552678",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
+        },
+        {
+          "title": "美股三大指数收跌 英伟达大幅下挫",
+          "url": "https://www.toutiao.com/trending/7715590867746033190/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        },
+        {
+          "title": "【早报】美股三大指数集体收跌，金银大涨；英伟达确认推迟提交季度10-Q文件",
+          "url": "https://www.cls.cn/detail/2553727",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时21分 ~ 16时37分]"
+        },
+        {
+          "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低",
+          "url": "https://www.cls.cn/detail/2553719",
+          "source": "财联社热门",
+          "ranks": [
+            7,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时21分 ~ 16时37分]"
+        },
+        {
+          "title": "美股收盘：纳指跌超2% 英伟达跌近8%",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25",
+          "source": "百度热搜",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        },
+        {
+          "title": "纳指ETF收跌超2.6%，与新兴市场ETF领跌美股大类资产类ETF",
+          "url": "https://wallstreetcn.com/livenews/3210914",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        },
+        {
+          "title": "周五（12月4日），美股行业ETF多数收跌，半导体ETF跌6.05%，全球科技股指数ETF、科技行业ETF至多跌3.82%，网络股指数ETF跌0.7%，医疗业ETF涨1.57%。 标普500指数的11个板块中，信息技术/科技板块跌3.84%——成分股高意公司Coherent跌9.53%、甲骨文跌9.44%跌幅第二大，电信板块跌1.32%，可选消费板块跌1.09%。",
+          "url": "https://wallstreetcn.com/livenews/3210912",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        },
+        {
+          "title": "ModExus Solutions股价在美股盘后飙升60%，消息面上据称三星即将以150亿美元将其收购。",
+          "url": "https://flash.jin10.com/detail/20261205051730008800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 6,
+      "titles": [
+        {
+          "title": "Gemini：我们确信椭圆曲线密码体系并未被攻破。",
+          "url": "https://wallstreetcn.com/livenews/3210812",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
+        },
+        {
+          "title": "谷歌突然宣布淘汰 P-256 CA 证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？",
+          "url": "https://www.zhihu.com/question/2112199119024427845",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "Gemini：我们确信，椭圆曲线密码学尚未被攻破。",
+          "url": "https://flash.jin10.com/detail/20261205011228014800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
+        },
+        {
+          "title": "英伟达、谷歌轮番祭出生物模型：AI制药浪潮正盛 湿实验仍是硬门槛",
+          "url": "https://www.cls.cn/detail/2553335",
+          "source": "财联社热门",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "如何看待谷歌 Antigravity（Gemini 开发平台）开始支持中国香港、中国澳门地区？",
+          "url": "https://www.zhihu.com/question/2111929392238806207",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "谷歌将停止信任使用P‑256 的CA密钥，加速后量子迁移",
+          "url": "https://wallstreetcn.com/livenews/3210973",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "P=BQP已证实、P-256被攻破？“惊天爆料”引爆币圈大屠杀，OpenAI紧急否认，究竟发生什么？",
+          "url": "https://wallstreetcn.com/articles/3787425",
+          "source": "华尔街见闻",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+          "url": "https://wallstreetcn.com/articles/3787342",
+          "source": "华尔街见闻",
+          "ranks": [
+            9,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时32分 ~ 08时21分]"
+        },
+        {
+          "title": "怎么看 OpenAI 业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？",
+          "url": "https://www.zhihu.com/question/2112231007864803989",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时21分"
+        },
+        {
+          "title": "如何评价 OpenAI 公开最新成果，宣称否定四维光滑庞加莱猜想？",
+          "url": "https://www.zhihu.com/question/2112495874643342726",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
+        {
+          "title": "OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。（彭博法律BLAW）",
+          "url": "https://wallstreetcn.com/livenews/3210791",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
         }
       ]
     },
@@ -296,11 +586,12 @@
           "url": "https://wallstreetcn.com/articles/3787395",
           "source": "华尔街见闻",
           "ranks": [
-            2
+            2,
+            3
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时32分 ~ 08时21分]"
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 16时37分]"
         },
         {
           "title": "非农远逊预期，美债收益率下行，美股科技大跌，英伟达重挫8%，量子计算回撤",
@@ -331,66 +622,27 @@
           "ranks": [
             10
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
-          "url": "https://wallstreetcn.com/articles/3787342",
-          "source": "华尔街见闻",
-          "ranks": [
-            9,
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时32分 ~ 08时21分]"
-        },
-        {
-          "title": "怎么看 OpenAI 业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？",
-          "url": "https://www.zhihu.com/question/2112231007864803989",
-          "source": "知乎",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
-        },
-        {
-          "title": "OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。（彭博法律BLAW）",
-          "url": "https://wallstreetcn.com/livenews/3210791",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            22
-          ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "01时32分"
+          "time_info": "08时21分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
           "url": "https://www.zhihu.com/question/2112152076054688842",
           "source": "知乎",
           "ranks": [
-            2
+            2,
+            1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时21分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时21分 ~ 16时37分]"
         },
         {
           "title": "DeepSeek联手华为硬气",
@@ -402,41 +654,35 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "01时32分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "Gemini：我们确信椭圆曲线密码体系并未被攻破。",
-          "url": "https://wallstreetcn.com/livenews/3210812",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
         },
         {
-          "title": "Gemini：我们确信，椭圆曲线密码学尚未被攻破。",
-          "url": "https://flash.jin10.com/detail/20261205011228014800",
-          "source": "金十数据",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "url": "https://wallstreetcn.com/livenews/3210979",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            8
+            23
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时32分"
+          "time_info": "16时37分"
         }
       ]
     },
     {
       "keyword_group": "金价",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
+        {
+          "title": "AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场",
+          "url": "https://www.cls.cn/detail/2553728",
+          "source": "财联社热门",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "16时37分"
+        },
         {
           "title": "国际金价在非农日涨超1.5%，现货白银本周涨超5.7%",
           "url": "https://wallstreetcn.com/livenews/3210899",
@@ -444,7 +690,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时21分"
         }
