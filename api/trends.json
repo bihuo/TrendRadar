@@ -1,139 +1,23 @@
 {
-  "generated_at": "2026-12-07T11:54:34.379891+08:00",
-  "total_titles_processed": 553,
+  "generated_at": "2026-12-07T22:26:56.636342+08:00",
+  "total_titles_processed": 802,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "特朗普",
-      "match_count": 11,
-      "titles": [
-        {
-          "title": "华人厨师遇害，特朗普发声谈纽约犯罪问题",
-          "url": "https://original.ifeng.com/c/8yedq5g6IHC",
-          "source": "凤凰网",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
-          "url": "https://flash.jin10.com/detail/20261207055030429800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "特朗普回应华人厨师被殴打后身亡",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
-          "source": "微博",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "特朗普回应华人厨师被殴身亡",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1",
-          "source": "百度热搜",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "普京拒绝特朗普：不去！",
-          "url": "https://news.ifeng.com/c/8yecDoEfAzk",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦",
-          "url": "https://news.ifeng.com/c/8yefoFBJMQ3",
-          "source": "凤凰网",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "美国五角大楼首席发言人帕内尔透露，五角大楼将不再使用“友军误击”这一表述。相关停用安排此前已征询过特朗普的意见。",
-          "url": "https://flash.jin10.com/detail/20261207045057618800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。 现在，美国50%的需求将就在本土得到满足。",
-          "url": "https://wallstreetcn.com/livenews/3211105",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "据华尔街日报：美国中央情报局局长称，尽管美国总统特朗普抱有希望，但俄罗斯总统普京目前并不希望在乌克兰实现和平。",
-          "url": "https://flash.jin10.com/detail/20261207041433187800",
-          "source": "金十数据",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "CIA局长警告：普京决心打完整个冬季！泽连斯基敦促特朗普对俄施压",
-          "url": "https://flash.jin10.com/detail/20261207111743279800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
-          "title": "舒默宣布2028年退出政坛！誓言最后两年全力对抗特朗普",
-          "url": "https://flash.jin10.com/detail/20261207111255001800",
-          "source": "金十数据",
-          "ranks": [
-            28
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美股",
-      "match_count": 9,
+      "match_count": 17,
       "titles": [
+        {
+          "title": "今天，美股开始“23小时交易”",
+          "url": "https://wallstreetcn.com/articles/3787459",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时54分 ~ 22时26分]"
+        },
         {
           "title": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
           "url": "https://www.cls.cn/detail/2554220",
@@ -141,7 +25,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         },
@@ -152,20 +36,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         },
         {
-          "title": "今天，美股开始“23小时交易”",
-          "url": "https://wallstreetcn.com/articles/3787459",
-          "source": "华尔街见闻",
+          "title": "周一美股盘前你需要了解的全球要闻",
+          "url": "https://wallstreetcn.com/livenews/3211571",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            3
+            4
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "11时54分"
+          "time_info": "22时26分"
         },
         {
           "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
@@ -203,6 +87,28 @@
           "time_info": "06时10分"
         },
         {
+          "title": "美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？",
+          "url": "https://www.zhihu.com/question/2113199512382615940",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "美股三大股指期货延续跌势，纳斯达克100指数期货跌幅达1.3%，标普500指数期货下跌0.5%。",
+          "url": "https://flash.jin10.com/detail/20261207215234699800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
           "title": "美股将进入23小时交易时代",
           "url": "https://wallstreetcn.com/livenews/3211114",
           "source": "华尔街见闻-快讯",
@@ -214,13 +120,57 @@
           "time_info": "06时10分"
         },
         {
+          "title": "美股23小时交易，对A股影响几何？",
+          "url": "https://wallstreetcn.com/articles/3787465",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "CoreWeave美股盘前跌幅收窄至3.2%，Jane Street向CoreWeave追加投资30亿美元",
+          "url": "https://wallstreetcn.com/livenews/3211566",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "英伟达危机叠加美联储决议将近，美股盘前存储芯片股普跌，量子计算股走高，油涨金跌",
+          "url": "https://wallstreetcn.com/articles/3787480",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "CoreWeave美股盘前跌超10%，公司拟发行700万股股票和9300万份预融资认股权证",
+          "url": "https://wallstreetcn.com/livenews/3211565",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
           "title": "美股延长交易时间，亚洲股市定价影响力或受挑战",
           "url": "https://flash.jin10.com/detail/20261207111730152800",
           "source": "金十数据",
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         },
@@ -231,7 +181,202 @@
           "ranks": [
             26
           ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "特斯拉美股盘前下挫，跌超11%；SpaceX盘前拉升，涨超2%，报道称，特斯拉已终止与SpaceX有关两家公司合并的谈判。",
+          "url": "https://wallstreetcn.com/livenews/3211538",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
           "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "特朗普",
+      "match_count": 16,
+      "titles": [
+        {
+          "title": "华人厨师遇害，特朗普发声谈纽约犯罪问题",
+          "url": "https://original.ifeng.com/c/8yedq5g6IHC",
+          "source": "凤凰网",
+          "ranks": [
+            1,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时54分 ~ 22时26分]"
+        },
+        {
+          "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
+          "url": "https://flash.jin10.com/detail/20261207055030429800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "华人厨师在纽约地铁遇袭身亡后，特朗普喊话称可帮助纽约摆脱犯罪，释放了什么信号？这是在避重就轻吗？",
+          "url": "https://www.zhihu.com/question/2113205883715055769",
+          "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "特朗普回应华人厨师被殴打后身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+          "source": "微博",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦",
+          "url": "https://news.ifeng.com/c/8yefoFBJMQ3",
+          "source": "凤凰网",
+          "ranks": [
+            7,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时54分 ~ 22时26分]"
+        },
+        {
+          "title": "特朗普回应华人厨师被殴身亡",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1",
+          "source": "百度热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "普京拒绝特朗普：不去！",
+          "url": "https://news.ifeng.com/c/8yecDoEfAzk",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "美国五角大楼首席发言人帕内尔透露，五角大楼将不再使用“友军误击”这一表述。相关停用安排此前已征询过特朗普的意见。",
+          "url": "https://flash.jin10.com/detail/20261207045057618800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "特朗普批准为遇害华人厨师家属发签证",
+          "url": "https://www.toutiao.com/trending/7716427435402645042/",
+          "source": "今日头条",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "纽约市长称特朗普批准为梁杰财家属发放签证，众筹善款已超460万美元",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34644867",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。 现在，美国50%的需求将就在本土得到满足。",
+          "url": "https://wallstreetcn.com/livenews/3211105",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "据华尔街日报：美国中央情报局局长称，尽管美国总统特朗普抱有希望，但俄罗斯总统普京目前并不希望在乌克兰实现和平。",
+          "url": "https://flash.jin10.com/detail/20261207041433187800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "特朗普批准为遇害华人厨师家属发签证",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E6%89%B9%E5%87%86%E4%B8%BA%E9%81%87%E5%AE%B3%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E5%AE%B6%E5%B1%9E%E5%8F%91%E7%AD%BE%E8%AF%81%23&t=31&band_rank=19&Refer=top",
+          "source": "微博",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "特朗普回应华人厨师被殴身亡",
+          "url": "https://www.douyin.com/hot/2785415",
+          "source": "抖音",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
+          "title": "CIA局长警告：普京决心打完整个冬季！泽连斯基敦促特朗普对俄施压",
+          "url": "https://flash.jin10.com/detail/20261207111743279800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "舒默宣布2028年退出政坛！誓言最后两年全力对抗特朗普",
+          "url": "https://flash.jin10.com/detail/20261207111255001800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         }
@@ -336,6 +481,18 @@
           "time_info": "06时10分"
         },
         {
+          "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
+          "url": "https://wallstreetcn.com/articles/3787463",
+          "source": "华尔街见闻",
+          "ranks": [
+            9,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时54分 ~ 22时26分]"
+        },
+        {
           "title": "谷歌为何要给人类论文挑错",
           "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%BA%E4%BD%95%E8%A6%81%E7%BB%99%E4%BA%BA%E7%B1%BB%E8%AE%BA%E6%96%87%E6%8C%91%E9%94%99",
           "source": "bilibili 热搜",
@@ -347,24 +504,13 @@
           "time_info": "06时10分"
         },
         {
-          "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
-          "url": "https://wallstreetcn.com/articles/3787463",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时54分"
-        },
-        {
           "title": "谷歌Gemini Neon24小时零干预从零训出53.8亿参数模型",
           "url": "https://flash.jin10.com/detail/20261207112224818800",
           "source": "金十数据",
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         }
@@ -372,7 +518,7 @@
     },
     {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
@@ -386,13 +532,24 @@
           "time_info": "06时10分"
         },
         {
+          "title": "OpenAI称已证伪庞加莱猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E5%B7%B2%E8%AF%81%E4%BC%AA%E5%BA%9E%E5%8A%A0%E8%8E%B1%E7%8C%9C%E6%83%B3",
+          "source": "bilibili 热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时26分"
+        },
+        {
           "title": "OpenAI称ChatGPT对话功能出现错误率上升",
           "url": "https://wallstreetcn.com/livenews/3211231",
           "source": "华尔街见闻-快讯",
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         }
@@ -409,7 +566,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时54分"
         }
