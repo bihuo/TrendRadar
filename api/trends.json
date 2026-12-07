@@ -1,8 +1,242 @@
 {
-  "generated_at": "2026-12-07T06:10:42.117206+08:00",
-  "total_titles_processed": 313,
+  "generated_at": "2026-12-07T11:54:34.379891+08:00",
+  "total_titles_processed": 553,
   "failed_sources": [],
   "trends": [
+    {
+      "keyword_group": "特朗普",
+      "match_count": 11,
+      "titles": [
+        {
+          "title": "华人厨师遇害，特朗普发声谈纽约犯罪问题",
+          "url": "https://original.ifeng.com/c/8yedq5g6IHC",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
+          "url": "https://flash.jin10.com/detail/20261207055030429800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "特朗普回应华人厨师被殴打后身亡",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E6%89%93%E5%90%8E%E8%BA%AB%E4%BA%A1%23&t=31&band_rank=2&Refer=top",
+          "source": "微博",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "特朗普回应华人厨师被殴身亡",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E5%8D%8E%E4%BA%BA%E5%8E%A8%E5%B8%88%E8%A2%AB%E6%AE%B4%E8%BA%AB%E4%BA%A1",
+          "source": "百度热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "普京拒绝特朗普：不去！",
+          "url": "https://news.ifeng.com/c/8yecDoEfAzk",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "特朗普女婿称普京“政治大师”，欧盟官员：看他的采访很痛苦",
+          "url": "https://news.ifeng.com/c/8yefoFBJMQ3",
+          "source": "凤凰网",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "美国五角大楼首席发言人帕内尔透露，五角大楼将不再使用“友军误击”这一表述。相关停用安排此前已征询过特朗普的意见。",
+          "url": "https://flash.jin10.com/detail/20261207045057618800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。 现在，美国50%的需求将就在本土得到满足。",
+          "url": "https://wallstreetcn.com/livenews/3211105",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "据华尔街日报：美国中央情报局局长称，尽管美国总统特朗普抱有希望，但俄罗斯总统普京目前并不希望在乌克兰实现和平。",
+          "url": "https://flash.jin10.com/detail/20261207041433187800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "CIA局长警告：普京决心打完整个冬季！泽连斯基敦促特朗普对俄施压",
+          "url": "https://flash.jin10.com/detail/20261207111743279800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "舒默宣布2028年退出政坛！誓言最后两年全力对抗特朗普",
+          "url": "https://flash.jin10.com/detail/20261207111255001800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 9,
+      "titles": [
+        {
+          "title": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+          "url": "https://www.cls.cn/detail/2554220",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "美股12月7日启动23小时交易",
+          "url": "https://www.douyin.com/hot/2784851",
+          "source": "抖音",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "今天，美股开始“23小时交易”",
+          "url": "https://wallstreetcn.com/articles/3787459",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34639782",
+          "source": "澎湃新闻",
+          "ranks": [
+            20,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[06时10分 ~ 11时54分]"
+        },
+        {
+          "title": "美股步入“不眠时代”：23小时博弈明晨开启，科技巨头将成主战场？",
+          "url": "https://www.cls.cn/detail/2553990",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[06时10分 ~ 11时54分]"
+        },
+        {
+          "title": "明起美股要通宵交易了，美股交易与A股将重合3.5小时",
+          "url": "https://wallstreetcn.com/livenews/3211117",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "美股将进入23小时交易时代",
+          "url": "https://wallstreetcn.com/livenews/3211114",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时10分"
+        },
+        {
+          "title": "美股延长交易时间，亚洲股市定价影响力或受挑战",
+          "url": "https://flash.jin10.com/detail/20261207111730152800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "美股23小时交易制度意味什么",
+          "url": "https://www.toutiao.com/trending/7716103043648851519/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        }
+      ]
+    },
     {
       "keyword_group": "伊朗",
       "match_count": 6,
@@ -76,108 +310,8 @@
       ]
     },
     {
-      "keyword_group": "美股",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "明起美股要通宵交易了，美股交易与A股将重合3.5小时",
-          "url": "https://wallstreetcn.com/livenews/3211117",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "美股将进入23小时交易时代",
-          "url": "https://wallstreetcn.com/livenews/3211114",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "美股步入“不眠时代”：23小时博弈明晨开启，科技巨头将成主战场？",
-          "url": "https://www.cls.cn/detail/2553990",
-          "source": "财联社热门",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34639782",
-          "source": "澎湃新闻",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "特朗普",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "NSA深度介入AI安全，或是特朗普选择情报总监领导“超级智能特别工作组”的原因",
-          "url": "https://flash.jin10.com/detail/20261207055030429800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "美国五角大楼首席发言人帕内尔透露，五角大楼将不再使用“友军误击”这一表述。相关停用安排此前已征询过特朗普的意见。",
-          "url": "https://flash.jin10.com/detail/20261207045057618800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "美国商务部长卢特尼克表示，总统特朗普上任时，美国使用的芯片中不到2%在美国制造。 现在，美国50%的需求将就在本土得到满足。",
-          "url": "https://wallstreetcn.com/livenews/3211105",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        },
-        {
-          "title": "据华尔街日报：美国中央情报局局长称，尽管美国总统特朗普抱有希望，但俄罗斯总统普京目前并不希望在乌克兰实现和平。",
-          "url": "https://flash.jin10.com/detail/20261207041433187800",
-          "source": "金十数据",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时10分"
-        }
-      ]
-    },
-    {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 3,
+      "match_count": 5,
       "titles": [
         {
           "title": "谷歌形式化2.8万篇人类论文",
@@ -211,12 +345,34 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "06时10分"
+        },
+        {
+          "title": "美国国家安全局拟对AI密码学研究设限，谷歌、OpenAI、Anthropic已暂停相关工作",
+          "url": "https://wallstreetcn.com/articles/3787463",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        },
+        {
+          "title": "谷歌Gemini Neon24小时零干预从零训出53.8亿参数模型",
+          "url": "https://flash.jin10.com/detail/20261207112224818800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
         }
       ]
     },
     {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
@@ -228,6 +384,34 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "06时10分"
+        },
+        {
+          "title": "OpenAI称ChatGPT对话功能出现错误率上升",
+          "url": "https://wallstreetcn.com/livenews/3211231",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "DeepSeek等入股瓦力科技 后者业务含智能机器人",
+          "url": "https://wallstreetcn.com/livenews/3211217",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时54分"
         }
       ]
     }
