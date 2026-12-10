@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T12:48:29.551865+08:00",
-  "total_titles_processed": 315,
+  "generated_at": "2026-12-11T04:27:35.471611+08:00",
+  "total_titles_processed": 311,
   "failed_sources": [],
   "trends": [
     {
@@ -8,59 +8,170 @@
       "match_count": 5,
       "titles": [
         {
-          "title": "特朗普炮轰美联储加息：正竭尽所能扼杀美国经济！",
-          "url": "https://www.cls.cn/detail/2558031",
-          "source": "财联社热门",
+          "title": "美众议员南希·梅斯主张对梁杰财案 17 岁嫌犯判死刑，特朗普、多位议员的发声会修改州法，判处嫌犯死刑吗？",
+          "url": "https://www.zhihu.com/question/2114319626448528728",
+          "source": "知乎",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "直呼“疯狂”！特朗普将股市下跌归咎于美联储",
+          "url": "https://wallstreetcn.com/livenews/3213621",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "特朗普家族为何盯上体育生意",
+          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AE%B6%E6%97%8F%E4%B8%BA%E4%BD%95%E7%9B%AF%E4%B8%8A%E4%BD%93%E8%82%B2%E7%94%9F%E6%84%8F",
+          "source": "bilibili 热搜",
           "ranks": [
             9
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
-          "title": "特朗普换美联储主席为何换不来低利率",
-          "url": "https://www.toutiao.com/trending/7717499259696483883/",
-          "source": "今日头条",
+          "title": "特朗普将股市暴跌归咎于美联储 再度要求降息",
+          "url": "https://flash.jin10.com/detail/20261211031647118800",
+          "source": "金十数据",
           "ranks": [
-            13
+            25
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
-          "title": "美联储加息 25 基点，预计 2027 年还要加 2～3 次，特朗普炮轰美联储扼杀经济，美联储鹰派节奏还能走多远？",
-          "url": "https://www.zhihu.com/question/2114260558400770721",
-          "source": "知乎",
+          "title": "美国总统特朗普：我们理应享有全球最低的利率。",
+          "url": "https://flash.jin10.com/detail/20261211031442826800",
+          "source": "金十数据",
           "ranks": [
-            13
+            26
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
-        },
+          "time_info": "04时27分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 5,
+      "titles": [
         {
-          "title": "特朗普或被禁止炒股",
-          "url": "https://www.toutiao.com/trending/7717445966950269449/",
-          "source": "今日头条",
+          "title": "伊朗22个省份学校本月底前转为线上教学",
+          "url": "https://flash.jin10.com/detail/20261211035836177800",
+          "source": "金十数据",
           "ranks": [
-            17
+            3
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
-          "title": "万斯：特朗普说GDP数据需要更高。",
-          "url": "https://wallstreetcn.com/livenews/3213158",
+          "title": "据媒体报道：伊朗因为天然气供应短缺而关闭所有学校和大学。",
+          "url": "https://wallstreetcn.com/livenews/3213623",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            23
+            6
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
+        },
+        {
+          "title": "普京披露俄罗斯援助伊朗内幕",
+          "url": "https://www.toutiao.com/trending/7717663857477059110/",
+          "source": "今日头条",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "伊朗方面称，为阻断流感传播链及管理能源消耗，伊朗东北部呼罗珊省全省中小学及大学将进行远程授课至12月底。",
+          "url": "https://flash.jin10.com/detail/20261211032937181800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "伊朗军方称捕获第三台美军水下航行器",
+          "url": "https://wallstreetcn.com/livenews/3213598",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "外媒称DeepSeek正筹划上市",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%96%E5%AA%92%E7%A7%B0DeepSeek%E6%AD%A3%E7%AD%B9%E5%88%92%E4%B8%8A%E5%B8%82",
+          "source": "bilibili 热搜",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "报道：DeepSeek拟在2月初前提交IPO申请，目标估值2500亿美元",
+          "url": "https://wallstreetcn.com/articles/3787792",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+          "url": "https://www.cls.cn/detail/2559116",
+          "source": "财联社热门",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        },
+        {
+          "title": "美方调查了DeepSeek，有一个惊人发现！",
+          "url": "https://news.ifeng.com/c/8ykbFPsQ1ZI",
+          "source": "凤凰网",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
         }
       ]
     },
@@ -73,11 +184,11 @@
           "url": "https://wallstreetcn.com/articles/3787694",
           "source": "华尔街见闻",
           "ranks": [
-            3
+            4
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
           "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
@@ -88,57 +199,18 @@
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
-          "title": "美联储鹰派加息美债全线走高",
-          "url": "https://www.toutiao.com/trending/7717482599706267174/",
-          "source": "今日头条",
+          "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
+          "url": "https://wallstreetcn.com/articles/3787760",
+          "source": "华尔街见闻",
           "ranks": [
-            27
+            9
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
-          "url": "https://www.cls.cn/detail/2558013",
-          "source": "财联社热门",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "12时48分"
-        },
-        {
-          "title": "美股收盘：标普、纳指最后时刻暴拉翻红 美光科技涨超11%",
-          "url": "https://www.cls.cn/detail/2558006",
-          "source": "财联社热门",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "12时48分"
-        },
-        {
-          "title": "市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2557780",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         }
       ]
     },
@@ -147,43 +219,105 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
-          "url": "https://wallstreetcn.com/articles/3787681",
-          "source": "华尔街见闻",
+          "title": "如何看待 OpenAI 被曝解散数学团队？若消息为真，为什么在这个节点踩刹车？",
+          "url": "https://www.zhihu.com/question/2114405290032620392",
+          "source": "知乎",
           "ranks": [
-            10
+            11
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         },
         {
-          "title": "OpenAI连续两年实际收入仅为年末年化运行率约六成，ARR与确认营收落差引关注",
-          "url": "https://flash.jin10.com/detail/20261210114314393800",
-          "source": "金十数据",
+          "title": "OpenAI：3000万次查询的耗水量相当于一场淋浴",
+          "url": "https://wallstreetcn.com/livenews/3213601",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            23
+            26
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
         }
       ]
     },
     {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 1,
+      "keyword_group": "claude",
+      "match_count": 2,
       "titles": [
         {
-          "title": "谷歌AI用17.8亿行代码攻克数学猜想",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E7%94%A817.8%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E7%8C%9C%E6%83%B3",
-          "source": "bilibili 热搜",
+          "title": "怎么看 Anthropic 正式禁止 Claude 研究破解主流密码学的方法，部分数学研究也可能受限？",
+          "url": "https://www.zhihu.com/question/2114056669542065348",
+          "source": "知乎",
           "ranks": [
-            3
+            17
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时48分"
+          "time_info": "04时27分"
+        },
+        {
+          "title": "Anthropic推出Claude Duet主动式工作智能体应用。",
+          "url": "https://wallstreetcn.com/livenews/3213599",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+          "url": "https://www.zhihu.com/question/2113958733361438845",
+          "source": "知乎",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美股大跌，特朗普炮轰美联储",
+          "url": "https://news.ifeng.com/c/8yktqF5hJj1",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美元指数日内涨幅达1.0%，报105.6148点。",
+          "url": "https://wallstreetcn.com/livenews/3213624",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "04时27分"
         }
       ]
     }
