@@ -1,383 +1,127 @@
 {
-  "generated_at": "2026-12-13T16:19:15.775789+08:00",
-  "total_titles_processed": 542,
+  "generated_at": "2026-12-14T08:19:07.300357+08:00",
+  "total_titles_processed": 306,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 17,
+      "match_count": 9,
       "titles": [
         {
-          "title": "特朗普和泽连斯基，这次真谈崩了",
-          "url": "https://news.ifeng.com/c/8yofavXUJHw",
-          "source": "凤凰网",
+          "title": "特朗普发文欢迎后补充专机抵达画面",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%8F%91%E6%96%87%E6%AC%A2%E8%BF%8E%E5%90%8E%E8%A1%A5%E5%85%85%E4%B8%93%E6%9C%BA%E6%8A%B5%E8%BE%BE%E7%94%BB%E9%9D%A2",
+          "source": "百度热搜",
           "ranks": [
-            1
+            2
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "多国婉拒入住特朗普迈阿密度假村",
-          "url": "https://www.toutiao.com/trending/7718283206499860507/",
+          "title": "特朗普发文欢迎后补充专机抵达画面",
+          "url": "https://www.toutiao.com/trending/7717515574603009555/",
           "source": "今日头条",
           "ranks": [
             4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
-          "url": "https://wallstreetcn.com/articles/3787940",
-          "source": "华尔街见闻",
+          "title": "特朗普戴棒球帽前往G20会场",
+          "url": "https://www.toutiao.com/trending/7718627270654525481/",
+          "source": "今日头条",
           "ranks": [
-            5
+            7
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "特朗普再就梁杰财案表态",
-          "url": "https://news.ifeng.com/c/8yoTrqoLRWC",
-          "source": "凤凰网",
+          "title": "特朗普戴棒球帽乘专车前往G20会场",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%88%B4%E6%A3%92%E7%90%83%E5%B8%BD%E4%B9%98%E4%B8%93%E8%BD%A6%E5%89%8D%E5%BE%80G20%E4%BC%9A%E5%9C%BA",
+          "source": "百度热搜",
           "ranks": [
-            5
+            21
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "特朗普的“私人度假村”，何以成为G20峰会主会场？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34680757",
-          "source": "澎湃新闻",
+          "title": "美国总统特朗普：将在G20峰会上重点讨论和平问题。 我一晚上都在开会。 确认今晚将与沙特官员会面。 与印度的贸易协议即将达成。",
+          "url": "https://wallstreetcn.com/livenews/3214514",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时05分 ~ 16时19分]"
-        },
-        {
-          "title": "特朗普喊话要求降息？美联储理事：总统的邮件“我看完就删了”",
-          "url": "https://www.cls.cn/detail/2560461",
-          "source": "财联社热门",
-          "ranks": [
-            8,
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时05分 ~ 16时19分]"
-        },
-        {
-          "title": "普京与特朗普通话谈新年停火",
-          "url": "https://www.douyin.com/hot/2799523",
-          "source": "抖音",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
-        },
-        {
-          "title": "市场消息：德黑兰市议会主席周日将伊朗持续出现的天然气短缺归咎于特朗普政府，并表示全国性停供并非解决这一危机的根本办法。",
-          "url": "https://flash.jin10.com/detail/20261213152423177800",
-          "source": "金十数据",
-          "ranks": [
-            8
+            11
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "16时19分"
+          "time_info": "08时19分"
         },
         {
-          "title": "特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
-          "url": "https://wallstreetcn.com/livenews/3214443",
-          "source": "华尔街见闻-快讯",
+          "title": "美国总统特朗普：今晚一抵达迈阿密就将直接会见沙特国防大臣哈立德。我今晚一整夜都安排了会谈，明天上午也还有会谈。",
+          "url": "https://flash.jin10.com/detail/20261214074435891800",
+          "source": "金十数据",
           "ranks": [
-            8
+            17
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "16时19分"
+          "time_info": "08时19分"
         },
         {
-          "title": "特朗普签署临时拨款法案 美国政府停摆危机暂解",
-          "url": "https://flash.jin10.com/detail/20261213020713237800",
+          "title": "特朗普抵达迈阿密并在机场对记者表示，这两天将会非常有趣。我们会讨论很多不同的议题——尤其是贸易以及战争与和平，而且我们将聚焦于和平，而非战争。",
+          "url": "https://flash.jin10.com/detail/20261214074229350800",
           "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "美国总统特朗普：尚未与卢特尼克谈及他即将进行的证词。",
-          "url": "https://flash.jin10.com/detail/20261213014918277800",
-          "source": "金十数据",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "美国总统特朗普：我相信普京将停止在乌克兰升级冲突。",
-          "url": "https://flash.jin10.com/detail/20261213014622754800",
-          "source": "金十数据",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "美国总统特朗普：中期选举显然对股市产生了非常负面的影响。",
-          "url": "https://flash.jin10.com/detail/20261213014140616800",
-          "source": "金十数据",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "美国总统特朗普：俄乌冲突必须停止。一旦乌克兰实现和平，我就会去乌克兰。",
-          "url": "https://flash.jin10.com/detail/20261213014024825800",
-          "source": "金十数据",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "特朗普：必须尽快修改有关未成年人犯罪的法律规定",
-          "url": "https://wallstreetcn.com/livenews/3214428",
-          "source": "华尔街见闻-快讯",
           "ranks": [
             18
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "16时19分"
+          "time_info": "08时19分"
         },
         {
-          "title": "特朗普对泽连斯基发火 要求其赴莫斯科与普京直接谈判",
-          "url": "https://flash.jin10.com/detail/20261213011649224800",
+          "title": "美国总统特朗普：将会见法国和意大利领导人。",
+          "url": "https://flash.jin10.com/detail/20261214073911687800",
           "source": "金十数据",
           "ranks": [
             19
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "03时06分"
+          "time_info": "08时19分"
         },
         {
-          "title": "特朗普签署短期拨款法案 避免美国政府停摆",
-          "url": "https://wallstreetcn.com/livenews/3214427",
-          "source": "华尔街见闻-快讯",
+          "title": "内塔尼亚胡誓言推翻新政府，右翼抗议演变为街头冲突！埃森科特本周见特朗普",
+          "url": "https://flash.jin10.com/detail/20261214073347245800",
+          "source": "金十数据",
           "ranks": [
-            19
+            21
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "16时19分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 7,
-      "titles": [
-        {
-          "title": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-          "url": "https://wallstreetcn.com/livenews/3214449",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
-        },
-        {
-          "title": "OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2",
-          "url": "https://wallstreetcn.com/articles/3787933",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
-        },
-        {
-          "title": "OpenAI中国首家实体公司来了：不做大模型，专攻供应链",
-          "url": "https://www.cls.cn/detail/2560254",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
-        },
-        {
-          "title": "OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？",
-          "url": "https://www.zhihu.com/question/2115266573271421948",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
-        },
-        {
-          "title": "OpenAI公布三种新数学工具",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%85%AC%E5%B8%83%E4%B8%89%E7%A7%8D%E6%96%B0%E6%95%B0%E5%AD%A6%E5%B7%A5%E5%85%B7",
-          "source": "bilibili 热搜",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
-        },
-        {
-          "title": "OpenAI：我们真的从未见过一个模型的采用速度如此之快，流量通常在高峰期就会停滞，但它却在不断增长。GPT-6.3 Astra的默认和快速速度在各个计划上都有些下降，我们正在迅速调整计算资源来解决这个问题。API没有问题。",
-          "url": "https://flash.jin10.com/detail/20261213021328296800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "OpenAI连发12篇数学研究手稿",
-          "url": "https://flash.jin10.com/detail/20261213140650694800",
-          "source": "金十数据",
-          "ranks": [
-            15
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 6,
-      "titles": [
-        {
-          "title": "美国驻以色列大使： 我认为我们不会看到美国在对待加沙、真主党或伊朗伊斯兰共和国的政策上发生根本变化。现实是以色列必须自我防卫。",
-          "url": "https://flash.jin10.com/detail/20261213022931440800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
-        },
-        {
-          "title": "伊朗缴获3架美军“红龙”无人机",
-          "url": "https://news.ifeng.com/c/8ynExJLpuvh",
-          "source": "凤凰网",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
-        },
-        {
-          "title": "伊朗央行行长：每天提供近1.95亿美元的外汇",
-          "url": "https://flash.jin10.com/detail/20261213152721943800",
-          "source": "金十数据",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
-        },
-        {
-          "title": "分析：美国究竟想从伊朗身上得到什么——遏制敌人还是巩固自身地位？",
-          "url": "https://flash.jin10.com/detail/20261213152205672800",
-          "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
-        },
-        {
-          "title": "伊媒：伊朗领空不再是无人机的“游乐场”",
-          "url": "https://flash.jin10.com/detail/20261213140610168800",
-          "source": "金十数据",
-          "ranks": [
-            16
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
-        },
-        {
-          "title": "伊朗革命卫队称一超级油轮在霍尔木兹海峡触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3214398",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
+          "time_info": "08时19分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 3,
       "titles": [
         {
-          "title": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍",
-          "url": "https://wallstreetcn.com/articles/3787957",
-          "source": "华尔街见闻",
-          "ranks": [
-            10,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时05分 ~ 16时19分]"
-        },
-        {
-          "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：美国若“硬着陆”，这是最佳美股做空对象",
+          "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象",
           "url": "https://wallstreetcn.com/articles/3787973",
           "source": "华尔街见闻",
           "ranks": [
-            7
+            5
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
           "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
@@ -388,18 +132,18 @@
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "美股收盘：油价重挫助力纳指反弹 中概股迎来普涨行情",
-          "url": "https://www.cls.cn/detail/2560358",
-          "source": "财联社热门",
+          "title": "公募QDII谨慎对待美股夜盘：行情仅可作为参考 不能视作定价依据",
+          "url": "https://wallstreetcn.com/livenews/3214510",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             13
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时19分"
         }
       ]
     },
@@ -412,51 +156,50 @@
           "url": "https://www.cls.cn/detail/2560595",
           "source": "财联社热门",
           "ranks": [
-            4
+            1
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[16时18分 ~ 16时19分]"
+          "time_info": "[08时18分 ~ 08时19分]"
         },
         {
-          "title": "不止DeepSeek 多家头部大模型厂商正与昇腾展开合作",
-          "url": "https://wallstreetcn.com/livenews/3214396",
-          "source": "华尔街见闻-快讯",
+          "title": "如何看待 DeepSeek 出手机器人公司？",
+          "url": "https://www.zhihu.com/question/2113651093221724474",
+          "source": "知乎",
           "ranks": [
-            26
+            20
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时06分"
+          "appearance_count": 2,
+          "time_info": "[08时18分 ~ 08时19分]"
         }
       ]
     },
     {
-      "keyword_group": "claude",
+      "keyword_group": "Tibo chatgpt openai",
       "match_count": 2,
       "titles": [
         {
-          "title": "周末刷屏！Claude的老板不问Claude，重大决策先问一匹马",
-          "url": "https://wallstreetcn.com/articles/3787959",
+          "title": "OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉",
+          "url": "https://wallstreetcn.com/articles/3787978",
           "source": "华尔街见闻",
           "ranks": [
-            4,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时05分 ~ 16时19分]"
-        },
-        {
-          "title": "如何看待一韩国用户因与 Claude 对话时扬言炸 Anthropic 总部，被 FBI 通知韩国警方出动？",
-          "url": "https://www.zhihu.com/question/2111778680821358829",
-          "source": "知乎",
-          "ranks": [
-            11
+            2
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[03时05分 ~ 03时06分]"
+          "time_info": "[08时18分 ~ 08时19分]"
+        },
+        {
+          "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34689109",
+          "source": "澎湃新闻",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时18分 ~ 08时19分]"
         }
       ]
     },
@@ -465,15 +208,49 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "Google Gemini API的技术人员：Neon模型在API上的调用量正在快速攀升，增长势头相当惊人。",
-          "url": "https://flash.jin10.com/detail/20261213123906192800",
-          "source": "金十数据",
+          "title": "如何看待谷歌宣布停止投入 TensorFlow 新功能开发？",
+          "url": "https://www.zhihu.com/question/2115242938129302937",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时18分 ~ 08时19分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "2027年黄金价格会怎么走",
+          "url": "https://www.toutiao.com/trending/7718819138105265707/",
+          "source": "今日头条",
           "ranks": [
             28
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时19分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时18分 ~ 08时19分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "伊朗切断全国最大购物中心天然气",
+          "url": "https://www.toutiao.com/trending/7718755968414990858/",
+          "source": "今日头条",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时18分 ~ 08时19分]"
         }
       ]
     }
