@@ -1,321 +1,443 @@
 {
-  "generated_at": "2026-12-15T19:54:06.005451+08:00",
-  "total_titles_processed": 311,
+  "generated_at": "2026-12-16T13:22:19.038253+08:00",
+  "total_titles_processed": 308,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 8,
-      "titles": [
-        {
-          "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
-          "url": "https://wallstreetcn.com/articles/3788088",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "OpenAI宣称攻克了比尔猜想",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3",
-          "source": "bilibili 热搜",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "据Axios：OpenAI计划向美国政府提出设立一个新的联邦人工智能机构的建议。OpenAI CEO奥尔特曼和总裁布罗克曼将于周二前往华盛顿特区。",
-          "url": "https://flash.jin10.com/detail/20261215192450177800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时54分"
-        },
-        {
-          "title": "日本与OpenAI签署网络安全谅解备忘录。（共同社）",
-          "url": "https://wallstreetcn.com/livenews/3215591",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时54分"
-        },
-        {
-          "title": "OpenAI将向美国政府提议成立新的侧重AI事务的联邦机构。（Axios）",
-          "url": "https://wallstreetcn.com/livenews/3215590",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时54分"
-        },
-        {
-          "title": "甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正",
-          "url": "https://wallstreetcn.com/articles/3788094",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
-          "url": "https://www.zhihu.com/question/2116092199033164333",
-          "source": "知乎",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "郭明錤：OpenAI首款消费级AI硬件设备量产预计将于2027年第二季度启动",
-          "url": "https://wallstreetcn.com/livenews/3215577",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "19时54分"
-        }
-      ]
-    },
-    {
       "keyword_group": "特朗普",
-      "match_count": 8,
+      "match_count": 24,
       "titles": [
         {
-          "title": "习近平抵达海湖庄园 特朗普夫妇迎接",
-          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E6%8A%B5%E8%BE%BE%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD+%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A6%87%E8%BF%8E%E6%8E%A5",
+          "title": "习近平出席特朗普举行的晚宴",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%87%BA%E5%B8%AD%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E7%9A%84%E6%99%9A%E5%AE%B4",
           "source": "百度热搜",
           "ranks": [
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "莫迪牵特朗普的手走上白地毯，特朗普打趣：现在这地毯“毁了”",
-          "url": "https://original.ifeng.com/c/8ysUHIARZdO",
-          "source": "凤凰网",
+          "title": "习近平同美国总统特朗普举行会晤",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34708632",
+          "source": "澎湃新闻",
           "ranks": [
-            6
+            1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "特朗普亲自安排G20晚宴座次",
-          "url": "https://www.toutiao.com/trending/7719351221202750986/",
-          "source": "今日头条",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "特朗普送的东道主礼物曝光",
-          "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E9%80%81%E7%9A%84%E4%B8%9C%E9%81%93%E4%B8%BB%E7%A4%BC%E7%89%A9%E6%9B%9D%E5%85%89",
+          "title": "习近平同特朗普举行会晤",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B9%A0%E8%BF%91%E5%B9%B3%E5%90%8C%E7%89%B9%E6%9C%97%E6%99%AE%E4%B8%BE%E8%A1%8C%E4%BC%9A%E6%99%A4",
           "source": "bilibili 热搜",
           "ranks": [
-            10
+            1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "特朗普海湖庄园设G20晚宴",
-          "url": "https://www.douyin.com/hot/2806759",
-          "source": "抖音",
+          "title": "【早报】股价正式腰斩，英伟达市值蒸发近20万亿元；特朗普称赞核聚变技术；黄金上涨，原油下挫；A股光芯片龙头，公告“大订单”",
+          "url": "https://www.cls.cn/detail/2563199",
+          "source": "财联社热门",
           "ranks": [
-            14
+            1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "“特朗普这一特殊安排，凸显中美关系的重要性”",
+          "url": "https://original.ifeng.com/c/8ytFcMTAZTV",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普：不支持台湾地区领导人的举动",
+          "url": "https://www.toutiao.com/trending/7719751470836518410/",
+          "source": "今日头条",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
           "title": "G20领导人齐聚特朗普“冬季白宫”，海湖庄园晚宴有哪些看点？",
           "url": "https://m.thepaper.cn/newsDetail_forward_34701248",
           "source": "澎湃新闻",
           "ranks": [
-            16
+            2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "G20峰会如何考验特朗普",
-          "url": "https://www.toutiao.com/trending/7718924207401697802/",
+          "title": "巴西、加拿大、墨西哥三国拟在迈阿密联手应对特朗普",
+          "url": "https://news.ifeng.com/c/8yt5Uk94ciw",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普：美国愿向中国出口更多芯片",
+          "url": "https://www.toutiao.com/trending/7719755409858235945/",
           "source": "今日头条",
           "ranks": [
-            26
+            4
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "中方回应特朗普称将延长贸易休战",
-          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E6%96%B9%E5%9B%9E%E5%BA%94%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E5%B0%86%E5%BB%B6%E9%95%BF%E8%B4%B8%E6%98%93%E4%BC%91%E6%88%98",
-          "source": "百度热搜",
+          "title": "这次，特朗普可能被莫迪耍了",
+          "url": "https://news.ifeng.com/c/8yssIqEPQwo",
+          "source": "凤凰网",
           "ranks": [
-            29
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "莫迪欲握手被特朗普无视",
+          "url": "https://www.toutiao.com/trending/7718932087658810922/",
+          "source": "今日头条",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普表示美方对台政策不变",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E8%A1%A8%E7%A4%BA%E7%BE%8E%E6%96%B9%E5%AF%B9%E5%8F%B0%E6%94%BF%E7%AD%96%E4%B8%8D%E5%8F%98",
+          "source": "百度热搜",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普：乌永远不会加入北约",
+          "url": "https://www.toutiao.com/trending/7719687419863777843/",
+          "source": "今日头条",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "习近平出席美国总统特朗普举行的晚宴",
+          "url": "https://wallstreetcn.com/livenews/3215982",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "伊朗前总统遭保守派媒体猛批：他在为特朗普提供政治助力",
+          "url": "https://news.ifeng.com/c/8yszZYre4W0",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "加总理在G20硬刚特朗普",
+          "url": "https://www.toutiao.com/trending/7719537273200820763/",
+          "source": "今日头条",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "G20@迈阿密｜首日：特朗普“直播秀”风格办会，双边交易难掩多边分歧",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34705396",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普称英伟达损害了经济",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8B%B1%E4%BC%9F%E8%BE%BE%E6%8D%9F%E5%AE%B3%E4%BA%86%E7%BB%8F%E6%B5%8E",
+          "source": "百度热搜",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普念多国领导人名字念到力竭",
+          "url": "https://www.toutiao.com/trending/7719354925771276331/",
+          "source": "今日头条",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普回应为何没在G20峰会批评普京",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%9B%9E%E5%BA%94%E4%B8%BA%E4%BD%95%E6%B2%A1%E5%9C%A8G20%E5%B3%B0%E4%BC%9A%E6%89%B9%E8%AF%84%E6%99%AE%E4%BA%AC",
+          "source": "百度热搜",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "以色列安全消息人士：以色列总理埃森科特将在与特朗普会晤前，确定国际部队进入加沙的日期。",
+          "url": "https://flash.jin10.com/detail/20261216122016583800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "尴尬！莫迪欲握手被特朗普无视",
+          "url": "https://www.baidu.com/s?wd=%E5%B0%B4%E5%B0%AC%EF%BC%81%E8%8E%AB%E8%BF%AA%E6%AC%B2%E6%8F%A1%E6%89%8B%E8%A2%AB%E7%89%B9%E6%9C%97%E6%99%AE%E6%97%A0%E8%A7%86",
+          "source": "百度热搜",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普：乌克兰永远不会加入北约",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E4%B9%8C%E5%85%8B%E5%85%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%8A%A0%E5%85%A5%E5%8C%97%E7%BA%A6",
+          "source": "百度热搜",
+          "ranks": [
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "特朗普称美联储应降息贝森特“抿嘴”",
+          "url": "https://www.toutiao.com/trending/7719716384929874470/",
+          "source": "今日头条",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 6,
+      "match_count": 3,
       "titles": [
         {
           "title": "DeepSeekV4.1Flash发布",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
           "source": "贴吧",
           "ranks": [
-            2
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "英伟达与昇腾950DT GPU联合训练，DeepSeek V4.1 Flash迭代至最新版本",
-          "url": "https://wallstreetcn.com/articles/3788055",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "DeepSeek V4.1更新，通过英伟达和昇腾950DT联合训练",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34697704",
-          "source": "澎湃新闻",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？",
-          "url": "https://www.zhihu.com/question/2116136372243272950",
+          "title": "怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？",
+          "url": "https://www.zhihu.com/question/2116459641458668892",
           "source": "知乎",
           "ranks": [
-            15
+            18
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "DeepSeek Flash1214生成实测",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214",
-          "source": "bilibili 热搜",
+          "title": "DeepSeek跑通国产算力有何意义",
+          "url": "https://www.toutiao.com/trending/7719320062334927370/",
+          "source": "今日头条",
           "ranks": [
             19
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
-        },
-        {
-          "title": "DeepSeek最新模型十项全能测试",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E6%9C%80%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8D%81%E9%A1%B9%E5%85%A8%E8%83%BD%E6%B5%8B%E8%AF%95",
-          "source": "bilibili 热搜",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         }
       ]
     },
     {
-      "keyword_group": "美债",
+      "keyword_group": "Tibo chatgpt openai",
       "match_count": 3,
       "titles": [
         {
-          "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
-          "url": "https://wallstreetcn.com/articles/3788013",
-          "source": "华尔街见闻",
+          "title": "莱文特的数学成果能超过OpenAI吗",
+          "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
+          "source": "bilibili 热搜",
           "ranks": [
-            1
+            2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         },
         {
-          "title": "美银调查：10年期美债收益率需进一步走高，才会促使资金从股市流向债市",
-          "url": "https://flash.jin10.com/detail/20261215191656548800",
-          "source": "金十数据",
+          "title": "OpenAI版“贾维斯”首批体验出炉：有人惊呼太强大 也有吐槽用不起",
+          "url": "https://www.cls.cn/detail/2563148",
+          "source": "财联社热门",
           "ranks": [
-            11
+            8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时54分"
+          "time_info": "13时22分"
         },
         {
-          "title": "美债发出预警，这次释放的信号有何不同？",
-          "url": "https://flash.jin10.com/detail/20261215190725445800",
-          "source": "金十数据",
+          "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34703923",
+          "source": "澎湃新闻",
           "ranks": [
-            17
+            20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时54分"
+          "time_info": "13时22分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 1,
+      "match_count": 3,
       "titles": [
         {
-          "title": "特斯拉美股盘前涨近3%，公司称欧盟国家已投票批准在全欧洲推广FSD。",
-          "url": "https://wallstreetcn.com/livenews/3215578",
-          "source": "华尔街见闻-快讯",
+          "title": "美股收盘：道指纳指年内转跌 英伟达续走低 新云&网安概念逆市走强",
+          "url": "https://www.cls.cn/detail/2563186",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        },
+        {
+          "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
+          "url": "https://wallstreetcn.com/articles/3788207",
+          "source": "华尔街见闻",
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "19时54分"
+          "time_info": "13时22分"
+        },
+        {
+          "title": "美股期货涨幅扩大，纳斯达克100指数期货上涨0.8%，标普500指数期货上涨0.5%。",
+          "url": "https://wallstreetcn.com/livenews/3215959",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "谷歌：从写文件到查故障，全球逾90%就业人口所在职业已用上AI",
+          "url": "https://www.cls.cn/detail/2563086",
+          "source": "财联社热门",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金价跌破八百为何金饰不降价",
+          "url": "https://www.toutiao.com/trending/7719551696472378931/",
+          "source": "今日头条",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
+          "url": "https://wallstreetcn.com/articles/3788130",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "13时22分"
         }
       ]
     },
@@ -324,15 +446,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "伊朗警告以色列新政府：若再次发动战争，将在几个月内垮台",
-          "url": "https://original.ifeng.com/c/8ys3WXG1Jh0",
-          "source": "凤凰网",
+          "title": "受伊朗战事持续影响，日本11月石油进口价格（以日元计）创下历史新高。",
+          "url": "https://flash.jin10.com/detail/20261216122556825800",
+          "source": "金十数据",
           "ranks": [
-            8
+            20
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[19时53分 ~ 19时54分]"
+          "appearance_count": 1,
+          "time_info": "13时22分"
         }
       ]
     }
