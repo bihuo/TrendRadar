@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T11:46:44.640075+08:00",
-  "total_titles_processed": 668,
+  "generated_at": "2026-12-17T18:42:09.519084+08:00",
+  "total_titles_processed": 895,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 30,
+      "match_count": 36,
       "titles": [
         {
           "title": "习近平出席美国总统特朗普举行的晚宴",
@@ -77,6 +77,29 @@
           "time_info": "[00时27分 ~ 11时46分]"
         },
         {
+          "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
+          "url": "https://www.zhihu.com/question/2116561077471286361",
+          "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
+          "title": "特朗普：美国不卖，中国很快就能造出非常好的芯片",
+          "url": "https://news.ifeng.com/c/8yvOQ9nVc3r",
+          "source": "凤凰网",
+          "ranks": [
+            1,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
           "title": "特朗普突然结束发言：我要走了，我要和习主席共进晚餐，不能让他等我",
           "url": "https://m.thepaper.cn/newsDetail_forward_34711787",
           "source": "澎湃新闻",
@@ -87,6 +110,17 @@
           "is_new": false,
           "appearance_count": 5,
           "time_info": "[00时27分 ~ 11时46分]"
+        },
+        {
+          "title": "特朗普对赖清德发出严重警告",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E8%B5%96%E6%B8%85%E5%BE%B7%E5%8F%91%E5%87%BA%E4%B8%A5%E9%87%8D%E8%AD%A6%E5%91%8A",
+          "source": "百度热搜",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
         },
         {
           "title": "特朗普：不支持台湾地区领导人的举动",
@@ -125,46 +159,24 @@
           "time_info": "[00时27分 ~ 07时19分]"
         },
         {
+          "title": "加拿大总理拿美国席牌逗笑特朗普",
+          "url": "https://www.toutiao.com/trending/7720192883160174131/",
+          "source": "今日头条",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
+        },
+        {
           "title": "特朗普点名棒打“台独金孙”",
           "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E7%82%B9%E5%90%8D%E6%A3%92%E6%89%93%E2%80%9C%E5%8F%B0%E7%8B%AC%E9%87%91%E5%AD%99%E2%80%9D",
           "source": "百度热搜",
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "特朗普：美国不卖，中国很快就能造出非常好的芯片",
-          "url": "https://news.ifeng.com/c/8yvOQ9nVc3r",
-          "source": "凤凰网",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "特朗普表示美国愿向中国出口更多芯片，双方同意在芯片领域开展合作，释放了哪些信号？",
-          "url": "https://www.zhihu.com/question/2116561077471286361",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "特朗普：若美不卖 中国很快能造好芯片",
-          "url": "https://www.toutiao.com/trending/7720094208261901887/",
-          "source": "今日头条",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -181,13 +193,25 @@
           "time_info": "[00时27分 ~ 11时46分]"
         },
         {
+          "title": "特朗普：若美不卖 中国很快能造好芯片",
+          "url": "https://www.toutiao.com/trending/7720094208261901887/",
+          "source": "今日头条",
+          "ranks": [
+            2,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
           "title": "特朗普又没叫高市早苗名字",
           "url": "https://www.toutiao.com/trending/7720048793315446313/",
           "source": "今日头条",
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -209,11 +233,35 @@
           "source": "澎湃新闻",
           "ranks": [
             16,
-            17
+            17,
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[07时18分 ~ 18时42分]"
+        },
+        {
+          "title": "特朗普点名台湾地区领导人",
+          "url": "https://www.douyin.com/hot/2811727",
+          "source": "抖音",
+          "ranks": [
+            8,
+            12
           ],
           "is_new": false,
           "appearance_count": 3,
-          "time_info": "[07时18分 ~ 11时46分]"
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
+          "title": "泽连斯基驳斥特朗普：无稽之谈",
+          "url": "https://news.ifeng.com/c/8yv9Ji8ebDs",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
         },
         {
           "title": "特朗普特意设晚宴 传递什么信号",
@@ -226,6 +274,39 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[07时18分 ~ 07时19分]"
+        },
+        {
+          "title": "AI安全担忧愈演愈烈！特朗普官宣：微软和亚马逊加入白宫AI协议",
+          "url": "https://www.cls.cn/detail/2564560",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
+        },
+        {
+          "title": "特朗普建议领导人把玻璃席牌带回家",
+          "url": "https://www.toutiao.com/trending/7719228040437448755/",
+          "source": "今日头条",
+          "ranks": [
+            13
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
+        },
+        {
+          "title": "加拿大总理拿美国席牌逗笑特朗普",
+          "url": "https://www.baidu.com/s?wd=%E5%8A%A0%E6%8B%BF%E5%A4%A7%E6%80%BB%E7%90%86%E6%8B%BF%E7%BE%8E%E5%9B%BD%E5%B8%AD%E7%89%8C%E9%80%97%E7%AC%91%E7%89%B9%E6%9C%97%E6%99%AE",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
         },
         {
           "title": "特朗普：美国愿向中国出口更多芯片",
@@ -256,29 +337,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "特朗普点名台湾地区领导人",
-          "url": "https://www.douyin.com/hot/2811727",
-          "source": "抖音",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "泽连斯基驳斥特朗普：无稽之谈",
-          "url": "https://news.ifeng.com/c/8yv9Ji8ebDs",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -289,7 +348,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -300,7 +359,7 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -311,9 +370,20 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
+        },
+        {
+          "title": "以色列新任总理艾森科特将于下周二会见特朗普。",
+          "url": "https://wallstreetcn.com/livenews/3216762",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时42分"
         },
         {
           "title": "特朗普：若美不卖 中国很快能造好芯片",
@@ -322,7 +392,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -333,7 +403,7 @@
           "ranks": [
             17
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -344,9 +414,172 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 14,
+      "titles": [
+        {
+          "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
+          "url": "https://wallstreetcn.com/articles/3788231",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
+          "title": "美股三大期指集体反弹 AI概念股回暖纳指期货涨1.4% | 今夜看点",
+          "url": "https://www.cls.cn/detail/2564140",
+          "source": "财联社热门",
+          "ranks": [
+            6,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[00时27分 ~ 11时46分]"
+        },
+        {
+          "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
+          "url": "https://www.cls.cn/detail/2564337",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[07时18分 ~ 11时46分]"
+        },
+        {
+          "title": "芯片利好点燃美股，纳指涨近1.5%止住两连跌，美元大涨，黄金比特币双挫",
+          "url": "https://wallstreetcn.com/articles/3788231",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时18分 ~ 07时19分]"
+        },
+        {
+          "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
+          "url": "https://www.cls.cn/detail/2564352",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时46分"
+        },
+        {
+          "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
+          "url": "https://wallstreetcn.com/articles/3788285",
+          "source": "华尔街见闻",
+          "ranks": [
+            7,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
+        },
+        {
+          "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
+          "url": "https://wallstreetcn.com/articles/3788207",
+          "source": "华尔街见闻",
+          "ranks": [
+            7,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时27分 ~ 07时19分]"
+        },
+        {
+          "title": "美股回调何时会演变成大跌？德银列出三种可能的导火索",
+          "url": "https://wallstreetcn.com/articles/3788258",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
+        },
+        {
+          "title": "纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达美股盘前涨幅扩大至逾5%。",
+          "url": "https://wallstreetcn.com/livenews/3216777",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时42分"
+        },
+        {
+          "title": "美股收盘：芯片股强劲反弹费半暴涨6%",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E8%8A%AF%E7%89%87%E8%82%A1%E5%BC%BA%E5%8A%B2%E5%8F%8D%E5%BC%B9%E8%B4%B9%E5%8D%8A%E6%9A%B4%E6%B6%A86%25",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时19分"
+        },
+        {
+          "title": "留给美股反攻的时间不多了",
+          "url": "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时46分"
+        },
+        {
+          "title": "美股期货涨幅扩大，纳斯达克100指数期货涨0.9%，标普500指数期货涨0.6%。 欧股期货走高，欧洲Stoxx 50指数期货、德国DAX指数期货涨1%，英国富时指数期货涨0.3%。",
+          "url": "https://wallstreetcn.com/livenews/3216568",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "11时46分"
+        },
+        {
+          "title": "美股盘前，科技股普涨，英伟达涨近4%，Anthropic涨超2.8%，CoreWeave涨超2%。美光科技涨近2%，公司盘后将发布业绩报告。",
+          "url": "https://wallstreetcn.com/livenews/3216729",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时42分"
+        },
+        {
+          "title": "周三（12月16日），美股行业ETF普遍上涨，半导体ETF收涨5.54%，全球科技股指数ETF、科技行业ETF、网络股指数ETF至多涨3.03%，全球航空业ETF跌2.15%。",
+          "url": "https://wallstreetcn.com/livenews/3216459",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时19分"
         }
       ]
     },
@@ -361,7 +594,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -375,6 +608,18 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时28分"
+        },
+        {
+          "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
+          "url": "https://wallstreetcn.com/articles/3788279",
+          "source": "华尔街见闻",
+          "ranks": [
+            10,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时46分 ~ 18时42分]"
         },
         {
           "title": "谷歌(GOOG.O)：Gemini在学校将默认关闭。",
@@ -408,17 +653,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时28分"
-        },
-        {
-          "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
-          "url": "https://wallstreetcn.com/articles/3788279",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
         },
         {
           "title": "谷歌(GOOG.O)：未来数月，全球K-12学校管理人员可选择不含AI概览、AI模式和Lens的搜索版本。",
@@ -478,137 +712,8 @@
       ]
     },
     {
-      "keyword_group": "美股",
-      "match_count": 11,
-      "titles": [
-        {
-          "title": "美股三大期指集体反弹 AI概念股回暖纳指期货涨1.4% | 今夜看点",
-          "url": "https://www.cls.cn/detail/2564140",
-          "source": "财联社热门",
-          "ranks": [
-            6,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时27分 ~ 11时46分]"
-        },
-        {
-          "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
-          "url": "https://www.cls.cn/detail/2564337",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[07时18分 ~ 11时46分]"
-        },
-        {
-          "title": "芯片利好点燃美股，纳指涨近1.5%止住两连跌，美元大涨，黄金比特币双挫",
-          "url": "https://wallstreetcn.com/articles/3788231",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时18分 ~ 07时19分]"
-        },
-        {
-          "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
-          "url": "https://wallstreetcn.com/articles/3788231",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
-          "url": "https://www.cls.cn/detail/2564352",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
-          "url": "https://wallstreetcn.com/articles/3788207",
-          "source": "华尔街见闻",
-          "ranks": [
-            7,
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[00时27分 ~ 07时19分]"
-        },
-        {
-          "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
-          "url": "https://wallstreetcn.com/articles/3788285",
-          "source": "华尔街见闻",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "美股收盘：芯片股强劲反弹费半暴涨6%",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E8%8A%AF%E7%89%87%E8%82%A1%E5%BC%BA%E5%8A%B2%E5%8F%8D%E5%BC%B9%E8%B4%B9%E5%8D%8A%E6%9A%B4%E6%B6%A86%25",
-          "source": "百度热搜",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时19分"
-        },
-        {
-          "title": "留给美股反攻的时间不多了",
-          "url": "https://www.baidu.com/s?wd=%E7%95%99%E7%BB%99%E7%BE%8E%E8%82%A1%E5%8F%8D%E6%94%BB%E7%9A%84%E6%97%B6%E9%97%B4%E4%B8%8D%E5%A4%9A%E4%BA%86",
-          "source": "百度热搜",
-          "ranks": [
-            15
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "美股期货涨幅扩大，纳斯达克100指数期货涨0.9%，标普500指数期货涨0.6%。 欧股期货走高，欧洲Stoxx 50指数期货、德国DAX指数期货涨1%，英国富时指数期货涨0.3%。",
-          "url": "https://wallstreetcn.com/livenews/3216568",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            23
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时46分"
-        },
-        {
-          "title": "周三（12月16日），美股行业ETF普遍上涨，半导体ETF收涨5.54%，全球科技股指数ETF、科技行业ETF、网络股指数ETF至多涨3.03%，全球航空业ETF跌2.15%。",
-          "url": "https://wallstreetcn.com/livenews/3216459",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时19分"
-        }
-      ]
-    },
-    {
       "keyword_group": "伊朗",
-      "match_count": 6,
+      "match_count": 8,
       "titles": [
         {
           "title": "伊朗称四艘油轮在霍尔木兹海峡附近海域爆炸起火 | 环球市场",
@@ -617,7 +722,7 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         },
@@ -631,6 +736,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时28分"
+        },
+        {
+          "title": "伊朗称霍尔木兹海峡以东一艘油轮起火",
+          "url": "https://wallstreetcn.com/livenews/3216779",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时42分"
         },
         {
           "title": "伊朗总统佩泽希齐扬：正努力通过邻国开通贸易通道；伊朗75%至80%的贸易通过海运完成。",
@@ -661,9 +777,20 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队海军称两艘进行石油转运的油轮在霍尔木兹海峡触雷。",
+          "url": "https://flash.jin10.com/detail/20261217181537374800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时42分"
         },
         {
           "title": "伊朗正在扩大对霍尔木兹海峡周边航运的打击行动，目标涵盖从天然气到山羊等各类货物的船只。（华尔街日报）",
@@ -672,7 +799,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时46分"
         }
@@ -680,7 +807,7 @@
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
+      "match_count": 6,
       "titles": [
         {
           "title": "DeepSeekV4.1Flash发布",
@@ -689,11 +816,23 @@
           "ranks": [
             7,
             8,
-            11
+            11,
+            17
           ],
           "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时27分 ~ 11时46分]"
+          "appearance_count": 7,
+          "time_info": "[00时27分 ~ 18时42分]"
+        },
+        {
+          "title": "DeepSeek投资了一位95后",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%8A%95%E8%B5%84%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E%23&t=31&band_rank=5&Refer=top",
+          "source": "微博",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
         },
         {
           "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
@@ -718,6 +857,17 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[00时27分 ~ 07时19分]"
+        },
+        {
+          "title": "DeepSeek投了一位95后",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E6%8A%95%E4%BA%86%E4%B8%80%E4%BD%8D95%E5%90%8E",
+          "source": "百度热搜",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时41分 ~ 18时42分]"
         },
         {
           "title": "DeepSeek心理医生让我崩溃",
