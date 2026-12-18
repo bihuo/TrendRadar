@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:01:37.174122+08:00",
-  "total_titles_processed": 781,
+  "generated_at": "2026-12-18T20:07:03.057731+08:00",
+  "total_titles_processed": 1001,
   "failed_sources": [],
   "trends": [
     {
@@ -16,8 +16,20 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
+          "appearance_count": 4,
+          "time_info": "[08时11分 ~ 20时07分]"
+        },
+        {
+          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
+          "url": "https://wallstreetcn.com/articles/3788371",
+          "source": "华尔街见闻",
+          "ranks": [
+            7,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时11分 ~ 20时07分]"
         },
         {
           "title": "美国国务院经济事务官员Helberg将离开特朗普政府。（ABC）",
@@ -53,16 +65,27 @@
           "time_info": "04时59分"
         },
         {
-          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
-          "url": "https://wallstreetcn.com/articles/3788371",
-          "source": "华尔街见闻",
+          "title": "被特朗普点名敲打，赖清德大事不好了",
+          "url": "https://news.ifeng.com/c/8yx89VF620j",
+          "source": "凤凰网",
           "ranks": [
-            7,
-            4
+            6
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
+          "appearance_count": 3,
+          "time_info": "[14时01分 ~ 20时07分]"
+        },
+        {
+          "title": "特朗普公开批评自己提名的美联储主席：我很失望",
+          "url": "https://news.ifeng.com/c/8yx1nwXCMin",
+          "source": "凤凰网",
+          "ranks": [
+            9,
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[14时01分 ~ 20时07分]"
         },
         {
           "title": "24小时内，特朗普的一个重大失败",
@@ -99,17 +122,6 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[08时11分 ~ 14时01分]"
-        },
-        {
-          "title": "被特朗普点名敲打，赖清德大事不好了",
-          "url": "https://news.ifeng.com/c/8yx89VF620j",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
         },
         {
           "title": "美国总统特朗普：我们在伊朗问题上取得了胜利，油价下跌了，我们完全控制了霍尔木兹海峡。",
@@ -156,17 +168,6 @@
           "time_info": "08时11分"
         },
         {
-          "title": "特朗普公开批评自己提名的美联储主席：我很失望",
-          "url": "https://news.ifeng.com/c/8yx1nwXCMin",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
           "title": "美国总统特朗普：如果美国国务卿鲁比奥和美国副总统万斯搭档竞选，那就太好了。",
           "url": "https://flash.jin10.com/detail/20261218041217907800",
           "source": "金十数据",
@@ -195,7 +196,7 @@
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时01分"
         },
@@ -390,7 +391,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 12,
+      "match_count": 13,
       "titles": [
         {
           "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
@@ -449,6 +450,18 @@
           "time_info": "04时59分"
         },
         {
+          "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨",
+          "url": "https://www.cls.cn/detail/2565765",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[14时01分 ~ 20时07分]"
+        },
+        {
           "title": "美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点",
           "url": "https://www.cls.cn/detail/2565387",
           "source": "财联社热门",
@@ -462,15 +475,15 @@
           "time_info": "[01时01分 ~ 14时01分]"
         },
         {
-          "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨",
-          "url": "https://www.cls.cn/detail/2565765",
-          "source": "财联社热门",
+          "title": "系好安全带，今夜，美股史上最大规模期权到期！",
+          "url": "https://wallstreetcn.com/articles/3788431",
+          "source": "华尔街见闻",
           "ranks": [
-            9
+            10
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[20时06分 ~ 20时07分]"
         },
         {
           "title": "美股费城半导体指数涨8%，英伟达涨12.25%，博通涨7.39%，美光涨5.55%，英特尔涨8.30%，AMD涨10.77%，高通涨5.67%，台积电涨6.88%，阿斯麦涨4.81%。",
@@ -534,6 +547,18 @@
       "match_count": 10,
       "titles": [
         {
+          "title": "“数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷",
+          "url": "https://original.ifeng.com/c/8yx75JPhQPU",
+          "source": "凤凰网",
+          "ranks": [
+            4,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[14时01分 ~ 20时07分]"
+        },
+        {
           "title": "英国政府：外交大臣米利班德将寻求通过外交途径解决伊朗冲突，并恢复霍尔木兹海峡的安全航行。",
           "url": "https://flash.jin10.com/detail/20261218080148181800",
           "source": "金十数据",
@@ -554,17 +579,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时59分"
-        },
-        {
-          "title": "“数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷",
-          "url": "https://original.ifeng.com/c/8yx75JPhQPU",
-          "source": "凤凰网",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
         },
         {
           "title": "伊朗外长：不会向敌人的经济压力屈服",
@@ -595,7 +609,7 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "14时01分"
         },
@@ -646,58 +660,8 @@
       ]
     },
     {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "00 后交大「本质哥」全网求见梁文锋，声称让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
-          "url": "https://www.zhihu.com/question/2116658830516016963",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
-          "title": "DeepSeekV4.1Flash发布",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
-          "source": "贴吧",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时01分 ~ 08时11分]"
-        },
-        {
-          "title": "实测结果来看，Deepseek v4.1flash1214 究竟怎么样？",
-          "url": "https://www.zhihu.com/question/2116700550863627710",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？",
-          "url": "https://www.zhihu.com/question/2116700550863627710",
-          "source": "知乎",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        }
-      ]
-    },
-    {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？",
@@ -710,6 +674,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时01分 ~ 04时59分]"
+        },
+        {
+          "title": "GPT-6.3 Astra 提升这么大，为什么 OpenAI 只加 0.1 不叫 GPT-7？",
+          "url": "https://www.zhihu.com/question/2116592233424085238",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[20时06分 ~ 20时07分]"
         },
         {
           "title": "美国四州起诉OpenAI等AI企业",
@@ -747,6 +722,57 @@
       ]
     },
     {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "00 后交大「本质哥」全网求见梁文锋，声称让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
+          "url": "https://www.zhihu.com/question/2116658830516016963",
+          "source": "知乎",
+          "ranks": [
+            1,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[14时01分 ~ 20时07分]"
+        },
+        {
+          "title": "DeepSeekV4.1Flash发布",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
+          "source": "贴吧",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时01分 ~ 08时11分]"
+        },
+        {
+          "title": "实测结果来看，Deepseek v4.1flash1214 究竟怎么样？",
+          "url": "https://www.zhihu.com/question/2116700550863627710",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时11分"
+        },
+        {
+          "title": "从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？",
+          "url": "https://www.zhihu.com/question/2116700550863627710",
+          "source": "知乎",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "14时01分"
+        }
+      ]
+    },
+    {
       "keyword_group": "美债",
       "match_count": 3,
       "titles": [
@@ -758,8 +784,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
+          "appearance_count": 4,
+          "time_info": "[08时11分 ~ 20时07分]"
         },
         {
           "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
