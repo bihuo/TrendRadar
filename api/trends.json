@@ -1,814 +1,55 @@
 {
-  "generated_at": "2026-12-18T20:07:03.057731+08:00",
-  "total_titles_processed": 1001,
+  "generated_at": "2026-12-19T01:57:25.352344+08:00",
+  "total_titles_processed": 303,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "特朗普",
-      "match_count": 34,
-      "titles": [
-        {
-          "title": "如何看待美国总统特朗普在《爱泼斯坦档案透明法案 II》即将生效前几分钟将其否决？",
-          "url": "https://www.zhihu.com/question/2116885433758111387",
-          "source": "知乎",
-          "ranks": [
-            3,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[08时11分 ~ 20时07分]"
-        },
-        {
-          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
-          "url": "https://wallstreetcn.com/articles/3788371",
-          "source": "华尔街见闻",
-          "ranks": [
-            7,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[08时11分 ~ 20时07分]"
-        },
-        {
-          "title": "美国国务院经济事务官员Helberg将离开特朗普政府。（ABC）",
-          "url": "https://wallstreetcn.com/livenews/3217166",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "特朗普：我们赢了伊朗战争 且充分控制海峡",
-          "url": "https://flash.jin10.com/detail/20261218041959380800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "金十提示：美国总统特朗普结束讲话。",
-          "url": "https://flash.jin10.com/detail/20261218041809919800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "被特朗普点名敲打，赖清德大事不好了",
-          "url": "https://news.ifeng.com/c/8yx89VF620j",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时01分 ~ 20时07分]"
-        },
-        {
-          "title": "特朗普公开批评自己提名的美联储主席：我很失望",
-          "url": "https://news.ifeng.com/c/8yx1nwXCMin",
-          "source": "凤凰网",
-          "ranks": [
-            9,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时01分 ~ 20时07分]"
-        },
-        {
-          "title": "24小时内，特朗普的一个重大失败",
-          "url": "https://news.ifeng.com/c/8ywpRzFbks1",
-          "source": "凤凰网",
-          "ranks": [
-            6,
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
-        },
-        {
-          "title": "特朗普：若美不卖 中国很快能造好芯片",
-          "url": "https://www.toutiao.com/trending/7720094208261901887/",
-          "source": "今日头条",
-          "ranks": [
-            8,
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[04时59分 ~ 08时11分]"
-        },
-        {
-          "title": "国际油价大幅收涨超4% 特朗普重申美联储应降低利率 | 环球市场",
-          "url": "https://www.cls.cn/detail/2565543",
-          "source": "财联社热门",
-          "ranks": [
-            10,
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
-        },
-        {
-          "title": "美国总统特朗普：我们在伊朗问题上取得了胜利，油价下跌了，我们完全控制了霍尔木兹海峡。",
-          "url": "https://flash.jin10.com/detail/20261218041729268800",
-          "source": "金十数据",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：除非内容合适，否则我不会签署《国防授权法案》。",
-          "url": "https://flash.jin10.com/detail/20261218041659875800",
-          "source": "金十数据",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "特朗普的否决被否决",
-          "url": "https://www.toutiao.com/trending/7720350558285070886/",
-          "source": "今日头条",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "特朗普：如果美国不卖，中国很快就能造出非常好的芯片",
-          "url": "https://wallstreetcn.com/articles/3788314",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "美国总统特朗普：如果美国国务卿鲁比奥和美国副总统万斯搭档竞选，那就太好了。",
-          "url": "https://flash.jin10.com/detail/20261218041217907800",
-          "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：据我所知，商务部长今天（在国会听证会上）表现非常好。",
-          "url": "https://wallstreetcn.com/livenews/3217095",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "施压升级？特朗普再次“开炮”：美联储应降息 对沃什感到失望！",
-          "url": "https://www.cls.cn/detail/2565570",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
-          "title": "特朗普：对沃什迄今为止的表现感到失望",
-          "url": "https://flash.jin10.com/detail/20261218041215277800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：我认为不必对美国商务部长卢特尼克发布赦免令。",
-          "url": "https://flash.jin10.com/detail/20261218040931968800",
-          "source": "金十数据",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：他们非常政治化，美联储就是高度政治化的。",
-          "url": "https://flash.jin10.com/detail/20261218040827960800",
-          "source": "金十数据",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普重申美联储应降低利率：我们应该拥有最低的利率。 如果美联储开始降息，我们将迅速开始偿还债务。 我对美联储非常失望。 对美联储主席沃什担任美联储主席的表现迄今感到失望。 美联储高度政治化。",
-          "url": "https://wallstreetcn.com/livenews/3217091",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：迄今为止对沃什担任美联储主席的表现感到失望。",
-          "url": "https://flash.jin10.com/detail/20261218040701482800",
-          "source": "金十数据",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普宣扬今日的股市涨幅。",
-          "url": "https://wallstreetcn.com/livenews/3217090",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：将否决民主党提出的增税提案。",
-          "url": "https://flash.jin10.com/detail/20261218040632393800",
-          "source": "金十数据",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：不知道美联储是否有能力做到。",
-          "url": "https://flash.jin10.com/detail/20261218040515008800",
-          "source": "金十数据",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：如果美联储开始降息，我们将迅速开始偿还债务。",
-          "url": "https://flash.jin10.com/detail/20261218040427790800",
-          "source": "金十数据",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：我们应该拥有最低的利率。",
-          "url": "https://flash.jin10.com/detail/20261218040340935800",
-          "source": "金十数据",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "继美国众议院之后，参议院也推翻总统特朗普“否决爱泼斯坦法案”的做法。",
-          "url": "https://wallstreetcn.com/livenews/3217083",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：人工智能护栏将防止违反规则和规定。",
-          "url": "https://flash.jin10.com/detail/20261218035541803800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "特朗普下周二将在佛州会见以色列新总理埃森科特",
-          "url": "https://flash.jin10.com/detail/20261218035504877800",
-          "source": "金十数据",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国总统特朗普：（有关芯片问题）我们必须加强相关法律。",
-          "url": "https://flash.jin10.com/detail/20261218035226671800",
-          "source": "金十数据",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美国众议院推翻特朗普对爱泼斯坦档案公开法案的否决",
-          "url": "https://wallstreetcn.com/livenews/3217010",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "美国商务部长卢特尼克：此前并不知晓总统特朗普在交易英伟达股票。",
-          "url": "https://wallstreetcn.com/livenews/3217009",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "特朗普建议领导人把玻璃席牌带回家",
-          "url": "https://www.toutiao.com/trending/7719228040437448755/",
-          "source": "今日头条",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美股",
-      "match_count": 13,
+      "match_count": 4,
       "titles": [
-        {
-          "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
-          "url": "https://wallstreetcn.com/articles/3788231",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时01分 ~ 04时59分]"
-        },
-        {
-          "title": "【早报】深夜全线爆发！美股、原油、黄金集体大涨；英伟达市值，一夜暴增超2万亿元；“大空头”转向做多英伟达",
-          "url": "https://www.cls.cn/detail/2565550",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
-        },
-        {
-          "title": "美股收盘：英伟达升近12%带动科技股狂飙 纳指涨超4%领跑三大指数",
-          "url": "https://www.cls.cn/detail/2565533",
-          "source": "财联社热门",
-          "ranks": [
-            4,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
-        },
-        {
-          "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
-          "url": "https://wallstreetcn.com/articles/3788285",
-          "source": "华尔街见闻",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时01分 ~ 04时59分]"
-        },
-        {
-          "title": "美元指数跌超0.5%，日元涨超0.4%、美股盘前短线显著上涨",
-          "url": "https://wallstreetcn.com/livenews/3217103",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "全球市场年底将迎来1400亿美元买盘 再平衡操作预计促美股上涨",
-          "url": "https://www.cls.cn/detail/2565765",
-          "source": "财联社热门",
-          "ranks": [
-            9,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时01分 ~ 20时07分]"
-        },
-        {
-          "title": "美股三大期指集体走高 AI芯片股延续反弹 美光财报即将登场 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2565387",
-          "source": "财联社热门",
-          "ranks": [
-            8,
-            7,
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时01分 ~ 14时01分]"
-        },
         {
           "title": "系好安全带，今夜，美股史上最大规模期权到期！",
           "url": "https://wallstreetcn.com/articles/3788431",
           "source": "华尔街见闻",
           "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时06分 ~ 20时07分]"
-        },
-        {
-          "title": "美股费城半导体指数涨8%，英伟达涨12.25%，博通涨7.39%，美光涨5.55%，英特尔涨8.30%，AMD涨10.77%，高通涨5.67%，台积电涨6.88%，阿斯麦涨4.81%。",
-          "url": "https://wallstreetcn.com/livenews/3217096",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
+            5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时59分"
+          "time_info": "01时57分"
         },
         {
-          "title": "高盛预计AI投资增速将见顶，美股面临重新定价风险",
-          "url": "https://www.cls.cn/detail/2565416",
+          "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2566535",
           "source": "财联社热门",
           "ranks": [
-            13
+            5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时59分"
+          "time_info": "01时57分"
         },
         {
-          "title": "美股全线大涨 纳指涨超4%",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%85%A8%E7%BA%BF%E5%A4%A7%E6%B6%A8+%E7%BA%B3%E6%8C%87%E6%B6%A8%E8%B6%854%25",
-          "source": "百度热搜",
+          "title": "金十图示：2026年12月18日（周五）美股热门股票行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20261219013134182800",
+          "source": "金十数据",
           "ranks": [
-            15
+            14
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时11分"
+          "time_info": "01时57分"
         },
         {
-          "title": "美股三大指数大幅收涨",
-          "url": "https://www.douyin.com/hot/2814883",
-          "source": "抖音",
+          "title": "金十图示：2026年12月18日（周五）热门中概股行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20261219013022583800",
+          "source": "金十数据",
           "ranks": [
             16
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "英伟达美股盘前大涨",
-          "url": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E7%BE%8E%E8%82%A1%E7%9B%98%E5%89%8D%E5%A4%A7%E6%B6%A8&t=31&band_rank=18&Refer=top",
-          "source": "微博",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 10,
-      "titles": [
-        {
-          "title": "“数量堪比海中鱼群”！伊朗首次展示霍尔木兹海峡水雷",
-          "url": "https://original.ifeng.com/c/8yx75JPhQPU",
-          "source": "凤凰网",
-          "ranks": [
-            4,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时01分 ~ 20时07分]"
-        },
-        {
-          "title": "英国政府：外交大臣米利班德将寻求通过外交途径解决伊朗冲突，并恢复霍尔木兹海峡的安全航行。",
-          "url": "https://flash.jin10.com/detail/20261218080148181800",
-          "source": "金十数据",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "据伊朗媒体Fars News：伊朗革命卫队称，第四艘违规油轮在霍尔木兹海峡发生爆炸。",
-          "url": "https://flash.jin10.com/detail/20261218042025687800",
-          "source": "金十数据",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "伊朗外长：不会向敌人的经济压力屈服",
-          "url": "https://flash.jin10.com/detail/20261218041507995800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "伊朗外长：不会向敌人的经济压力屈服",
-          "url": "https://wallstreetcn.com/livenews/3217097",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "据半岛电视台：卡塔尔总理表示，多哈将继续在美国和伊朗之间进行调解。",
-          "url": "https://flash.jin10.com/detail/20261218134703583800",
-          "source": "金十数据",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        },
-        {
-          "title": "据伊朗伊斯兰共和国通讯社（IRNA）：飞行雷达数据显示，沙特阿拉伯部分机场的航空交通已停止。",
-          "url": "https://flash.jin10.com/detail/20261218075350908800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "据伊朗伊斯兰共和国通讯社（IRNA）：沙特主导的联盟声称拦截了两架也门无人机。",
-          "url": "https://flash.jin10.com/detail/20261218074503042800",
-          "source": "金十数据",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "伊朗外长阿拉格齐：地区内所有美国基地已被摧毁，那些声称伊朗没有海军和空军的人，仅在地面上就损失了90架飞机。 美国敦促经济合作组织成员国派低级别代表团出席，并阻挠了一些领导人的航班，但他们还是来到了伊朗。 波斯湾国家将不再依赖美国为其提供安全保障。",
-          "url": "https://wallstreetcn.com/livenews/3217082",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "伊朗称霍尔木兹海峡以东一艘船只触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3217077",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "OpenAI 发明了新数学工具”算术张量几何“，是否意味着 2030 菲尔兹奖已经提前锁定一席？",
-          "url": "https://www.zhihu.com/question/2116265796653545099",
-          "source": "知乎",
-          "ranks": [
-            8,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时01分 ~ 04时59分]"
-        },
-        {
-          "title": "GPT-6.3 Astra 提升这么大，为什么 OpenAI 只加 0.1 不叫 GPT-7？",
-          "url": "https://www.zhihu.com/question/2116592233424085238",
-          "source": "知乎",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[20时06分 ~ 20时07分]"
-        },
-        {
-          "title": "美国四州起诉OpenAI等AI企业",
-          "url": "https://search.bilibili.com/all?keyword=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A",
-          "source": "bilibili 热搜",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时01分"
-        },
-        {
-          "title": "美国四州起诉OpenAI等AI企业",
-          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E5%9B%BD%E5%9B%9B%E5%B7%9E%E8%B5%B7%E8%AF%89OpenAI%E7%AD%89AI%E4%BC%81%E4%B8%9A&t=31&band_rank=20&Refer=top",
-          "source": "微博",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "美国参议员致函 Anthropic、OpenAI等五家科技公司问询隐私保护措施。",
-          "url": "https://wallstreetcn.com/livenews/3217140",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "00 后交大「本质哥」全网求见梁文锋，声称让周受资当 CFO，如何看待其创业构想？为何引发创投圈热议？",
-          "url": "https://www.zhihu.com/question/2116658830516016963",
-          "source": "知乎",
-          "ranks": [
-            1,
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[14时01分 ~ 20时07分]"
-        },
-        {
-          "title": "DeepSeekV4.1Flash发布",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
-          "source": "贴吧",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时01分 ~ 08时11分]"
-        },
-        {
-          "title": "实测结果来看，Deepseek v4.1flash1214 究竟怎么样？",
-          "url": "https://www.zhihu.com/question/2116700550863627710",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时11分"
-        },
-        {
-          "title": "从实测结果来看，Deepseek v4.1 flash 1214 究竟怎么样？",
-          "url": "https://www.zhihu.com/question/2116700550863627710",
-          "source": "知乎",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "14时01分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
-          "url": "https://wallstreetcn.com/articles/3788332",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[08时11分 ~ 20时07分]"
-        },
-        {
-          "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
-          "url": "https://wallstreetcn.com/articles/3788332",
-          "source": "华尔街见闻",
-          "ranks": [
-            4,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时01分 ~ 04时59分]"
-        },
-        {
-          "title": "两年期美债收益率涨超8个基点",
-          "url": "https://wallstreetcn.com/livenews/3217098",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
+          "time_info": "01时57分"
         }
       ]
     },
@@ -817,72 +58,116 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？",
-          "url": "https://www.zhihu.com/question/2116651805094437071",
+          "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+          "url": "https://www.zhihu.com/question/2117209904180207647",
           "source": "知乎",
           "ranks": [
-            6,
-            17
+            11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时11分 ~ 14时01分]"
+          "appearance_count": 1,
+          "time_info": "01时57分"
         },
         {
-          "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
-          "url": "https://wallstreetcn.com/articles/3788279",
-          "source": "华尔街见闻",
+          "title": "谷歌推出Gemini Helium人工智能模型，可降低编程成本。",
+          "url": "https://wallstreetcn.com/livenews/3217755",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时57分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "OpenAI推出面向营销领域的ChatGPT。",
+          "url": "https://wallstreetcn.com/livenews/3217769",
+          "source": "华尔街见闻-快讯",
           "ranks": [
             8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "01时01分"
+          "time_info": "01时57分"
+        },
+        {
+          "title": "OpenAI：推出具备全双工视频能力的GPT‑LIVE‑1.2。",
+          "url": "https://wallstreetcn.com/livenews/3217750",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时57分"
         }
       ]
     },
     {
-      "keyword_group": "美元",
+      "keyword_group": "特朗普",
       "match_count": 2,
       "titles": [
         {
-          "title": "美元指数17日下跌",
-          "url": "https://flash.jin10.com/detail/20261218043601730800",
-          "source": "金十数据",
+          "title": "共和党罕见倒戈！美众院压倒性投票推翻特朗普爱泼斯坦文件公开法案否决",
+          "url": "https://wallstreetcn.com/articles/3788371",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时57分"
+        },
+        {
+          "title": "特朗普涉台表态，对“台独”意味着什么？",
+          "url": "https://news.ifeng.com/c/8yxoppIWrfI",
+          "source": "凤凰网",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时57分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
+          "url": "https://wallstreetcn.com/articles/3788332",
+          "source": "华尔街见闻",
           "ranks": [
             2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时59分"
-        },
-        {
-          "title": "美元指数DXY日内跌幅达0.50%，现报106.06。",
-          "url": "https://flash.jin10.com/detail/20261218034645038800",
-          "source": "金十数据",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时59分"
+          "time_info": "01时57分"
         }
       ]
     },
     {
-      "keyword_group": "claude",
+      "keyword_group": "伊朗",
       "match_count": 1,
       "titles": [
         {
-          "title": "Anthropic在其他应用中新增Claude快速书写听写功能。",
-          "url": "https://wallstreetcn.com/livenews/3217073",
-          "source": "华尔街见闻-快讯",
+          "title": "欧盟呼吁伊朗停止袭击商船，称单日至少八艘船只遇袭。",
+          "url": "https://flash.jin10.com/detail/20261219011042691800",
+          "source": "金十数据",
           "ranks": [
-            29
+            27
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "04时59分"
+          "time_info": "01时57分"
         }
       ]
     }
