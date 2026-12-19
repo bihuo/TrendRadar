@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T08:58:34.101813+08:00",
-  "total_titles_processed": 544,
+  "generated_at": "2026-12-19T13:53:31.436754+08:00",
+  "total_titles_processed": 760,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 23,
+      "match_count": 35,
       "titles": [
         {
           "title": "特朗普：我无法想象卢特尼克需要特赦",
@@ -14,7 +14,7 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -52,6 +52,17 @@
           "time_info": "01时57分"
         },
         {
+          "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
+          "url": "https://wallstreetcn.com/articles/3788491",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "美国总统特朗普：将与韩国总统李在明讨论贸易和赤字问题。",
           "url": "https://flash.jin10.com/detail/20261219052154975800",
           "source": "金十数据",
@@ -61,6 +72,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时27分"
+        },
+        {
+          "title": "特朗普：芯片是中国台湾制造的",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E8%8A%AF%E7%89%87%E6%98%AF%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E5%88%B6%E9%80%A0%E7%9A%84",
+          "source": "百度热搜",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
         },
         {
           "title": "美国总统特朗普：我想和韩国总统李在明谈谈生意。",
@@ -85,6 +107,28 @@
           "time_info": "[05时27分 ~ 08时58分]"
         },
         {
+          "title": "担忧可能激怒白宫，欧盟劝泽连斯基软化对特朗普态度",
+          "url": "https://news.ifeng.com/c/8yyseMhz75L",
+          "source": "凤凰网",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
+          "title": "特朗普说芯片产自中国台湾",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%8A%AF%E7%89%87%E4%BA%A7%E8%87%AA%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%23&t=31&band_rank=7&Refer=top",
+          "source": "微博",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "美国总统特朗普：和韩国总统李在明保持良好关系。",
           "url": "https://flash.jin10.com/detail/20261219051259012800",
           "source": "金十数据",
@@ -94,6 +138,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时27分"
+        },
+        {
+          "title": "特朗普：中美关系处于历史最佳水平",
+          "url": "https://www.toutiao.com/trending/7720832777762901547/",
+          "source": "今日头条",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
         },
         {
           "title": "美国总统特朗普：与加拿大的谈判仍有一段路要走。",
@@ -113,7 +168,7 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -151,13 +206,46 @@
           "time_info": "05时27分"
         },
         {
+          "title": "特朗普与李在明举行会晤",
+          "url": "https://www.douyin.com/hot/2817854",
+          "source": "抖音",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
+          "title": "特朗普：芯片产自中国 确切说是中国台湾",
+          "url": "https://flash.jin10.com/detail/20261219121830584800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
+          "title": "特朗普再提驻韩美军费用问题 暗示韩国应当承担更多驻韩美军费用",
+          "url": "https://wallstreetcn.com/livenews/3217925",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "卢特尼克此前听证会上多次指责贝森特 特朗普称两人已谈妥",
           "url": "https://flash.jin10.com/detail/20261219060213582800",
           "source": "金十数据",
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -168,9 +256,20 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
+        },
+        {
+          "title": "特朗普最狠敲竹杠 韩国人脸都要绿了",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%9C%80%E7%8B%A0%E6%95%B2%E7%AB%B9%E6%9D%A0+%E9%9F%A9%E5%9B%BD%E4%BA%BA%E8%84%B8%E9%83%BD%E8%A6%81%E7%BB%BF%E4%BA%86",
+          "source": "百度热搜",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
         },
         {
           "title": "美国总统特朗普：我现在是有史以来最受欢迎的。当我支持一位共和党人时，那位共和党人总是赢。",
@@ -179,7 +278,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -190,7 +289,7 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -201,7 +300,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -217,13 +316,46 @@
           "time_info": "05时27分"
         },
         {
+          "title": "韩国官员：美国总统特朗普与韩国总统李在明同意，两国将继续就如何应对不断扩大的贸易逆差进行磋商。",
+          "url": "https://flash.jin10.com/detail/20261219111833372800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
+          "title": "韩国官员：特朗普与韩国总统李在明重申了对两国造船业合作的承诺。",
+          "url": "https://flash.jin10.com/detail/20261219111737103800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
+          "title": "韩国官员：韩国总统李在明要求特朗普推动核动力潜艇、核能等议题取得进展。",
+          "url": "https://flash.jin10.com/detail/20261219111556201800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "特朗普再度威胁撤出韩国",
           "url": "https://flash.jin10.com/detail/20261219054431594800",
           "source": "金十数据",
           "ranks": [
             27
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -234,7 +366,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -245,7 +377,7 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -256,7 +388,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         }
@@ -264,7 +396,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 14,
+      "match_count": 15,
       "titles": [
         {
           "title": "系好安全带，今夜，美股史上最大规模期权到期！",
@@ -276,8 +408,8 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时57分 ~ 08时58分]"
+          "appearance_count": 4,
+          "time_info": "[01时57分 ~ 13时53分]"
         },
         {
           "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
@@ -286,20 +418,21 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时58分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时58分 ~ 13时53分]"
         },
         {
           "title": "美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿",
           "url": "https://www.cls.cn/detail/2566695",
           "source": "财联社热门",
           "ranks": [
-            4
+            4,
+            5
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时58分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时58分 ~ 13时53分]"
         },
         {
           "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
@@ -307,11 +440,12 @@
           "source": "财联社热门",
           "ranks": [
             5,
-            7
+            7,
+            11
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时57分 ~ 08时58分]"
+          "appearance_count": 4,
+          "time_info": "[01时57分 ~ 13时53分]"
         },
         {
           "title": "本周，美股费城半导体指数累涨10.8%，存储芯片指数涨9.2%，光通信网络指数涨15.5%，半导体设备指数涨10.4%，科技股七巨头指数涨4.3%、超大市值科技股指数涨7.2%。标普累涨约3.3%，道指涨1.2%，纳斯达克100指数涨5.5%。 标普500指数初步收涨1.4%，能源板块涨2.3%，可选消费板块涨2.1%，科技板块涨1.7%。 纳斯达克100指数初步收涨1.5%，成分股中，Applovin初步收涨9.4%，CoreWeave涨7.7%，Axon涨6.3%，CrowdStrike涨5.8%，思科涨4.6%，西部数据跌3.8%，闪迪跌4.5%，美光跌6.2%。",
@@ -325,13 +459,24 @@
           "time_info": "05时27分"
         },
         {
+          "title": "一图读懂：华尔街十大投行如何看明年美股",
+          "url": "https://www.cls.cn/detail/2566713",
+          "source": "财联社热门",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "周五（12月18日），美股光通信与网络指数涨0.67%，报85.18点，本周累计上涨16.01%。 周五当天，成分股AXT股份收涨6.9%，思科涨4.59%，Lightwave Logic股份涨3.81%表现第三，诺基亚ADR涨2.45%、高意公司Coherent涨2.08%表现靠前，Credo则收跌4.41%跌幅第二大，应用光电公司跌4.94%。",
           "url": "https://wallstreetcn.com/livenews/3217880",
           "source": "华尔街见闻-快讯",
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -353,7 +498,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -397,7 +542,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -427,7 +572,7 @@
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？",
@@ -445,11 +590,23 @@
           "url": "https://www.zhihu.com/question/2117209904180207647",
           "source": "知乎",
           "ranks": [
-            11
+            11,
+            20
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时57分 ~ 08时58分]"
+          "appearance_count": 4,
+          "time_info": "[01时57分 ~ 13时53分]"
+        },
+        {
+          "title": "如何评价 Gemini Helium(氦)？",
+          "url": "https://www.zhihu.com/question/2117404292034343238",
+          "source": "知乎",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
         },
         {
           "title": "谷歌推出Gemini Helium人工智能模型，可降低编程成本。",
@@ -469,7 +626,7 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         }
@@ -477,7 +634,7 @@
     },
     {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 3,
+      "match_count": 5,
       "titles": [
         {
           "title": "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月",
@@ -486,7 +643,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -502,6 +659,17 @@
           "time_info": "01时57分"
         },
         {
+          "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步",
+          "url": "https://www.cls.cn/detail/2566671",
+          "source": "财联社热门",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
+        {
           "title": "OpenAI：推出具备全双工视频能力的GPT‑LIVE‑1.2。",
           "url": "https://wallstreetcn.com/livenews/3217750",
           "source": "华尔街见闻-快讯",
@@ -511,12 +679,23 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "01时57分"
+        },
+        {
+          "title": "ChatGPT Skydive登陆Windows",
+          "url": "https://search.bilibili.com/all?keyword=ChatGPT%20Skydive",
+          "source": "bilibili 热搜",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
         }
       ]
     },
     {
       "keyword_group": "美债",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
@@ -530,6 +709,17 @@
           "time_info": "[01时57分 ~ 05时27分]"
         },
         {
+          "title": "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 | Alpha峰会",
+          "url": "https://wallstreetcn.com/articles/3788329",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时58分 ~ 13时53分]"
+        },
+        {
           "title": "热门美债交易押注10年期收益率即将跌破4%",
           "url": "https://wallstreetcn.com/livenews/3217829",
           "source": "华尔街见闻-快讯",
@@ -541,22 +731,33 @@
           "time_info": "05时27分"
         },
         {
-          "title": "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 | Alpha峰会",
-          "url": "https://wallstreetcn.com/articles/3788329",
-          "source": "华尔街见闻",
+          "title": "国际问题评论员杨希雨：2027年最明确的“黑天鹅”事件可能是美债，紧盯2027年下半年美国政府关门风险",
+          "url": "https://wallstreetcn.com/livenews/3217910",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            8
+            29
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "08时58分"
+          "time_info": "13时53分"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "据伊朗Press TV：内塔尼亚胡下台了，但一切真的有所改变吗？从持续袭击加沙到对伊朗采取强硬立场，以色列总理埃森科特上台究竟意味着真正的变革，还是仅仅换了一位领导人？",
+          "url": "https://flash.jin10.com/detail/20261219132257971800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时53分"
+        },
         {
           "title": "伊朗质疑柏林会议成效 呼吁谴责军事侵略",
           "url": "https://flash.jin10.com/detail/20261219080647295800",
@@ -564,7 +765,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         },
@@ -594,18 +795,30 @@
     },
     {
       "keyword_group": "金价",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "周大福回应内地门店数量减少：更注重质量而非数量，不同产品组合应对金价波动",
           "url": "https://m.thepaper.cn/newsDetail_forward_34730481",
           "source": "澎湃新闻",
           "ranks": [
-            13
+            13,
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时58分 ~ 13时53分]"
+        },
+        {
+          "title": "金价从最拥挤到被低估，翻身就近了吗？｜大师复盘",
+          "url": "https://flash.jin10.com/detail/20261219124823950800",
+          "source": "金十数据",
+          "ranks": [
+            10
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "08时58分"
+          "time_info": "13时53分"
         },
         {
           "title": "国际金价周五跌约1%，本周累跌约2%",
@@ -614,7 +827,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时58分"
         }
