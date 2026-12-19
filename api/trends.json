@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T00:12:46.283281+08:00",
-  "total_titles_processed": 311,
+  "generated_at": "2026-12-20T04:01:14.944452+08:00",
+  "total_titles_processed": 391,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 10,
+      "match_count": 11,
       "titles": [
         {
           "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
@@ -15,19 +15,20 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
-          "title": "特朗普警告韩国：如不消除对美贸易顺差，美国就撤军",
-          "url": "https://news.ifeng.com/c/8yz7uKPmleg",
-          "source": "凤凰网",
+          "title": "特朗普警告韩国不给钱就撤军",
+          "url": "https://www.douyin.com/hot/2817922",
+          "source": "抖音",
           "ranks": [
-            3
+            5,
+            4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "特朗普：美中关系有史以来最好",
@@ -37,8 +38,8 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "特朗普称中国台湾让台当局气急败坏",
@@ -48,30 +49,42 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
-          "title": "特朗普警告韩国不给钱就撤军",
-          "url": "https://www.douyin.com/hot/2817922",
-          "source": "抖音",
+          "title": "如何看待特朗普称「芯片产自中国，准确的说是中国台湾，有什么理由不卖芯片给出产芯片的国家」？",
+          "url": "https://www.zhihu.com/question/2117742550350160135",
+          "source": "知乎",
           "ranks": [
-            5
+            1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 2,
+          "time_info": "[04时00分 ~ 04时01分]"
+        },
+        {
+          "title": "特朗普警告韩国：如不消除对美贸易顺差，美国就撤军",
+          "url": "https://news.ifeng.com/c/8yz7uKPmleg",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "特朗普说芯片产自中国台湾",
           "url": "https://www.toutiao.com/trending/7720983338218950171/",
           "source": "今日头条",
           "ranks": [
-            8
+            8,
+            10
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "“92%的MAGA支持特朗普，但不少人认为他对俄太宽容”",
@@ -81,8 +94,19 @@
             9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "美国总统特朗普家族的阿联酋商业伙伴被指在争夺委内瑞拉金矿的过程中获得了“捷径”。（华尔街日报）",
+          "url": "https://wallstreetcn.com/livenews/3217988",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "特朗普说不卖给中国芯片相当荒唐",
@@ -105,45 +129,48 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时12分"
-        },
-        {
-          "title": "美国总统特朗普家族的阿联酋商业伙伴被指在争夺委内瑞拉金矿的过程中获得了“捷径”。（华尔街日报）",
-          "url": "https://wallstreetcn.com/livenews/3217988",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
           "url": "https://www.zhihu.com/question/2117543860473684943",
           "source": "知乎",
           "ranks": [
-            3
+            3,
+            4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "“梁文锋投的项目，一个都看不懂”",
           "url": "https://wallstreetcn.com/articles/3788505",
           "source": "华尔街见闻",
           "ranks": [
-            10
+            10,
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "梁文锋投的项目为何让投资人看不懂",
+          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82",
+          "source": "百度热搜",
+          "ranks": [
+            25,
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
           "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
@@ -153,76 +180,37 @@
             12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 04时01分]"
         },
         {
-          "title": "梁文锋投的项目为何让投资人看不懂",
-          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82",
-          "source": "百度热搜",
+          "title": "怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？",
+          "url": "https://www.zhihu.com/question/2117571799584133320",
+          "source": "知乎",
           "ranks": [
-            25
+            14
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
-          "url": "https://wallstreetcn.com/articles/3788416",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        },
-        {
-          "title": "美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿",
-          "url": "https://www.cls.cn/detail/2566695",
-          "source": "财联社热门",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        },
-        {
-          "title": "一图读懂：华尔街十大投行如何看明年美股",
-          "url": "https://www.cls.cn/detail/2566713",
-          "source": "财联社热门",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        },
-        {
-          "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2566535",
-          "source": "财联社热门",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 2,
+          "time_info": "[04时00分 ~ 04时01分]"
         }
       ]
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 3,
+      "match_count": 5,
       "titles": [
+        {
+          "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3217993",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
         {
           "title": "伊朗频频声称船只触雷，外媒调查却指向不同答案",
           "url": "https://flash.jin10.com/detail/20261219224253583800",
@@ -246,15 +234,104 @@
           "time_info": "00时12分"
         },
         {
-          "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3217993",
-          "source": "华尔街见闻-快讯",
+          "title": "巴基斯坦外长：与伊朗外长阿拉格齐在通话中讨论了欧亚区域会议成果及缓和局势的努力。",
+          "url": "https://flash.jin10.com/detail/20261220012056410800",
+          "source": "金十数据",
           "ranks": [
-            20
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        },
+        {
+          "title": "巴基斯坦外交部：外交部长在与伊朗外长阿拉格齐通话时强调，外交是实现持久和平的唯一途径。",
+          "url": "https://flash.jin10.com/detail/20261220010957937800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "04时01分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+          "url": "https://wallstreetcn.com/articles/3788416",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "美股收盘：三大指数均涨超1% Anthropic劲升近13%市值首破2万亿",
+          "url": "https://www.cls.cn/detail/2566695",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "一图读懂：华尔街十大投行如何看明年美股",
+          "url": "https://www.cls.cn/detail/2566713",
+          "source": "财联社热门",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2566535",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
+          "url": "https://wallstreetcn.com/articles/3788443",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
+          "url": "https://wallstreetcn.com/articles/3788500",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[04时00分 ~ 04时01分]"
         }
       ]
     },
@@ -270,25 +347,25 @@
             10
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
         }
       ]
     },
     {
-      "keyword_group": "美债",
+      "keyword_group": "claude",
       "match_count": 1,
       "titles": [
         {
-          "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
-          "url": "https://wallstreetcn.com/articles/3788443",
-          "source": "华尔街见闻",
+          "title": "Anthropic(ANT.O)：部分用户无法在Claude iOS应用中使用Apple登录。我们正在调查Claude iOS应用中使用Apple登录的问题。",
+          "url": "https://flash.jin10.com/detail/20261220020000507800",
+          "source": "金十数据",
           "ranks": [
-            8
+            18
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时12分"
+          "time_info": "04时01分"
         }
       ]
     }
