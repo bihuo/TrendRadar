@@ -1,12 +1,25 @@
 {
-  "generated_at": "2026-12-20T09:32:21.899129+08:00",
-  "total_titles_processed": 565,
+  "generated_at": "2026-12-20T15:18:49.709538+08:00",
+  "total_titles_processed": 781,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 23,
+      "match_count": 28,
       "titles": [
+        {
+          "title": "特朗普：美中关系有史以来最好",
+          "url": "https://www.cls.cn/detail/2566852",
+          "source": "财联社热门",
+          "ranks": [
+            5,
+            3,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 6,
+          "time_info": "[00时12分 ~ 15时18分]"
+        },
         {
           "title": "结束对伊朗战事、废除特朗普关税...美国民主党公布新国会“100小时议程”",
           "url": "https://wallstreetcn.com/articles/3788491",
@@ -26,18 +39,6 @@
             5,
             4,
             2
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时12分 ~ 09时32分]"
-        },
-        {
-          "title": "特朗普：美中关系有史以来最好",
-          "url": "https://www.cls.cn/detail/2566852",
-          "source": "财联社热门",
-          "ranks": [
-            5,
-            3
           ],
           "is_new": false,
           "appearance_count": 5,
@@ -78,37 +79,15 @@
           "time_info": "[00时12分 ~ 06时49分]"
         },
         {
-          "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
-          "url": "https://www.zhihu.com/question/2117742550350160135",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "09时32分"
-        },
-        {
-          "title": "“特朗普并非是口误”",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D",
-          "source": "百度热搜",
-          "ranks": [
-            5
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "09时32分"
-        },
-        {
           "title": "谁怂恿特朗普打伊朗？美国民主党要查了",
           "url": "https://news.ifeng.com/c/8z0AR9652fz",
           "source": "凤凰网",
           "ranks": [
             5
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "09时32分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时32分 ~ 15时18分]"
         },
         {
           "title": "特朗普：美国不生产芯片，芯片是中国造，来自中国台湾",
@@ -119,8 +98,42 @@
             3
           ],
           "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[06时49分 ~ 15时18分]"
+        },
+        {
+          "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
+          "url": "https://wallstreetcn.com/articles/3788518",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "“特朗普并非是口误”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%89%B9%E6%9C%97%E6%99%AE%E5%B9%B6%E9%9D%9E%E6%98%AF%E5%8F%A3%E8%AF%AF%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "09时32分"
+        },
+        {
+          "title": "如何看待特朗普称「芯片是在中国生产的，准确说是中国台湾，我们讨论不把芯片卖给生产芯片的地方相当荒唐」？",
+          "url": "https://www.zhihu.com/question/2117742550350160135",
+          "source": "知乎",
+          "ranks": [
+            1,
+            6
+          ],
+          "is_new": false,
           "appearance_count": 2,
-          "time_info": "[06时49分 ~ 09时32分]"
+          "time_info": "[09时32分 ~ 15时18分]"
         },
         {
           "title": "特朗普说芯片产自中国台湾",
@@ -158,6 +171,17 @@
           "time_info": "[00时12分 ~ 06时49分]"
         },
         {
+          "title": "特朗普：我们不把芯片卖给那个生产芯片的地方，相当荒唐",
+          "url": "https://news.ifeng.com/c/8z09xOfADbp",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[09时32分 ~ 15时18分]"
+        },
+        {
           "title": "特朗普：白宫透明度工作组发现更多敏感文件，将加快解密和公开进程",
           "url": "https://flash.jin10.com/detail/20261220045819849800",
           "source": "金十数据",
@@ -170,15 +194,15 @@
           "time_info": "[06时49分 ~ 09时32分]"
         },
         {
-          "title": "特朗普：我们不把芯片卖给那个生产芯片的地方，相当荒唐",
-          "url": "https://news.ifeng.com/c/8z09xOfADbp",
-          "source": "凤凰网",
+          "title": "台舆论称特朗普提中国台湾并非口误",
+          "url": "https://www.toutiao.com/trending/7720812050401771563/",
+          "source": "今日头条",
           "ranks": [
-            6
+            8
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "09时32分"
+          "time_info": "15时18分"
         },
         {
           "title": "美国总统特朗普：已要求约翰·所罗门及其团队留任至2027年1月28日。",
@@ -192,6 +216,17 @@
           "time_info": "06时49分"
         },
         {
+          "title": "特朗普戳破民进党幻想",
+          "url": "https://www.toutiao.com/trending/7720900651635245577/",
+          "source": "今日头条",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
           "title": "特朗普说不卖给中国芯片相当荒唐",
           "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90%23&t=31&band_rank=15&Refer=top",
           "source": "微博",
@@ -201,6 +236,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时12分"
+        },
+        {
+          "title": "高市早苗满面笑容持特朗普签名照",
+          "url": "https://www.toutiao.com/trending/7720852926318772274/",
+          "source": "今日头条",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
         },
         {
           "title": "特朗普政府不顾民主党反对，批准向以色列出售价值60亿美元的武器",
@@ -225,13 +271,24 @@
           "time_info": "06时49分"
         },
         {
+          "title": "特朗普明确表示台湾是中国的一部分",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%98%8E%E7%A1%AE%E8%A1%A8%E7%A4%BA%E5%8F%B0%E6%B9%BE%E6%98%AF%E4%B8%AD%E5%9B%BD%E7%9A%84%E4%B8%80%E9%83%A8%E5%88%86",
+          "source": "百度热搜",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
           "title": "特朗普称芯片是在中国台湾生产的",
           "url": "https://search.bilibili.com/all?keyword=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E8%8A%AF%E7%89%87%E6%98%AF%E5%9C%A8%E4%B8%AD%E5%9B%BD%E5%8F%B0%E6%B9%BE%E7%94%9F%E4%BA%A7%E7%9A%84",
           "source": "bilibili 热搜",
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时32分"
         },
@@ -253,7 +310,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时32分"
         },
@@ -264,84 +321,27 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时32分"
         }
       ]
     },
     {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 5,
+      "keyword_group": "伊朗",
+      "match_count": 13,
       "titles": [
         {
-          "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
-          "url": "https://www.zhihu.com/question/2117543860473684943",
-          "source": "知乎",
+          "title": "伊朗外长阿拉格齐与巴基斯坦副总理进行了电话交谈，讨论双边关系和最新地区动态。",
+          "url": "https://flash.jin10.com/detail/20261220144905489800",
+          "source": "金十数据",
           "ranks": [
-            3,
             4
           ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[00时12分 ~ 06时49分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
         },
-        {
-          "title": "怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？",
-          "url": "https://www.zhihu.com/question/2117571799584133320",
-          "source": "知乎",
-          "ranks": [
-            14,
-            5,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[04时00分 ~ 09时32分]"
-        },
-        {
-          "title": "“梁文锋投的项目，一个都看不懂”",
-          "url": "https://wallstreetcn.com/articles/3788505",
-          "source": "华尔街见闻",
-          "ranks": [
-            10,
-            9,
-            7,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时12分 ~ 09时32分]"
-        },
-        {
-          "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
-          "url": "https://news.ifeng.com/c/8yzGLsfqBEo",
-          "source": "凤凰网",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时12分 ~ 06时49分]"
-        },
-        {
-          "title": "梁文锋投的项目为何让投资人看不懂",
-          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82",
-          "source": "百度热搜",
-          "ranks": [
-            25,
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时12分 ~ 04时01分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "伊朗",
-      "match_count": 5,
-      "titles": [
         {
           "title": "伊朗革命卫队表示两艘油轮在霍尔木兹海峡触雷起火",
           "url": "https://wallstreetcn.com/livenews/3217993",
@@ -377,6 +377,50 @@
           "time_info": "00时12分"
         },
         {
+          "title": "伊朗总统佩泽希齐扬：我们希望能够在国内进行石油精炼和加工，并逐步扩大加工规模。即使未来我们的海上石油出口受到阻碍，我们也将通过目前正在设计和规划的其他路线继续出口。希望在剩余任期内，通过现有的合作与团结，共同推动石油、天然气、石油产品及油气田等领域的改革。希望各位一如既往地支持政府，继续与政府合作。我们也有义务支持各位及议会，与大家携手合作、共同前进。",
+          "url": "https://flash.jin10.com/detail/20261220135720503800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "伊朗总统佩泽希齐扬：政府准备在法律框架内解决问题。",
+          "url": "https://flash.jin10.com/detail/20261220135441039800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "伊朗总统佩泽希齐扬：敌人企图制造分裂和内部纷争，但我们将通过团结一致挫败敌人的图谋。",
+          "url": "https://flash.jin10.com/detail/20261220135433995800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "伊朗革命卫队：美国国务卿鲁比奥关于霍尔木兹海峡的所有言论堪称荒谬。",
+          "url": "https://flash.jin10.com/detail/20261220134635977800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
           "title": "巴基斯坦外长：与伊朗外长阿拉格齐在通话中讨论了欧亚区域会议成果及缓和局势的努力。",
           "url": "https://flash.jin10.com/detail/20261220012056410800",
           "source": "金十数据",
@@ -388,6 +432,17 @@
           "time_info": "04时01分"
         },
         {
+          "title": "伊朗革命卫队：在霍尔木兹海峡，没有任何国旗可以作为违法的保护伞，任何军事护航都不会被视为非法通行的许可。",
+          "url": "https://flash.jin10.com/detail/20261220134136985800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
           "title": "巴基斯坦外交部：外交部长在与伊朗外长阿拉格齐通话时强调，外交是实现持久和平的唯一途径。",
           "url": "https://flash.jin10.com/detail/20261220010957937800",
           "source": "金十数据",
@@ -397,12 +452,198 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "04时01分"
+        },
+        {
+          "title": "伊朗革命卫队：鲁比奥声称霍尔木兹海峡的船舶通行状况已恢复至正常水平的80%，这一说法毫无根据。",
+          "url": "https://flash.jin10.com/detail/20261220133557637800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "伊朗国家天然气公司供气协调事务主管Houshang Seydali表示，在民众的积极配合下，昨日伊朗居民和商业部门天然气消费量降至6.21亿立方米，较预期低约3000万立方米。",
+          "url": "https://flash.jin10.com/detail/20261220133515007800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 7,
+      "titles": [
+        {
+          "title": "怎么看 DeepSeek 回应用 Claude Code 跑分，称绝不会像某些模型一样只适配自家产品？",
+          "url": "https://www.zhihu.com/question/2117543860473684943",
+          "source": "知乎",
+          "ranks": [
+            3,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[00时12分 ~ 06时49分]"
+        },
+        {
+          "title": "“梁文锋投的项目，一个都看不懂”",
+          "url": "https://wallstreetcn.com/articles/3788505",
+          "source": "华尔街见闻",
+          "ranks": [
+            10,
+            9,
+            7,
+            5,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 6,
+          "time_info": "[00时12分 ~ 15时18分]"
+        },
+        {
+          "title": "怎么看 OpenAI 用 AI 给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升 116%？",
+          "url": "https://www.zhihu.com/question/2117571799584133320",
+          "source": "知乎",
+          "ranks": [
+            14,
+            5,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[04时00分 ~ 09时32分]"
+        },
+        {
+          "title": "DeepSeek 3FS 出来了，大伙咋评价？",
+          "url": "https://www.zhihu.com/question/2117401071240990943",
+          "source": "知乎",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "借力中国开源模型，法国AI独苗叫板DeepSeek",
+          "url": "https://news.ifeng.com/c/8yzGLsfqBEo",
+          "source": "凤凰网",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 06时49分]"
+        },
+        {
+          "title": "梁文锋投的项目为何让投资人看不懂",
+          "url": "https://www.baidu.com/s?wd=%E6%A2%81%E6%96%87%E9%94%8B%E6%8A%95%E7%9A%84%E9%A1%B9%E7%9B%AE%E4%B8%BA%E4%BD%95%E8%AE%A9%E6%8A%95%E8%B5%84%E4%BA%BA%E7%9C%8B%E4%B8%8D%E6%87%82",
+          "source": "百度热搜",
+          "ranks": [
+            25,
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时12分 ~ 04时01分]"
+        },
+        {
+          "title": "如何看待网传 DeepSeek 推出申请制闭源网络安全模型 deepseek-flash-security？",
+          "url": "https://www.zhihu.com/question/2117443676691550726",
+          "source": "知乎",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 6,
+      "titles": [
+        {
+          "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步",
+          "url": "https://www.cls.cn/detail/2566671",
+          "source": "财联社热门",
+          "ranks": [
+            10,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[00时12分 ~ 09时32分]"
+        },
+        {
+          "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+          "url": "https://wallstreetcn.com/articles/3788521",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "OpenAI宣布攻克BSD猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E5%B8%83%E6%94%BB%E5%85%8BBSD%E7%8C%9C%E6%83%B3",
+          "source": "bilibili 热搜",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？",
+          "url": "https://www.zhihu.com/question/2117915955338687386",
+          "source": "知乎",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "怎么看美国四州起诉 OpenAI 、 Anthropic 等巨头，要求暂停高风险 AI 研发？",
+          "url": "https://www.zhihu.com/question/2116814561781212867",
+          "source": "知乎",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
+        {
+          "title": "被OpenAI攻克的BSD猜想是什么",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A2%ABOpenAI%E6%94%BB%E5%85%8B%E7%9A%84BSD%E7%8C%9C%E6%83%B3%E6%98%AF%E4%BB%80%E4%B9%88",
+          "source": "bilibili 热搜",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
@@ -421,11 +662,12 @@
           "source": "财联社热门",
           "ranks": [
             6,
-            5
+            5,
+            7
           ],
           "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时12分 ~ 09时32分]"
+          "appearance_count": 6,
+          "time_info": "[00时12分 ~ 15时18分]"
         },
         {
           "title": "一图读懂：华尔街十大投行如何看明年美股",
@@ -436,8 +678,8 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时12分 ~ 09时32分]"
+          "appearance_count": 6,
+          "time_info": "[00时12分 ~ 15时18分]"
         },
         {
           "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
@@ -449,13 +691,38 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[00时12分 ~ 06时49分]"
+        },
+        {
+          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
+          "url": "https://www.cls.cn/detail/2566881",
+          "source": "财联社热门",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
         }
       ]
     },
     {
       "keyword_group": "美债",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
+        {
+          "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
+          "url": "https://wallstreetcn.com/articles/3788500",
+          "source": "华尔街见闻",
+          "ranks": [
+            10,
+            9,
+            4,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[04时00分 ~ 15时18分]"
+        },
         {
           "title": "国际问题专家杨希雨：AI投资和美债危机正在形成恶性循环，还有一个“黑天鹅”被华尔街普遍忽视｜Alpha峰会",
           "url": "https://wallstreetcn.com/articles/3788443",
@@ -469,59 +736,33 @@
           "time_info": "[00时12分 ~ 09时32分]"
         },
         {
-          "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
-          "url": "https://wallstreetcn.com/articles/3788500",
+          "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+          "url": "https://wallstreetcn.com/articles/3788509",
           "source": "华尔街见闻",
           "ranks": [
-            10,
-            9,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[04时00分 ~ 09时32分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
-          "url": "https://wallstreetcn.com/articles/3788483",
-          "source": "华尔街见闻",
-          "ranks": [
-            8
+            7
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "09时32分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步",
-          "url": "https://www.cls.cn/detail/2566671",
-          "source": "财联社热门",
-          "ranks": [
-            10,
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时12分 ~ 09时32分]"
+          "time_info": "15时18分"
         }
       ]
     },
     {
       "keyword_group": "claude",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
+        {
+          "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
+          "url": "https://wallstreetcn.com/articles/3788522",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时18分"
+        },
         {
           "title": "Anthropic(ANT.O)：部分用户无法在Claude iOS应用中使用Apple登录。我们正在调查Claude iOS应用中使用Apple登录的问题。",
           "url": "https://flash.jin10.com/detail/20261220020000507800",
@@ -536,6 +777,23 @@
       ]
     },
     {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
+          "url": "https://wallstreetcn.com/articles/3788483",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "09时32分"
+        }
+      ]
+    },
+    {
       "keyword_group": "金价",
       "match_count": 1,
       "titles": [
@@ -546,7 +804,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "09时32分"
         }
