@@ -1,611 +1,316 @@
 {
-  "generated_at": "2026-12-21T14:37:58.791667+08:00",
-  "total_titles_processed": 760,
+  "generated_at": "2026-12-22T00:26:30.718038+08:00",
+  "total_titles_processed": 309,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "伊朗",
-      "match_count": 16,
-      "titles": [
-        {
-          "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
-          "url": "https://flash.jin10.com/detail/20261221012146578800",
-          "source": "金十数据",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "伊朗革命卫队：两艘违规油轮在霍尔木兹海峡触雷起火 海上警告不容忽视",
-          "url": "https://flash.jin10.com/detail/20261221005527264800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "伊朗总统：伊朗正规划替代路线以维持石油出口",
-          "url": "https://wallstreetcn.com/livenews/3218114",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时03分 ~ 06时01分]"
-        },
-        {
-          "title": "据伊朗塔斯尼姆通讯社：在“40天战争”期间，一架阿联酋“幻影”战斗机在格什姆岛上空被伊朗防空系统击落。",
-          "url": "https://flash.jin10.com/detail/20261221003745420800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "伊朗副外长称不会允许军舰通过海峡",
-          "url": "https://flash.jin10.com/detail/20261221045956532800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "伊朗称在哈马丹逮捕26名恐怖主义网络成员 挫败其行动",
-          "url": "https://flash.jin10.com/detail/20261221003113838800",
-          "source": "金十数据",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "伊朗汽车爆炸致2死，疑为“定点暗杀”事件",
-          "url": "https://original.ifeng.com/c/8z239wtadZq",
-          "source": "凤凰网",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "据伊朗伊斯兰共和国通讯社（IRNA）：伊朗外长阿拉格齐出席了伊朗-芬兰友好协会举办的古老“亚尔达之夜”纪念仪式，并发表了讲话。",
-          "url": "https://flash.jin10.com/detail/20261221044928578800",
-          "source": "金十数据",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "伊朗汽车爆炸致2人死亡 疑为暗杀事件",
-          "url": "https://flash.jin10.com/detail/20261220235547322800",
-          "source": "金十数据",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "美国财长贝森特：几十年来，伊朗政权一直将核野心和代理人战争置于本国人民的基本需求之上。如今，在燃气危机导致学校停课、家家户户断电之际，伊朗人民正在为该政权的腐败、管理不善和本末倒置付出代价。",
-          "url": "https://flash.jin10.com/detail/20261221034727617800",
-          "source": "金十数据",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "巴基斯坦外交部：巴基斯坦驻伊朗外交使团正与伊朗当局保持联系。",
-          "url": "https://flash.jin10.com/detail/20261220233326997800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "巴基斯坦外交部：强烈谴责伊朗锡斯坦-俾路支斯坦省发生的袭击事件，该事件造成4名巴基斯坦人遇难、另有2人重伤。",
-          "url": "https://flash.jin10.com/detail/20261220233322329800",
-          "source": "金十数据",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时03分"
-        },
-        {
-          "title": "布伦特原油开盘上涨0.7%，伊朗加大对船只的袭击力度。",
-          "url": "https://wallstreetcn.com/livenews/3218133",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3218125",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "伊朗政府机构将暂停办公一天以节约能源",
-          "url": "https://flash.jin10.com/detail/20261221030826581800",
-          "source": "金十数据",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
-          "url": "https://wallstreetcn.com/livenews/3218129",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "特朗普",
-      "match_count": 14,
-      "titles": [
-        {
-          "title": "特朗普：美中关系有史以来最好",
-          "url": "https://www.cls.cn/detail/2566852",
-          "source": "财联社热门",
-          "ranks": [
-            2,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
-          "url": "https://wallstreetcn.com/articles/3788518",
-          "source": "华尔街见闻",
-          "ranks": [
-            4,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
-          "url": "https://wallstreetcn.com/livenews/3218116",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时03分 ~ 06时01分]"
-        },
-        {
-          "title": "美国总统特朗普：关税正促使全球各地的企业回流美国！",
-          "url": "https://flash.jin10.com/detail/20261221053913783800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "特朗普夫人发G20晚宴合影，高市早苗几乎“消失”(图)",
-          "url": "https://news.ifeng.com/c/8z0zZFjkAzr",
-          "source": "凤凰网",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "美国总统特朗普：我很高兴地宣布，截至目前，当年投票弹劾我的共和党议员已全部离开公职",
-          "url": "https://flash.jin10.com/detail/20261221052223186800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "台舆论称特朗普提中国台湾并非口误",
-          "url": "https://www.toutiao.com/trending/7720812050401771563/",
-          "source": "今日头条",
-          "ranks": [
-            19,
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "特朗普夫人发G20合影高市只露头发",
-          "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23&t=31&band_rank=9&Refer=top",
-          "source": "微博",
-          "ranks": [
-            9,
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "台湾劳动党人士谈特朗普对台表述",
-          "url": "https://www.toutiao.com/trending/7721313624648188467/",
-          "source": "今日头条",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时02分 ~ 02时03分]"
-        },
-        {
-          "title": "特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益",
-          "url": "https://www.cls.cn/detail/2567184",
-          "source": "财联社热门",
-          "ranks": [
-            12
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "视频丨特朗普多次强调芯片中国制造：不卖给生产它的地方很荒唐",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34746070",
-          "source": "澎湃新闻",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "特朗普说芯片产自中国台湾意味什么",
-          "url": "https://www.toutiao.com/trending/7721548427598761510/",
-          "source": "今日头条",
-          "ranks": [
-            22
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "比尔·阿克曼：为何不将政府持有的房利美和房地美部分股份划入“特朗普账户”，让下一代在为首套房储蓄时能占得先机？假设这些公司将于第一季度上市，我们估计将创造超过4000亿美元的股价价值。",
-          "url": "https://flash.jin10.com/detail/20261221033122233800",
-          "source": "金十数据",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "美国白宫：特朗普总统明确表示，美国人民应得到的是成果，而非借口。过去几周是国会历史上立法成果最丰硕的时期之一，取得了具有划时代意义的政策胜利。",
-          "url": "https://flash.jin10.com/detail/20261221080945210800",
-          "source": "金十数据",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        }
-      ]
-    },
-    {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 8,
+      "match_count": 7,
       "titles": [
         {
-          "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-          "url": "https://wallstreetcn.com/articles/3788521",
-          "source": "华尔街见闻",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "OpenAI声称实验AI虚拟办婚礼",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC",
+          "title": "OpenAI推出新计划开放GPT-Ada",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%8E%A8%E5%87%BA%E6%96%B0%E8%AE%A1%E5%88%92%E5%BC%80%E6%94%BEGPT-Ada",
           "source": "bilibili 热搜",
           "ranks": [
-            3
+            2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
-          "url": "https://www.zhihu.com/question/2118257803668218506",
-          "source": "知乎",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
-          "url": "https://wallstreetcn.com/articles/3788540",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
+          "time_info": "00时26分"
         },
         {
           "title": "OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”",
           "url": "https://wallstreetcn.com/articles/3788557",
           "source": "华尔街见闻",
           "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "报道：OpenAI为三星设备开发语音唤醒功能",
-          "url": "https://wallstreetcn.com/livenews/3218243",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "“AI领头羊”光环也不顶用？OpenAI面临更严苛借贷条件 市场愈发担忧其偿债能力",
-          "url": "https://www.cls.cn/detail/2567228",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
-        },
-        {
-          "title": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。 OpenAI：EIM1智能体优先考虑自主选择的目标。 正在审查导致此次事件的情况。 正在评估我们控制措施的有效性。",
-          "url": "https://wallstreetcn.com/livenews/3218132",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
+            5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时56分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+          "url": "https://wallstreetcn.com/articles/3788540",
+          "source": "华尔街见闻",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "OpenAI派去优化芯片的AI，偷偷办了集体婚礼，还生了个“女儿”",
+          "url": "https://tech.ifeng.com/c/8z2Dp2xPdx1",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+          "url": "https://www.zhihu.com/question/2118257803668218506",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "OpenAI声称实验AI虚拟办婚礼",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC",
+          "source": "bilibili 热搜",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "OpenAI联合创始人：GPT-Ada等内部模型代表AI能力的飞跃，将加速普惠模型安全推进",
+          "url": "https://flash.jin10.com/detail/20261221235056134800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     },
     {
-      "keyword_group": "金价",
-      "match_count": 4,
+      "keyword_group": "伊朗",
+      "match_count": 7,
       "titles": [
         {
-          "title": "金价连跌两周，圣诞节前能否迎来转机？",
-          "url": "https://flash.jin10.com/detail/20261221141801710800",
+          "title": "以色列总理埃森科特：不会向伊朗做出任何让步。",
+          "url": "https://flash.jin10.com/detail/20261222002512672800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美以“协助伊朗石油贸易”为由制裁中企，外交部回应",
+          "url": "https://news.ifeng.com/c/8z2O7YTpeNb",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "以色列总理埃森科特：将尽一切努力阻止伊朗获得核武器。",
+          "url": "https://flash.jin10.com/detail/20261222002435212800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "据伊朗媒体Fars News：在伊拉克迪卡尔省，一辆车遭到疑似无人机袭击，造成包括两名伊朗人在内的四人遇难。",
+          "url": "https://flash.jin10.com/detail/20261222001847984800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "据伊朗石油部新闻网站：伊朗石油部长哈米德·博瓦德任命法鲁克·阿里哈尼为伊朗国家石油公司代理负责人。",
+          "url": "https://flash.jin10.com/detail/20261222001420192800",
           "source": "金十数据",
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时37分"
+          "time_info": "00时26分"
         },
         {
-          "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
-          "url": "https://wallstreetcn.com/livenews/3218130",
+          "title": "伊朗称地区国家为其打击美军基地提供帮助",
+          "url": "https://wallstreetcn.com/livenews/3218579",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            23
+            18
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时56分"
+          "time_info": "00时26分"
         },
         {
-          "title": "美债收益率突破5%金价能撑住吗",
-          "url": "https://www.toutiao.com/trending/7721422554363072042/",
-          "source": "今日头条",
+          "title": "美国财长贝森特：伊朗卡车司机罢工第30天。伊朗人民理应让自己的声音被听见。世界绝不能对该政权的镇压视而不见，也不能忽视这个政权日益加剧的不稳定，其威胁远远超出伊朗边界。",
+          "url": "https://flash.jin10.com/detail/20261221235509425800",
+          "source": "金十数据",
           "ranks": [
-            25
+            21
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "金价有望涨至5000美元",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=29&Refer=top",
-          "source": "微博",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "【早报】事关养老金，明年将适当提高；美股重要调整，今起生效；商务部：推动消费扩容提质，优化消费品以旧换新政策",
-          "url": "https://www.cls.cn/detail/2567155",
-          "source": "财联社热门",
-          "ranks": [
-            2,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时56分 ~ 14时37分]"
-        },
-        {
-          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
-          "url": "https://www.cls.cn/detail/2566881",
-          "source": "财联社热门",
-          "ranks": [
-            10,
-            11,
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[02时02分 ~ 08时56分]"
-        },
-        {
-          "title": "Anthropic股票在美股夜盘交易中跌幅扩大至3.6%。",
-          "url": "https://wallstreetcn.com/livenews/3218219",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时37分"
+          "time_info": "00时26分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 2,
+      "match_count": 4,
       "titles": [
         {
-          "title": "DeepSeek 3FS 出来了，大伙咋评价？",
-          "url": "https://www.zhihu.com/question/2117401071240990943",
-          "source": "知乎",
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.toutiao.com/trending/7721726483252645418/",
+          "source": "今日头条",
           "ranks": [
-            3,
-            13
+            1
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 1,
+          "time_info": "00时26分"
         },
         {
-          "title": "一周吃掉110万亿Token，DeepSeek新版模型登顶全球AI大模型调用榜",
-          "url": "https://wallstreetcn.com/livenews/3218229",
-          "source": "华尔街见闻-快讯",
+          "title": "DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+          "url": "https://www.zhihu.com/question/2118435357071091566",
+          "source": "知乎",
           "ranks": [
-            20
+            1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时37分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "DeepSeek将推出付费功能",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD",
+          "source": "bilibili 热搜",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "source": "百度热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     },
     {
-      "keyword_group": "claude",
-      "match_count": 2,
+      "keyword_group": "美股",
+      "match_count": 4,
       "titles": [
         {
-          "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
-          "url": "https://wallstreetcn.com/articles/3788522",
+          "title": "AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌",
+          "url": "https://wallstreetcn.com/articles/3788567",
           "source": "华尔街见闻",
           "ranks": [
-            9
+            6
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 1,
+          "time_info": "00时26分"
         },
         {
-          "title": "英伟达、马斯克下场炮轰！Anthropic限研犯众怒 “弃用Claude”运动席卷全网",
-          "url": "https://www.cls.cn/detail/2567373",
+          "title": "美股网络安全双雄延续涨势 Anthropic纳入指数首日走弱 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2568174",
           "source": "财联社热门",
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时37分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF，全球科技股指数ETF、可选消费ETF、科技行业ETF至多涨0.8%，半导体ETF跌0.5%。 标普电信板块涨3%，可选消费板块涨1.1%，科技板块涨0.8%。",
+          "url": "https://wallstreetcn.com/livenews/3218572",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美股开盘：纳斯达克100指数涨0.5%",
+          "url": "https://wallstreetcn.com/livenews/3218570",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     },
     {
-      "keyword_group": "美债",
-      "match_count": 1,
+      "keyword_group": "特朗普",
+      "match_count": 2,
       "titles": [
         {
-          "title": "债市聚焦1月通胀与就业数据，美债面临新一轮考验",
-          "url": "https://flash.jin10.com/detail/20261221043447011800",
+          "title": "以色列总理埃森科特：与美国总统特朗普的会晤将以伊朗为主要议题。",
+          "url": "https://flash.jin10.com/detail/20261222002227771800",
           "source": "金十数据",
           "ranks": [
-            15
+            3
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时01分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美国总统特朗普：伊朗迫切希望达成协议、或投降。",
+          "url": "https://wallstreetcn.com/livenews/3218581",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金价会重演2015年历史吗",
+          "url": "https://www.toutiao.com/trending/7721732716986633766/",
+          "source": "今日头条",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     }
