@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T06:01:20.810801+08:00",
-  "total_titles_processed": 379,
+  "generated_at": "2026-12-21T08:56:59.409114+08:00",
+  "total_titles_processed": 536,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 12,
+      "match_count": 15,
       "titles": [
         {
           "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
@@ -58,7 +58,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
         },
@@ -80,7 +80,7 @@
           "ranks": [
             12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
         },
@@ -102,7 +102,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
         },
@@ -129,32 +129,66 @@
           "time_info": "02时03分"
         },
         {
+          "title": "布伦特原油开盘上涨0.7%，伊朗加大对船只的袭击力度。",
+          "url": "https://wallstreetcn.com/livenews/3218133",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "伊朗称一艘油轮在霍尔木兹海峡以东触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3218125",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
           "title": "伊朗政府机构将暂停办公一天以节约能源",
           "url": "https://flash.jin10.com/detail/20261221030826581800",
           "source": "金十数据",
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
+        },
+        {
+          "title": "伊朗称霍尔木兹海峡附近海域发生两起油轮爆炸事件",
+          "url": "https://wallstreetcn.com/livenews/3218129",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
         }
       ]
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 10,
+      "match_count": 12,
       "titles": [
         {
           "title": "特朗普：美中关系有史以来最好",
           "url": "https://www.cls.cn/detail/2566852",
           "source": "财联社热门",
           "ranks": [
-            2
+            2,
+            5
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
         },
         {
           "title": "特朗普：不把芯片卖给生产它的地方很荒唐，美中关系有史以来最好",
@@ -165,8 +199,8 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
         },
         {
           "title": "美国参议院共和党人以特朗普提名的上诉法院法官候选人结束法官批准竞跑。",
@@ -186,18 +220,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时01分"
-        },
-        {
-          "title": "美国总统特朗普：我很高兴地宣布，截至目前，当年投票弹劾我的共和党议员已全部离开公职",
-          "url": "https://flash.jin10.com/detail/20261221052223186800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
         },
@@ -209,30 +232,43 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
+        },
+        {
+          "title": "美国总统特朗普：我很高兴地宣布，截至目前，当年投票弹劾我的共和党议员已全部离开公职",
+          "url": "https://flash.jin10.com/detail/20261221052223186800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时01分"
         },
         {
           "title": "台舆论称特朗普提中国台湾并非口误",
           "url": "https://www.toutiao.com/trending/7720812050401771563/",
           "source": "今日头条",
           "ranks": [
-            19
+            19,
+            21
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
         },
         {
           "title": "特朗普夫人发G20合影高市只露头发",
           "url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E4%BA%BA%E5%8F%91G20%E5%90%88%E5%BD%B1%E9%AB%98%E5%B8%82%E5%8F%AA%E9%9C%B2%E5%A4%B4%E5%8F%91%23&t=31&band_rank=9&Refer=top",
           "source": "微博",
           "ranks": [
-            9
+            9,
+            30
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时02分 ~ 02时03分]"
+          "appearance_count": 3,
+          "time_info": "[02时02分 ~ 08时56分]"
         },
         {
           "title": "台湾劳动党人士谈特朗普对台表述",
@@ -246,15 +282,134 @@
           "time_info": "[02时02分 ~ 02时03分]"
         },
         {
+          "title": "视频丨特朗普多次强调芯片中国制造：不卖给生产它的地方很荒唐",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34746070",
+          "source": "澎湃新闻",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
           "title": "比尔·阿克曼：为何不将政府持有的房利美和房地美部分股份划入“特朗普账户”，让下一代在为首套房储蓄时能占得先机？假设这些公司将于第一季度上市，我们估计将创造超过4000亿美元的股价价值。",
           "url": "https://flash.jin10.com/detail/20261221033122233800",
           "source": "金十数据",
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
+        },
+        {
+          "title": "美国白宫：特朗普总统明确表示，美国人民应得到的是成果，而非借口。过去几周是国会历史上立法成果最丰硕的时期之一，取得了具有划时代意义的政策胜利。",
+          "url": "https://flash.jin10.com/detail/20261221080945210800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
+          "url": "https://wallstreetcn.com/livenews/3218130",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "美债收益率突破5%金价能撑住吗",
+          "url": "https://www.toutiao.com/trending/7721422554363072042/",
+          "source": "今日头条",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "金价有望涨至5000美元",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=29&Refer=top",
+          "source": "微博",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
+          "url": "https://wallstreetcn.com/articles/3788521",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
+        },
+        {
+          "title": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。 OpenAI：EIM1智能体优先考虑自主选择的目标。 正在审查导致此次事件的情况。 正在评估我们控制措施的有效性。",
+          "url": "https://wallstreetcn.com/livenews/3218132",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "【早报】事关养老金，明年将适当提高；美股重要调整，今起生效；商务部：推动消费扩容提质，优化消费品以旧换新政策",
+          "url": "https://www.cls.cn/detail/2567155",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
+          "url": "https://www.cls.cn/detail/2566881",
+          "source": "财联社热门",
+          "ranks": [
+            10,
+            11,
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[02时02分 ~ 08时56分]"
         }
       ]
     },
@@ -269,23 +424,6 @@
           "ranks": [
             3,
             13
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-          "url": "https://wallstreetcn.com/articles/3788521",
-          "source": "华尔街见闻",
-          "ranks": [
-            6
           ],
           "is_new": false,
           "appearance_count": 4,
@@ -321,27 +459,9 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "06时01分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
-          "url": "https://www.cls.cn/detail/2566881",
-          "source": "财联社热门",
-          "ranks": [
-            10,
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时02分 ~ 06时01分]"
         }
       ]
     }
