@@ -1,11 +1,138 @@
 {
-  "generated_at": "2026-12-22T00:26:30.718038+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-22T07:22:10.907050+08:00",
+  "total_titles_processed": 442,
   "failed_sources": [],
   "trends": [
     {
+      "keyword_group": "伊朗",
+      "match_count": 11,
+      "titles": [
+        {
+          "title": "以色列总理埃森科特：不会向伊朗做出任何让步。",
+          "url": "https://flash.jin10.com/detail/20261222002512672800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美以“协助伊朗石油贸易”为由制裁中企，外交部回应",
+          "url": "https://news.ifeng.com/c/8z2O7YTpeNb",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "以色列总理埃森科特：将尽一切努力阻止伊朗获得核武器。",
+          "url": "https://flash.jin10.com/detail/20261222002435212800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "据伊朗媒体Fars News：在伊拉克迪卡尔省，一辆车遭到疑似无人机袭击，造成包括两名伊朗人在内的四人遇难。",
+          "url": "https://flash.jin10.com/detail/20261222001847984800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队称，两艘油轮在霍尔木兹海峡触雷。（伊朗媒体IRNA）",
+          "url": "https://wallstreetcn.com/livenews/3218711",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
+        },
+        {
+          "title": "据伊朗石油部新闻网站：伊朗石油部长哈米德·博瓦德任命法鲁克·阿里哈尼为伊朗国家石油公司代理负责人。",
+          "url": "https://flash.jin10.com/detail/20261222001420192800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队称，两艘油轮在霍尔木兹海峡触雷。",
+          "url": "https://flash.jin10.com/detail/20261222061352603800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
+        },
+        {
+          "title": "伊朗称地区国家为其打击美军基地提供帮助",
+          "url": "https://wallstreetcn.com/livenews/3218579",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美国财长贝森特：伊朗卡车司机罢工第30天。伊朗人民理应让自己的声音被听见。世界绝不能对该政权的镇压视而不见，也不能忽视这个政权日益加剧的不稳定，其威胁远远超出伊朗边界。",
+          "url": "https://flash.jin10.com/detail/20261221235509425800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "据伊朗媒体Fars News：伊朗革命卫队称，当地时间周一晚上，又一艘违规油轮关闭雷达系统并隐藏位置，进入霍尔木兹海峡东部的禁区，因撞上水雷而发生火灾。",
+          "url": "https://flash.jin10.com/detail/20261222053938132800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
+        },
+        {
+          "title": "伊朗国家安全与外交政策委员会：尚未介入德黑兰省汽车爆炸事件",
+          "url": "https://wallstreetcn.com/livenews/3218684",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
+        }
+      ]
+    },
+    {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 7,
+      "match_count": 8,
       "titles": [
         {
           "title": "OpenAI推出新计划开放GPT-Ada",
@@ -15,19 +142,31 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
         },
         {
           "title": "OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”",
           "url": "https://wallstreetcn.com/articles/3788557",
           "source": "华尔街见闻",
           "ranks": [
-            5
+            5,
+            6
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代",
+          "url": "https://wallstreetcn.com/articles/3788606",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
         },
         {
           "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
@@ -87,163 +226,65 @@
       ]
     },
     {
-      "keyword_group": "伊朗",
-      "match_count": 7,
-      "titles": [
-        {
-          "title": "以色列总理埃森科特：不会向伊朗做出任何让步。",
-          "url": "https://flash.jin10.com/detail/20261222002512672800",
-          "source": "金十数据",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "美以“协助伊朗石油贸易”为由制裁中企，外交部回应",
-          "url": "https://news.ifeng.com/c/8z2O7YTpeNb",
-          "source": "凤凰网",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "以色列总理埃森科特：将尽一切努力阻止伊朗获得核武器。",
-          "url": "https://flash.jin10.com/detail/20261222002435212800",
-          "source": "金十数据",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "据伊朗媒体Fars News：在伊拉克迪卡尔省，一辆车遭到疑似无人机袭击，造成包括两名伊朗人在内的四人遇难。",
-          "url": "https://flash.jin10.com/detail/20261222001847984800",
-          "source": "金十数据",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "据伊朗石油部新闻网站：伊朗石油部长哈米德·博瓦德任命法鲁克·阿里哈尼为伊朗国家石油公司代理负责人。",
-          "url": "https://flash.jin10.com/detail/20261222001420192800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "伊朗称地区国家为其打击美军基地提供帮助",
-          "url": "https://wallstreetcn.com/livenews/3218579",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "美国财长贝森特：伊朗卡车司机罢工第30天。伊朗人民理应让自己的声音被听见。世界绝不能对该政权的镇压视而不见，也不能忽视这个政权日益加剧的不稳定，其威胁远远超出伊朗边界。",
-          "url": "https://flash.jin10.com/detail/20261221235509425800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "DeepSeek将首次向普通用户收费",
-          "url": "https://www.toutiao.com/trending/7721726483252645418/",
-          "source": "今日头条",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
-          "url": "https://www.zhihu.com/question/2118435357071091566",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "DeepSeek将推出付费功能",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD",
-          "source": "bilibili 热搜",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        },
-        {
-          "title": "DeepSeek将首次向普通用户收费",
-          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
-          "source": "百度热搜",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 7,
       "titles": [
         {
           "title": "AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌",
           "url": "https://wallstreetcn.com/articles/3788567",
           "source": "华尔街见闻",
           "ranks": [
-            6
+            6,
+            5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
         },
         {
           "title": "美股网络安全双雄延续涨势 Anthropic纳入指数首日走弱 | 今夜看点",
           "url": "https://www.cls.cn/detail/2568174",
           "source": "财联社热门",
           "ranks": [
-            6
+            6,
+            5
           ],
           "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "美股收盘：圣诞周迎来开门红 标普四连涨收复12月失地 芯片股逆势走弱",
+          "url": "https://www.cls.cn/detail/2568318",
+          "source": "财联社热门",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
+        },
+        {
+          "title": "周一（12月21日），美股行业ETF能源业ETF收涨1.51%，网络股指数ETF涨1.09%，全球科技股指数ETF涨0.67%，科技行业ETF涨0.34%，半导体ETF跌0.73%。 标普500指数的11个板块中，电信板块收涨1.95%，能源板块涨1.42%，信息技术/科技板块涨0.59%。",
+          "url": "https://wallstreetcn.com/livenews/3218698",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时26分"
+          "time_info": "07时22分"
+        },
+        {
+          "title": "纳斯达克金龙中国指数收跌0.12%，报5424.67点，美股盘初冲高回落。 热门中概股里，禾赛初步收涨约9.1%，小鹏涨8.1%，理想涨4.7%，蔚来涨3.5%，大全新能源涨3.2%，万国数据涨3.1%，腾讯涨2.5%，比亚迪涨2%，小米涨1.9%，百度涨1.7%，阿里巴巴涨1.4%，联想跌0.8%，日月光半导体跌1.4%，阿特斯太阳能跌2.7%，网易有道跌3.6%。 ETF中，中国科技指数ETF（CQQQ）收涨1.32%，中概互联网指数ETF（KWEB）收涨1.7%。 德银嘉实沪深300指数ETF（ASHR）收跌0.55%，XtrackersHarvest中证50（ASHS）收涨0.86%。 MSCI新兴市场ex中国ETF（EMXC）收涨0.85%。、",
+          "url": "https://wallstreetcn.com/livenews/3218692",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
         },
         {
           "title": "网络股指数ETF涨1.4%，在美股盘初领跑行业ETF，全球科技股指数ETF、可选消费ETF、科技行业ETF至多涨0.8%，半导体ETF跌0.5%。 标普电信板块涨3%，可选消费板块涨1.1%，科技板块涨0.8%。",
@@ -270,8 +311,83 @@
       ]
     },
     {
+      "keyword_group": "DeepSeek 梁文锋",
+      "match_count": 6,
+      "titles": [
+        {
+          "title": "DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+          "url": "https://www.zhihu.com/question/2118435357071091566",
+          "source": "知乎",
+          "ranks": [
+            1,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "DeepSeek将推出付费功能",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD",
+          "source": "bilibili 热搜",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "DeepSeek将向普通用户收费",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23&t=31&band_rank=1&Refer=top",
+          "source": "微博",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
+        },
+        {
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.toutiao.com/trending/7721726483252645418/",
+          "source": "今日头条",
+          "ranks": [
+            1,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "source": "百度热搜",
+          "ranks": [
+            6,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        },
+        {
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.douyin.com/hot/2824672",
+          "source": "抖音",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
+        }
+      ]
+    },
+    {
       "keyword_group": "特朗普",
-      "match_count": 2,
+      "match_count": 5,
       "titles": [
         {
           "title": "以色列总理埃森科特：与美国总统特朗普的会晤将以伊朗为主要议题。",
@@ -283,6 +399,39 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时26分"
+        },
+        {
+          "title": "印有特朗普肖像，47枚美国建国250周年纪念金币全数成交",
+          "url": "https://news.ifeng.com/c/8z31c3Sly53",
+          "source": "凤凰网",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
+        },
+        {
+          "title": "马斯克和SpaceX开始通过特朗普账户向美国儿童赠股，总值或超200亿美元",
+          "url": "https://wallstreetcn.com/livenews/3218697",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
+        },
+        {
+          "title": "报道：涉特朗普家族阿企争夺委内瑞拉金矿，引发白宫角力",
+          "url": "https://wallstreetcn.com/livenews/3218696",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时22分"
         },
         {
           "title": "美国总统特朗普：伊朗迫切希望达成协议、或投降。",
@@ -298,6 +447,23 @@
       ]
     },
     {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "怎么看 Anthropic 刚开源的 Rattle ，被 Gemini 发现连底层也在限制 AI 研发？",
+          "url": "https://www.zhihu.com/question/2118356993484375380",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[07时21分 ~ 07时22分]"
+        }
+      ]
+    },
+    {
       "keyword_group": "金价",
       "match_count": 1,
       "titles": [
@@ -306,11 +472,29 @@
           "url": "https://www.toutiao.com/trending/7721732716986633766/",
           "source": "今日头条",
           "ranks": [
-            9
+            9,
+            10
           ],
           "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[00时26分 ~ 07时22分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "北美科技软件股指数ETF涨0.17%，报104.61美元。 Global X网络安全ETF涨1.15%，报60.46美元。 纳斯达克网络安全ETF涨1.41%，报118美元。 ETFMG网络安全ETF涨0.98%，报150.75美元。",
+          "url": "https://wallstreetcn.com/livenews/3218699",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时26分"
+          "time_info": "07时22分"
         }
       ]
     }
