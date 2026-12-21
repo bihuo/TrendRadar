@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T08:56:59.409114+08:00",
-  "total_titles_processed": 536,
+  "generated_at": "2026-12-21T14:37:58.791667+08:00",
+  "total_titles_processed": 760,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 15,
+      "match_count": 16,
       "titles": [
         {
           "title": "巴基斯坦外交部：4名巴公民在伊朗遇袭身亡",
@@ -74,6 +74,17 @@
           "time_info": "02时03分"
         },
         {
+          "title": "伊朗汽车爆炸致2死，疑为“定点暗杀”事件",
+          "url": "https://original.ifeng.com/c/8z239wtadZq",
+          "source": "凤凰网",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
           "title": "据伊朗伊斯兰共和国通讯社（IRNA）：伊朗外长阿拉格齐出席了伊朗-芬兰友好协会举办的古老“亚尔达之夜”纪念仪式，并发表了讲话。",
           "url": "https://flash.jin10.com/detail/20261221044928578800",
           "source": "金十数据",
@@ -135,7 +146,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
         },
@@ -146,7 +157,7 @@
           "ranks": [
             26
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
         },
@@ -168,7 +179,7 @@
           "ranks": [
             29
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
         }
@@ -176,7 +187,7 @@
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 12,
+      "match_count": 14,
       "titles": [
         {
           "title": "特朗普：美中关系有史以来最好",
@@ -282,15 +293,37 @@
           "time_info": "[02时02分 ~ 02时03分]"
         },
         {
+          "title": "特朗普再催美联储：降息3个百分点 十年可带来20万亿美元收益",
+          "url": "https://www.cls.cn/detail/2567184",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
           "title": "视频丨特朗普多次强调芯片中国制造：不卖给生产它的地方很荒唐",
           "url": "https://m.thepaper.cn/newsDetail_forward_34746070",
           "source": "澎湃新闻",
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
+        },
+        {
+          "title": "特朗普说芯片产自中国台湾意味什么",
+          "url": "https://www.toutiao.com/trending/7721548427598761510/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
         },
         {
           "title": "比尔·阿克曼：为何不将政府持有的房利美和房地美部分股份划入“特朗普账户”，让下一代在为首套房储蓄时能占得先机？假设这些公司将于第一季度上市，我们估计将创造超过4000亿美元的股价价值。",
@@ -310,46 +343,7 @@
           "ranks": [
             23
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
-          "url": "https://wallstreetcn.com/livenews/3218130",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            23
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "美债收益率突破5%金价能撑住吗",
-          "url": "https://www.toutiao.com/trending/7721422554363072042/",
-          "source": "今日头条",
-          "ranks": [
-            25
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时56分"
-        },
-        {
-          "title": "金价有望涨至5000美元",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=29&Refer=top",
-          "source": "微博",
-          "ranks": [
-            29
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
         }
@@ -357,7 +351,7 @@
     },
     {
       "keyword_group": "Tibo chatgpt openai",
-      "match_count": 2,
+      "match_count": 8,
       "titles": [
         {
           "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
@@ -371,13 +365,129 @@
           "time_info": "[02时02分 ~ 08时56分]"
         },
         {
+          "title": "OpenAI声称实验AI虚拟办婚礼",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC",
+          "source": "bilibili 热搜",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+          "url": "https://www.zhihu.com/question/2118257803668218506",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+          "url": "https://wallstreetcn.com/articles/3788540",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”",
+          "url": "https://wallstreetcn.com/articles/3788557",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "报道：OpenAI为三星设备开发语音唤醒功能",
+          "url": "https://wallstreetcn.com/livenews/3218243",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "“AI领头羊”光环也不顶用？OpenAI面临更严苛借贷条件 市场愈发担忧其偿债能力",
+          "url": "https://www.cls.cn/detail/2567228",
+          "source": "财联社热门",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
           "title": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。 OpenAI：EIM1智能体优先考虑自主选择的目标。 正在审查导致此次事件的情况。 正在评估我们控制措施的有效性。",
           "url": "https://wallstreetcn.com/livenews/3218132",
           "source": "华尔街见闻-快讯",
           "ranks": [
             24
           ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "金价连跌两周，圣诞节前能否迎来转机？",
+          "url": "https://flash.jin10.com/detail/20261221141801710800",
+          "source": "金十数据",
+          "ranks": [
+            8
+          ],
           "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
+        },
+        {
+          "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
+          "url": "https://wallstreetcn.com/livenews/3218130",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            23
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "美债收益率突破5%金价能撑住吗",
+          "url": "https://www.toutiao.com/trending/7721422554363072042/",
+          "source": "今日头条",
+          "ranks": [
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时56分"
+        },
+        {
+          "title": "金价有望涨至5000美元",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=29&Refer=top",
+          "source": "微博",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时56分"
         }
@@ -385,18 +495,19 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "【早报】事关养老金，明年将适当提高；美股重要调整，今起生效；商务部：推动消费扩容提质，优化消费品以旧换新政策",
           "url": "https://www.cls.cn/detail/2567155",
           "source": "财联社热门",
           "ranks": [
-            2
+            2,
+            1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时56分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时56分 ~ 14时37分]"
         },
         {
           "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
@@ -410,12 +521,23 @@
           "is_new": false,
           "appearance_count": 5,
           "time_info": "[02时02分 ~ 08时56分]"
+        },
+        {
+          "title": "Anthropic股票在美股夜盘交易中跌幅扩大至3.6%。",
+          "url": "https://wallstreetcn.com/livenews/3218219",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek 梁文锋",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "DeepSeek 3FS 出来了，大伙咋评价？",
@@ -428,12 +550,23 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[02时02分 ~ 06时01分]"
+        },
+        {
+          "title": "一周吃掉110万亿Token，DeepSeek新版模型登顶全球AI大模型调用榜",
+          "url": "https://wallstreetcn.com/livenews/3218229",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
         }
       ]
     },
     {
       "keyword_group": "claude",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "“是时候抛弃Claude了！”Anthropic“对外封禁预训练，只供内部”引众怒",
@@ -445,6 +578,17 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[02时02分 ~ 06时01分]"
+        },
+        {
+          "title": "英伟达、马斯克下场炮轰！Anthropic限研犯众怒 “弃用Claude”运动席卷全网",
+          "url": "https://www.cls.cn/detail/2567373",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时37分"
         }
       ]
     },
