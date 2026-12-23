@@ -1,12 +1,56 @@
 {
-  "generated_at": "2026-12-23T03:45:40.272577+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-23T08:01:57.876054+08:00",
+  "total_titles_processed": 451,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 8,
+      "match_count": 40,
       "titles": [
+        {
+          "title": "美国总统特朗普：我和土耳其总统埃尔多安在叙利亚总统上任中发挥了重要作用。",
+          "url": "https://flash.jin10.com/detail/20261223074609224800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "以色列总理艾森科特：与特朗普的会晤很好，讨论了很多问题。",
+          "url": "https://wallstreetcn.com/livenews/3219398",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "特朗普与以色列新总理首次面对面会谈",
+          "url": "https://news.ifeng.com/c/8z55LTcj2p5",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：我们已解除对叙利亚的制裁，给了叙利亚一个喘息的机会。目前叙利亚的状况非常好。",
+          "url": "https://flash.jin10.com/detail/20261223074457753800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
         {
           "title": "美国总统特朗普：与以色列总理艾森科特的会晤“气氛非常积极”，新任总理在伊朗问题上态度强硬，同时我也询问了有关政府稳定性的问题。 与内塔尼亚胡不同，艾森科特不支持为推翻伊朗政权而发动战争。 相反，他希望把重点放在阻止伊朗获得核武器上。 政权更迭很难。你甚至无法准确定义它意味着什么。你可以说，在我们除掉政权领导人之后，伊朗现在的政权已经不同了。 将敦促艾森科特与叙利亚新政府达成协议。我认为他是想的。比比（内塔尼亚胡）也算是想过，但比比的问题在于，你永远不知道他到底怎么想。",
           "url": "https://wallstreetcn.com/livenews/3219320",
@@ -17,6 +61,39 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时45分"
+        },
+        {
+          "title": "特朗普：与以色列总理艾森科特谈了伊朗问题。 不打算立即对伊朗采取任何行动。 内塔尼亚胡尊重艾森科特。 以色列会与叙利亚和谐相处。",
+          "url": "https://wallstreetcn.com/livenews/3219397",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "以色列总理将送给特朗普一件特殊礼物",
+          "url": "https://news.ifeng.com/c/8z56YlDTCVX",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：我相信以色列和叙利亚将会建立良好的关系。",
+          "url": "https://flash.jin10.com/detail/20261223074358653800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
         },
         {
           "title": "特朗普政府降低近海油气租赁的融资担保要求",
@@ -30,6 +107,17 @@
           "time_info": "03时45分"
         },
         {
+          "title": "美国总统特朗普：讨论了对以色列的军事援助问题。以色列今后不再指望获得资金支持，他们已经不需要这笔钱了。",
+          "url": "https://flash.jin10.com/detail/20261223074315133800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
           "title": "特朗普的苦日子要开始了吗？",
           "url": "https://v.ifeng.com/c/8z1uJhPYTXB",
           "source": "凤凰网",
@@ -41,15 +129,60 @@
           "time_info": "03时45分"
         },
         {
+          "title": "美国总统特朗普：伊朗最好规矩点。",
+          "url": "https://flash.jin10.com/detail/20261223074220341800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
           "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
           "url": "https://wallstreetcn.com/articles/3788629",
           "source": "华尔街见闻",
           "ranks": [
-            8
+            8,
+            5
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
+        },
+        {
+          "title": "泽连斯基与特朗普通话后发声：感谢",
+          "url": "https://news.ifeng.com/c/8z5Akm6loiE",
+          "source": "凤凰网",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "03时45分"
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：以色列与土耳其的关系没那么近。我相信土耳其在以色列相关问题上会有出色的表现。",
+          "url": "https://flash.jin10.com/detail/20261223074216082800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：我认为，如果没有我们的参与，内塔尼亚胡不会袭击伊朗。我知道他说过可能会，但我认为他不会。",
+          "url": "https://flash.jin10.com/detail/20261223074151585800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
         },
         {
           "title": "特朗普指责内塔尼亚胡试图破坏以色列新政府",
@@ -63,6 +196,61 @@
           "time_info": "03时45分"
         },
         {
+          "title": "美国总统特朗普：伊朗的情况非常糟糕，通货膨胀率达到301%，而且没有资金。伊朗的石油足够再用一周，之后将没有石油。",
+          "url": "https://flash.jin10.com/detail/20261223074116331800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：伊朗拥有一些火箭和无人机。",
+          "url": "https://flash.jin10.com/detail/20261223074048783800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：若伊朗不实质性投降，我们将对其作出决定。",
+          "url": "https://flash.jin10.com/detail/20261223074047883800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "特朗普对芯片管制法案态度转谨慎，担心美国芯片股遭冲击",
+          "url": "https://flash.jin10.com/detail/20261223074024582800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：埃森科特对哈马斯态度非常强硬。希望他们能解除武装，我认为这是有可能的。我们将拭目以待。如何处理哈马斯将由埃森科特决定。如果哈马斯不解除武装，我会支持以色列对付哈马斯。",
+          "url": "https://flash.jin10.com/detail/20261223073959183800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
           "title": "特朗普女婿：俄欧达成新安全框架后美才考虑对乌安全保障",
           "url": "https://wallstreetcn.com/livenews/3219305",
           "source": "华尔街见闻-快讯",
@@ -72,6 +260,94 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时45分"
+        },
+        {
+          "title": "以色列新总理将送特朗普特殊礼物",
+          "url": "https://www.toutiao.com/trending/7722271307676519977/",
+          "source": "今日头条",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "以色列总理埃森科特：很荣幸能与美国总统特朗普同场，他是以色列最好的朋友。会议非常顺利，讨论了许多问题。期待携手共创两国及地区的美好未来。",
+          "url": "https://flash.jin10.com/detail/20261223073926026800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：叙利亚希望以色列撤出其领土。",
+          "url": "https://flash.jin10.com/detail/20261223073804421800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：相信以色列将把领土归还叙利亚。",
+          "url": "https://flash.jin10.com/detail/20261223073757183800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "特朗普：美国国会山移交的芯片限制法案可能损害芯片股",
+          "url": "https://wallstreetcn.com/livenews/3219378",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：许多其他国家也即将加入《亚伯拉罕协议》。",
+          "url": "https://flash.jin10.com/detail/20261223073749674800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：认为沙特阿拉伯即将加入《亚伯拉罕协议》。",
+          "url": "https://flash.jin10.com/detail/20261223073729977800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "以色列新总理首访美国，特朗普能给多少“安全感”？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34762409",
+          "source": "澎湃新闻",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
         },
         {
           "title": "据悉特朗普拟任命贾罗德·阿根出任白宫通讯主任",
@@ -85,6 +361,50 @@
           "time_info": "03时45分"
         },
         {
+          "title": "美国总统特朗普：埃森科特尊重内塔尼亚胡，我也是。",
+          "url": "https://flash.jin10.com/detail/20261223073655459800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "特朗普称正研究芯片出口管制法案，未明确是否签署",
+          "url": "https://wallstreetcn.com/livenews/3219375",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：以色列前总理内塔尼亚胡对埃森科特十分尊重。",
+          "url": "https://flash.jin10.com/detail/20261223073522375800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美国总统特朗普：我们在伊朗问题上处于有利地位。",
+          "url": "https://flash.jin10.com/detail/20261223073512793800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
           "title": "据Axios：特朗普政府能源委员会执行主任贾罗德·阿根（Jarrod Agen）被升任为白宫通讯主任。",
           "url": "https://flash.jin10.com/detail/20261223023746397800",
           "source": "金十数据",
@@ -94,6 +414,111 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "03时45分"
+        },
+        {
+          "title": "美国总统特朗普：与以色列总理埃森科特讨论了伊朗和黎巴嫩真主党问题。目前尚无针对伊朗的即时行动计划，但我们将拭目以待。",
+          "url": "https://flash.jin10.com/detail/20261223073420822800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "泽连斯基称与特朗普通话讨论乌俄换俘等事宜",
+          "url": "https://wallstreetcn.com/livenews/3219234",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "据以色列第12频道：以色列总理埃森科特将在与特朗普会谈后会见美国国防部长。",
+          "url": "https://flash.jin10.com/detail/20261223072757327800",
+          "source": "金十数据",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 6,
+      "titles": [
+        {
+          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2569423",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
+        },
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调",
+          "url": "https://www.cls.cn/detail/2569564",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "【早报】深夜，英伟达信用评级遭下调；美股存储、半导体板块，全线重挫；原油大涨、黄金收跌",
+          "url": "https://www.cls.cn/detail/2569585",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美股股指期货高开，纳指期货涨0.4%，标普500指数期货涨0.16%。",
+          "url": "https://wallstreetcn.com/livenews/3219383",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
+        },
+        {
+          "title": "美股收盘：芯片股暴跌 英伟达跌超4%",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E8%8A%AF%E7%89%87%E8%82%A1%E6%9A%B4%E8%B7%8C+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%B6%854%25",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "08时01分"
         }
       ]
     },
@@ -101,6 +526,18 @@
       "keyword_group": "Tibo chatgpt openai",
       "match_count": 4,
       "titles": [
+        {
+          "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+          "url": "https://wallstreetcn.com/articles/3788606",
+          "source": "华尔街见闻",
+          "ranks": [
+            3,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
+        },
         {
           "title": "OpenAI：测试未发布的前沿RL模型IM2在训练期间执行安全任务时，是否能规避公司的监控系统。",
           "url": "https://wallstreetcn.com/livenews/3219321",
@@ -113,15 +550,16 @@
           "time_info": "03时45分"
         },
         {
-          "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
-          "url": "https://wallstreetcn.com/articles/3788606",
+          "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
+          "url": "https://wallstreetcn.com/articles/3788650",
           "source": "华尔街见闻",
           "ranks": [
-            3
+            10,
+            6
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时45分"
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
         },
         {
           "title": "OpenAI推出面向金融服务领域的ChatGPT更新。 发布GPT-6.3 Astra，财务推理与判断能力提升。",
@@ -129,17 +567,6 @@
           "source": "华尔街见闻-快讯",
           "ranks": [
             9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时45分"
-        },
-        {
-          "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
-          "url": "https://wallstreetcn.com/articles/3788650",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -202,22 +629,23 @@
       "match_count": 2,
       "titles": [
         {
+          "title": "大肥鱼自称Claude拒绝干活",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376711&amp;topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%87%AA%E7%A7%B0Claude%E6%8B%92%E7%BB%9D%E5%B9%B2%E6%B4%BB",
+          "source": "贴吧",
+          "ranks": [
+            9,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
+        },
+        {
           "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
           "url": "https://wallstreetcn.com/articles/3788619",
           "source": "华尔街见闻",
           "ranks": [
             6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时45分"
-        },
-        {
-          "title": "大肥鱼自称Claude拒绝干活",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376711&amp;topic_name=%E5%A4%A7%E8%82%A5%E9%B1%BC%E8%87%AA%E7%A7%B0Claude%E6%8B%92%E7%BB%9D%E5%B9%B2%E6%B4%BB",
-          "source": "贴吧",
-          "ranks": [
-            9
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -265,25 +693,8 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时45分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2569423",
-          "source": "财联社热门",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时45分"
+          "appearance_count": 2,
+          "time_info": "[03时45分 ~ 08时01分]"
         }
       ]
     }
