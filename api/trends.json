@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T03:13:35.697378+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-27T07:14:01.855411+08:00",
+  "total_titles_processed": 379,
   "failed_sources": [],
   "trends": [
     {
@@ -8,15 +8,15 @@
       "match_count": 12,
       "titles": [
         {
-          "title": "伊朗警告美国勿发动攻击",
-          "url": "https://www.douyin.com/hot/2836818",
-          "source": "抖音",
+          "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
+          "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
+          "source": "凤凰网",
           "ranks": [
-            1
+            5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
@@ -26,8 +26,20 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 2,
+          "time_info": "[03时13分 ~ 07时14分]"
+        },
+        {
+          "title": "伊朗警告美国勿发动攻击",
+          "url": "https://www.douyin.com/hot/2836818",
+          "source": "抖音",
+          "ranks": [
+            1,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "伊朗外长阿拉格齐：当《不扩散核武器条约》未能保护我们的和平核设施时，我们面临的问题是，继续留在该条约中是否还有意义？",
@@ -35,17 +47,6 @@
           "source": "金十数据",
           "ranks": [
             4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
-        },
-        {
-          "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
-          "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
-          "source": "凤凰网",
-          "ranks": [
-            5
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -67,22 +68,35 @@
           "url": "https://www.toutiao.com/trending/7723581447340035627/",
           "source": "今日头条",
           "ranks": [
-            7
+            7,
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
           "url": "https://www.cls.cn/detail/2573382",
           "source": "财联社热门",
           "ranks": [
-            8
+            8,
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
+        },
+        {
+          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
+          "url": "https://wallstreetcn.com/livenews/3221252",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "伊朗陆军指挥官：武装力量坚定捍卫国家的领土完整、独立和国家主权。",
@@ -118,17 +132,6 @@
           "time_info": "03时13分"
         },
         {
-          "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
-          "url": "https://wallstreetcn.com/livenews/3221252",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
-        },
-        {
           "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
           "url": "https://flash.jin10.com/detail/20261226230747729800",
           "source": "金十数据",
@@ -143,7 +146,7 @@
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "特朗普转发批评纽约地铁文章，提及梁杰财遇袭案",
@@ -153,8 +156,20 @@
             8
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
+        },
+        {
+          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+          "url": "https://www.zhihu.com/question/2119730504316490898",
+          "source": "知乎",
+          "ranks": [
+            15,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州",
@@ -168,15 +183,15 @@
           "time_info": "03时13分"
         },
         {
-          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
-          "url": "https://www.zhihu.com/question/2119730504316490898",
-          "source": "知乎",
+          "title": "美国民主党人批特朗普借对古巴动武转移焦点",
+          "url": "https://flash.jin10.com/detail/20261227034818586800",
+          "source": "金十数据",
           "ranks": [
-            15
+            20
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "03时13分"
+          "time_info": "07时14分"
         }
       ]
     },
@@ -189,11 +204,12 @@
           "url": "https://www.zhihu.com/question/2119826990555517875",
           "source": "知乎",
           "ranks": [
-            3
+            3,
+            2
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -217,11 +233,12 @@
           "url": "https://www.cls.cn/detail/2573493",
           "source": "财联社热门",
           "ranks": [
-            12
+            12,
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "OpenAI与Anthropic撕掉普惠面具",
@@ -245,11 +262,12 @@
           "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
           "source": "澎湃新闻",
           "ranks": [
-            14
+            14,
+            15
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         },
         {
           "title": "凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压力。展望未来，美联储的鹰派立场限制了金价短期内的上涨空间。",
@@ -273,11 +291,12 @@
           "url": "https://www.cls.cn/detail/2573512",
           "source": "财联社热门",
           "ranks": [
-            13
+            13,
+            11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时13分"
+          "appearance_count": 3,
+          "time_info": "[03时13分 ~ 07时14分]"
         }
       ]
     }
