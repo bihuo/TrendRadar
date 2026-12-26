@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-26T05:47:09.202476+08:00",
-  "total_titles_processed": 416,
+  "generated_at": "2026-12-26T09:55:51.386857+08:00",
+  "total_titles_processed": 591,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 15,
+      "match_count": 21,
       "titles": [
         {
           "title": "据半岛电视台：卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。",
@@ -14,7 +14,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -25,7 +25,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -36,9 +36,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
+          "url": "https://www.cls.cn/detail/2573382",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
@@ -47,7 +58,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -58,7 +69,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -69,9 +80,20 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3221128",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "伊朗战争迫使航班绕行 全球航司年度燃油支出料创新高",
@@ -80,9 +102,20 @@
           "ranks": [
             16
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        },
+        {
+          "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
+          "url": "https://wallstreetcn.com/livenews/3221122",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         },
         {
           "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心，军舰是潜在打击目标",
@@ -102,7 +135,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
         },
@@ -162,6 +195,17 @@
           "time_info": "00时57分"
         },
         {
+          "title": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
+          "url": "https://wallstreetcn.com/livenews/3221111",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
           "title": "伊朗议长卡利巴夫：伊朗石油出口短期或受美国封锁影响，但预计不久后恢复正常",
           "url": "https://flash.jin10.com/detail/20261225224504594800",
           "source": "金十数据",
@@ -171,23 +215,46 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时57分"
+        },
+        {
+          "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
+          "url": "https://flash.jin10.com/detail/20261226081342012800",
+          "source": "金十数据",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
+          "title": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
+          "url": "https://wallstreetcn.com/livenews/3221106",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         }
       ]
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 6,
+      "match_count": 9,
       "titles": [
         {
           "title": "特朗普拟贱卖红十字会总部，被批“疯狂之举”",
           "url": "https://original.ifeng.com/c/8z93IJ6YtUk",
           "source": "凤凰网",
           "ranks": [
-            2
+            2,
+            3
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
+          "appearance_count": 4,
+          "time_info": "[00时57分 ~ 09时55分]"
         },
         {
           "title": "特朗普威胁动武，古巴：误判的代价将是“地狱”",
@@ -223,16 +290,39 @@
           "time_info": "00时57分"
         },
         {
+          "title": "特朗普圣诞祝福：世界终于不再嘲笑我们了",
+          "url": "https://news.ifeng.com/c/8zA7Vt3cI24",
+          "source": "凤凰网",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
+          "title": "美国总统特朗普周六日程一览",
+          "url": "https://flash.jin10.com/detail/20261226093123888800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        },
+        {
           "title": "特朗普将签署芯片管制法案",
           "url": "https://www.douyin.com/hot/2833127",
           "source": "抖音",
           "ranks": [
             9,
-            6
+            6,
+            21
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
+          "appearance_count": 4,
+          "time_info": "[00时57分 ~ 09时55分]"
         },
         {
           "title": "特朗普为何表态将签芯片法案",
@@ -245,12 +335,23 @@
           "is_new": false,
           "appearance_count": 3,
           "time_info": "[00时57分 ~ 05时47分]"
+        },
+        {
+          "title": "特朗普称美国正在伊朗取得巨大胜利",
+          "url": "https://www.toutiao.com/trending/7723077526545236507/",
+          "source": "今日头条",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         }
       ]
     },
     {
       "keyword_group": "金价",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "金价将创13年来最大年度跌幅，华尔街预计明年底将回升至4500美元",
@@ -284,6 +385,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时57分"
+        },
+        {
+          "title": "金价今年跌超16% 明年怎么走",
+          "url": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E4%BB%8A%E5%B9%B4%E8%B7%8C%E8%B6%8516%25+%E6%98%8E%E5%B9%B4%E6%80%8E%E4%B9%88%E8%B5%B0",
+          "source": "百度热搜",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         }
       ]
     },
@@ -310,9 +422,60 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时47分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "OpenAI核心产品与平台负责人Tibo：（第一次额度重置）已基本完成推送。第二次重置将于明天太平洋标准时间下午4点（北京时间27日早上8:00前）前落地。祝假期愉快。",
+          "url": "https://flash.jin10.com/detail/20261226084217374800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "claude",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议",
+          "url": "https://wallstreetcn.com/articles/3788879",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "River 称经「GPT-6.3 Astra」数千万次模拟，要解决 40 万亿美债只有取消美联储，你怎么看？",
+          "url": "https://www.zhihu.com/question/2119782644141528806",
+          "source": "知乎",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "09时55分"
         }
       ]
     },
