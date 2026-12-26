@@ -1,45 +1,22 @@
 {
-  "generated_at": "2026-12-26T22:33:50.504444+08:00",
-  "total_titles_processed": 1032,
+  "generated_at": "2026-12-27T03:13:35.697378+08:00",
+  "total_titles_processed": 309,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "伊朗",
-      "match_count": 35,
+      "match_count": 12,
       "titles": [
         {
-          "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
-          "url": "https://www.cls.cn/detail/2573382",
-          "source": "财联社热门",
+          "title": "伊朗警告美国勿发动攻击",
+          "url": "https://www.douyin.com/hot/2836818",
+          "source": "抖音",
           "ranks": [
-            5,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[09时55分 ~ 22时33分]"
-        },
-        {
-          "title": "据半岛电视台：卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，要求伊朗立即停止针对邻国的一切敌对行动。",
-          "url": "https://flash.jin10.com/detail/20261226050441083800",
-          "source": "金十数据",
-          "ranks": [
-            3
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "伊拉克国家通讯社：伊拉克外长接到伊朗外长电话。",
-          "url": "https://flash.jin10.com/detail/20261226220954128800",
-          "source": "金十数据",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
+          "time_info": "03时13分"
         },
         {
           "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
@@ -48,208 +25,97 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "22时33分"
+          "time_info": "03时13分"
+        },
+        {
+          "title": "伊朗外长阿拉格齐：当《不扩散核武器条约》未能保护我们的和平核设施时，我们面临的问题是，继续留在该条约中是否还有意义？",
+          "url": "https://flash.jin10.com/detail/20261227023550830800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时13分"
         },
         {
           "title": "伊朗议长称仔细研究过中国“十五五”规划，有不少契合之处",
           "url": "https://original.ifeng.com/c/8zAJeN6oG7N",
           "source": "凤凰网",
           "ranks": [
-            6,
             5
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[15时56分 ~ 22时33分]"
+          "appearance_count": 1,
+          "time_info": "03时13分"
         },
         {
-          "title": "据伊朗塔斯尼姆通讯社：据也门阿姆兰省当地消息人士报告称，沙特袭击了位于该省首府和哈梅尔县的三座私营发电站。",
-          "url": "https://flash.jin10.com/detail/20261226050041080800",
+          "title": "伊朗外长阿拉格齐表示，尽管伊朗是《核不扩散条约》的坚定签署国，但其核设施在最近的战争中遭到攻击，而没有一个西方国家认为有必要谴责这一袭击。",
+          "url": "https://flash.jin10.com/detail/20261227023511942800",
           "source": "金十数据",
           "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "卡塔尔就伊朗袭击天然气运输船致函联合国及安理会",
-          "url": "https://wallstreetcn.com/livenews/3221094",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "伊朗称两艘油轮在霍尔木兹海峡以东海域起火",
-          "url": "https://wallstreetcn.com/livenews/3221093",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
             5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "05时47分"
+          "time_info": "03时13分"
         },
         {
-          "title": "伊朗议长：美国已无力实现军事目标",
-          "url": "https://www.toutiao.com/trending/7723464071316996635/",
+          "title": "伊朗再现定点暗杀 冲突退回灰色地带",
+          "url": "https://www.toutiao.com/trending/7723581447340035627/",
           "source": "今日头条",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时56分 ~ 15时57分]"
-        },
-        {
-          "title": "市场消息：伊朗外长阿拉格齐敦促伊拉克各方保持克制并寻求和平对话，并表示伊朗愿提供协助，以促进各方达成共识。",
-          "url": "https://flash.jin10.com/detail/20261226214210510800",
-          "source": "金十数据",
-          "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "伊通社（IRNA）：伊朗外长阿拉格齐表达了伊朗政府对伊拉克近期局势的关切，并强调了在伊拉克国内保持平静、稳定及国家凝聚力的必要性。",
-          "url": "https://flash.jin10.com/detail/20261226214137860800",
-          "source": "金十数据",
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "22时33分"
+          "time_info": "03时13分"
         },
         {
-          "title": "伊通社（IRNA）：伊朗外长与伊拉克外长进行电话交谈。",
-          "url": "https://flash.jin10.com/detail/20261226214110652800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "报道：伊朗战争迫使航司绕飞，行业年度燃油账单激增1200亿美元",
-          "url": "https://wallstreetcn.com/livenews/3221090",
-          "source": "华尔街见闻-快讯",
+          "title": "普京签署总统令征兵28.6万人 伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火 | 环球市场",
+          "url": "https://www.cls.cn/detail/2573382",
+          "source": "财联社热门",
           "ranks": [
             8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "05时47分"
+          "time_info": "03时13分"
         },
         {
-          "title": "伊朗外长：伊朗重申与美国之间“不存在严肃的谈判轨道”。",
-          "url": "https://wallstreetcn.com/livenews/3221185",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时57分"
-        },
-        {
-          "title": "伊朗警告美国勿发动攻击",
-          "url": "https://www.douyin.com/hot/2836818",
-          "source": "抖音",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "据伊朗塔斯尼姆通讯社：伊朗革命卫队声称，两艘违规油轮在关闭导航系统的情况下于霍尔木兹海峡东部航行时，撞上海上水雷并起火。",
-          "url": "https://flash.jin10.com/detail/20261226040250237800",
+          "title": "伊朗陆军指挥官：武装力量坚定捍卫国家的领土完整、独立和国家主权。",
+          "url": "https://flash.jin10.com/detail/20261227010250153800",
           "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
-          "url": "https://wallstreetcn.com/livenews/3221128",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "伊朗议长：美国已无力实现军事目标",
-          "url": "https://wallstreetcn.com/livenews/3221181",
-          "source": "华尔街见闻-快讯",
           "ranks": [
             12
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "15时57分"
+          "time_info": "03时13分"
         },
         {
-          "title": "伊朗战争迫使航班绕行 全球航司年度燃油支出料创新高",
-          "url": "https://flash.jin10.com/detail/20261226031839386800",
+          "title": "伊朗外交部长在接受乌兹别克斯坦通讯社采访时表示，我们关于禁止大规模杀伤性武器和核武器的政策没有改变，仍然奉行此前的政策。",
+          "url": "https://flash.jin10.com/detail/20261227005115091800",
           "source": "金十数据",
           "ranks": [
-            16
+            15
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "05时47分"
+          "time_info": "03时13分"
         },
         {
-          "title": "伊朗股市5%涨跌幅限制实施首日 综合指数上涨19.8万点",
-          "url": "https://flash.jin10.com/detail/20261226141009035800",
+          "title": "伊朗外长阿拉格齐：我们已经开辟了多种途径来满足自身需求。",
+          "url": "https://flash.jin10.com/detail/20261227002312887800",
           "source": "金十数据",
           "ranks": [
-            16
+            18
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "15时57分"
-        },
-        {
-          "title": "以防长要求调查内塔尼亚胡卸任前下令打击伊朗一事",
-          "url": "https://wallstreetcn.com/livenews/3221122",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "伊朗外长：伊朗重申与美国之间“不存在严肃的谈判轨道”。",
-          "url": "https://flash.jin10.com/detail/20261226140642346800",
-          "source": "金十数据",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时57分"
+          "time_info": "03时13分"
         },
         {
           "title": "伊拉克特使：一个高级政治与安全代表团已从巴格达抵达伊朗德黑兰。",
@@ -258,252 +124,27 @@
           "ranks": [
             18
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "伊朗革命卫队：若遭袭将打击美国人工智能中心，军舰是潜在打击目标",
-          "url": "https://wallstreetcn.com/livenews/3221038",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时57分"
+          "time_info": "03时13分"
         },
         {
-          "title": "内塔尼亚胡卸任前下令袭击伊朗，报道：以色列防长利伯曼要求调查此事",
-          "url": "https://wallstreetcn.com/livenews/3221077",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时47分"
-        },
-        {
-          "title": "伊朗革命卫队称航空安保部队42年来任务0失败 安保力量已覆盖全国69座机场",
-          "url": "https://flash.jin10.com/detail/20261226135444584800",
-          "source": "金十数据",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时57分"
-        },
-        {
-          "title": "伊朗议长卡利巴夫：美国已意识到无法单靠军事手段实现其目标",
-          "url": "https://flash.jin10.com/detail/20261225225332670800",
-          "source": "金十数据",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗拟将能源交易所出售石油纳入2027年预算案",
-          "url": "https://wallstreetcn.com/livenews/3221036",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            22
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗外长：反对美国以任何形式介入高加索及中亚地区",
-          "url": "https://wallstreetcn.com/livenews/3221035",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗议长指责美国将谈判作为欺骗工具",
-          "url": "https://flash.jin10.com/detail/20261225225118888800",
+          "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+          "url": "https://flash.jin10.com/detail/20261226230747729800",
           "source": "金十数据",
           "ranks": [
             24
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗外长表示，我们反对美国以任何形式出现在高加索和中亚地区。我们不干涉地区国家的内政，但会作为一个友好邻国与他们分享我们的看法。",
-          "url": "https://flash.jin10.com/detail/20261225224905984800",
-          "source": "金十数据",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗称又有2艘油轮触雷，当日总计6艘。（PRESS TV）",
-          "url": "https://wallstreetcn.com/livenews/3221111",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "伊朗议长卡利巴夫：伊朗石油出口短期或受美国封锁影响，但预计不久后恢复正常",
-          "url": "https://flash.jin10.com/detail/20261225224504594800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "伊朗称一天内数艘油轮在霍尔木兹海峡触雷起火",
-          "url": "https://flash.jin10.com/detail/20261226081342012800",
-          "source": "金十数据",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "伊朗新闻电视台（Press TV）：伊朗称又有两艘油轮在霍尔木兹海峡附近触雷",
-          "url": "https://wallstreetcn.com/livenews/3221106",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
+          "time_info": "03时13分"
         }
       ]
     },
     {
       "keyword_group": "特朗普",
-      "match_count": 11,
+      "match_count": 3,
       "titles": [
-        {
-          "title": "特朗普拟贱卖红十字会总部，被批“疯狂之举”",
-          "url": "https://original.ifeng.com/c/8z93IJ6YtUk",
-          "source": "凤凰网",
-          "ranks": [
-            2,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 6,
-          "time_info": "[00时57分 ~ 15时57分]"
-        },
-        {
-          "title": "特朗普圣诞祝福：世界终于不再嘲笑我们了",
-          "url": "https://news.ifeng.com/c/8zA7Vt3cI24",
-          "source": "凤凰网",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[09时55分 ~ 15时57分]"
-        },
-        {
-          "title": "特朗普威胁动武，古巴：误判的代价将是“地狱”",
-          "url": "https://news.ifeng.com/c/8z8qmIwW9BU",
-          "source": "凤凰网",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
-        },
-        {
-          "title": "艾森科特会见内塔尼亚胡，向其同步与特朗普会谈情况",
-          "url": "https://news.ifeng.com/c/8z9TbnAlHtQ",
-          "source": "凤凰网",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
-        },
-        {
-          "title": "特朗普称将签署芯片管制法案，虽持保留态度但“不会否决”，芯片股指跌幅扩大、稀土股拉升",
-          "url": "https://wallstreetcn.com/articles/3788855",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "美国总统特朗普周六日程一览",
-          "url": "https://flash.jin10.com/detail/20261226093123888800",
-          "source": "金十数据",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "特朗普将签署芯片管制法案",
-          "url": "https://www.douyin.com/hot/2833127",
-          "source": "抖音",
-          "ranks": [
-            9,
-            6,
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[00时57分 ~ 09时55分]"
-        },
-        {
-          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
-          "url": "https://www.zhihu.com/question/2119730504316490898",
-          "source": "知乎",
-          "ranks": [
-            7,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[15时56分 ~ 22时33分]"
-        },
-        {
-          "title": "特朗普为何表态将签芯片法案",
-          "url": "https://www.toutiao.com/trending/7723235164343504420/",
-          "source": "今日头条",
-          "ranks": [
-            7,
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
-        },
         {
           "title": "特朗普转发批评纽约地铁文章，提及梁杰财遇袭案",
           "url": "https://news.ifeng.com/c/8zAnAYYqYcv",
@@ -511,153 +152,31 @@
           "ranks": [
             8
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "特朗普称美国正在伊朗取得巨大胜利",
-          "url": "https://www.toutiao.com/trending/7723077526545236507/",
-          "source": "今日头条",
-          "ranks": [
-            29
-          ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "09时55分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 6,
-      "titles": [
-        {
-          "title": "金价暴跌核心原因",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=29&Refer=top",
-          "source": "微博",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时56分 ~ 15时57分]"
+          "time_info": "03时13分"
         },
         {
-          "title": "金价今年跌超16%，明年或将怎么走？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
-          "source": "澎湃新闻",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "金价将创13年来最大年度跌幅，华尔街预计明年底将回升至4500美元",
-          "url": "https://flash.jin10.com/detail/20261225230422499800",
+          "title": "特朗普权衡对古巴动武之际，美军加油机降落佛罗里达州",
+          "url": "https://flash.jin10.com/detail/20261227012335033800",
           "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时13分"
+        },
+        {
+          "title": "特朗普称将在几周内决定是否「对古巴采取军事行动」，其动机是什么？如战争爆发会影响国际经济吗？",
+          "url": "https://www.zhihu.com/question/2119730504316490898",
+          "source": "知乎",
           "ranks": [
             15
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "StoneX：预计2027年底金价升至4700美元，市场不确定性或利好黄金",
-          "url": "https://flash.jin10.com/detail/20261225230130049800",
-          "source": "金十数据",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "华尔街看好黄金2027年反弹，多家银行预计金价重返5000美元",
-          "url": "https://flash.jin10.com/detail/20261225225945348800",
-          "source": "金十数据",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时57分"
-        },
-        {
-          "title": "金价今年跌超16% 明年怎么走",
-          "url": "https://www.baidu.com/s?wd=%E9%87%91%E4%BB%B7%E4%BB%8A%E5%B9%B4%E8%B7%8C%E8%B6%8516%25+%E6%98%8E%E5%B9%B4%E6%80%8E%E4%B9%88%E8%B5%B0",
-          "source": "百度热搜",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的 2.37 倍？",
-          "url": "https://www.zhihu.com/question/2119531997949343398",
-          "source": "知乎",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时56分 ~ 15时57分]"
-        },
-        {
-          "title": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走",
-          "url": "https://www.cls.cn/detail/2573493",
-          "source": "财联社热门",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "OpenAI与Anthropic撕掉普惠面具",
-          "url": "https://www.toutiao.com/trending/7723603712395972150/",
-          "source": "今日头条",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
-        },
-        {
-          "title": "OpenAI核心产品与平台负责人Tibo：（第一次额度重置）已基本完成推送。第二次重置将于明天太平洋标准时间下午4点（北京时间27日早上8:00前）前落地。祝假期愉快。",
-          "url": "https://flash.jin10.com/detail/20261226084217374800",
-          "source": "金十数据",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        },
-        {
-          "title": "OpenAI或连续数日重置额度",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%88%96%E8%BF%9E%E7%BB%AD%E6%95%B0%E6%97%A5%E9%87%8D%E7%BD%AE%E9%A2%9D%E5%BA%A6",
-          "source": "bilibili 热搜",
-          "ranks": [
-            30
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "22时33分"
+          "time_info": "03时13分"
         }
       ]
     },
@@ -670,12 +189,11 @@
           "url": "https://www.zhihu.com/question/2119826990555517875",
           "source": "知乎",
           "ranks": [
-            12,
-            2
+            3
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[15时56分 ~ 22时33分]"
+          "appearance_count": 1,
+          "time_info": "03时13分"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -684,38 +202,65 @@
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "22时33分"
+          "time_info": "03时13分"
         }
       ]
     },
     {
-      "keyword_group": "谷歌 google gemini",
+      "keyword_group": "Tibo chatgpt openai",
       "match_count": 2,
       "titles": [
         {
-          "title": "谷歌Antigravity正式支持中文",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAntigravity%E6%AD%A3%E5%BC%8F%E6%94%AF%E6%8C%81%E4%B8%AD%E6%96%87",
-          "source": "bilibili 热搜",
+          "title": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走",
+          "url": "https://www.cls.cn/detail/2573493",
+          "source": "财联社热门",
           "ranks": [
-            10,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
-        },
-        {
-          "title": "马斯克：（回应对其AI研发能力的质疑）如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。后来，Anthropic又从OpenAI分拆出来。",
-          "url": "https://flash.jin10.com/detail/20261226023921289800",
-          "source": "金十数据",
-          "ranks": [
-            19
+            12
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "05时47分"
+          "time_info": "03时13分"
+        },
+        {
+          "title": "OpenAI与Anthropic撕掉普惠面具",
+          "url": "https://www.toutiao.com/trending/7723603712395972150/",
+          "source": "今日头条",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时13分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "金价今年跌超16%，明年或将怎么走？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时13分"
+        },
+        {
+          "title": "凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压力。展望未来，美联储的鹰派立场限制了金价短期内的上涨空间。",
+          "url": "https://flash.jin10.com/detail/20261227002732642800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时13分"
         }
       ]
     },
@@ -724,49 +269,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议",
-          "url": "https://wallstreetcn.com/articles/3788879",
-          "source": "华尔街见闻",
+          "title": "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了",
+          "url": "https://www.cls.cn/detail/2573512",
+          "source": "财联社热门",
           "ranks": [
-            9
+            13
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "09时55分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "River 称经「GPT-6.3 Astra」数千万次模拟，要解决 40 万亿美债只有取消美联储，你怎么看？",
-          "url": "https://www.zhihu.com/question/2119782644141528806",
-          "source": "知乎",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时55分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
-          "url": "https://wallstreetcn.com/articles/3788839",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[00时57分 ~ 05时47分]"
+          "time_info": "03时13分"
         }
       ]
     }
