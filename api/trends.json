@@ -1,11 +1,160 @@
 {
-  "generated_at": "2026-12-28T01:12:18.816327+08:00",
-  "total_titles_processed": 309,
+  "generated_at": "2026-12-28T05:40:47.081331+08:00",
+  "total_titles_processed": 370,
   "failed_sources": [],
   "trends": [
     {
+      "keyword_group": "特朗普",
+      "match_count": 13,
+      "titles": [
+        {
+          "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+          "url": "https://wallstreetcn.com/articles/3788982",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "胡锡进：古巴危机无论怎么发展，都很可能成为特朗普个人的失败",
+          "url": "https://news.ifeng.com/c/8zCThVXTauT",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "小特朗普谈“谁来接班特朗普”：没人能直接“加冕”",
+          "url": "https://news.ifeng.com/c/8zCmJ7ADMLS",
+          "source": "凤凰网",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "美国总统特朗普警告伊朗不要得寸进尺，称德黑兰正处于“危险境地”，应当保持谨慎，并形容伊朗人“不可靠”。",
+          "url": "https://flash.jin10.com/detail/20261228050454688800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "美国总统特朗普表示，他要求以色列总理埃森科特推动与叙利亚关系的正常化。",
+          "url": "https://flash.jin10.com/detail/20261228044547980800",
+          "source": "金十数据",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "美国总统特朗普表示，他批准了以色列国防军对黎巴嫩真主党武装参谋长的打击，并赞扬了以色列对该组织的夜间空袭。",
+          "url": "https://flash.jin10.com/detail/20261228044309448800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "据福克斯新闻：美国总统特朗普表示，伊朗正走在非常危险的道路上，他们最好小心点，因为他们已经把事情搞得过火了。特朗普说，他注意到最近几周伊朗在海湾地区的军事活动有所增加。",
+          "url": "https://flash.jin10.com/detail/20261228044152507800",
+          "source": "金十数据",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "美国总统特朗普：我认为有机会“解放”古巴。古巴政府在全国范围内部署了武器。",
+          "url": "https://flash.jin10.com/detail/20261228043538529800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "特朗普政府会下令对古巴开战吗",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E4%BC%9A%E4%B8%8B%E4%BB%A4%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%88%98%E5%90%97",
+          "source": "百度热搜",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "美国总统特朗普：古巴正在制造导弹和无人机，我对此感到不满。",
+          "url": "https://flash.jin10.com/detail/20261228043537851800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "美国总统特朗普：伊朗表示他们的核活动“比以前更强”。这到底是怎么回事？",
+          "url": "https://flash.jin10.com/detail/20261228022549457800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "特朗普：禁止从美国向索马里汇款",
+          "url": "https://flash.jin10.com/detail/20261228010616410800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "美国总统特朗普：已指示本届政府禁止从美国向索马里汇款，即所谓的“侨汇”。",
+          "url": "https://flash.jin10.com/detail/20261228010450684800",
+          "source": "金十数据",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        }
+      ]
+    },
+    {
       "keyword_group": "伊朗",
-      "match_count": 6,
+      "match_count": 13,
       "titles": [
         {
           "title": "消息人士：一架携带爆炸物的无人机袭击了伊拉克埃尔比勒西北部一处属于伊朗库尔德反对派组织的营地。",
@@ -26,8 +175,63 @@
             9
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "伊朗原子能组织主席：伊核工业活动“步伐未放缓”",
+          "url": "https://wallstreetcn.com/livenews/3221326",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "伊朗总统：虽面临敌人多重施压，但仍确保各项物资供应",
+          "url": "https://wallstreetcn.com/livenews/3221303",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
+        },
+        {
+          "title": "据伊通社（IRNA）：伊朗军队在霍尔木兹海峡格什姆岛南部控制了一架属于美国军方的MQM-170无人机，该无人机随后被击落，坠入波斯湾。",
+          "url": "https://flash.jin10.com/detail/20261228041846280800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时12分"
+          "time_info": "05时40分"
+        },
+        {
+          "title": "一名伊朗高级官员表示，美国本月早些时候向伊朗发出信息，要求进行直接会谈。德黑兰尚未作出回应。",
+          "url": "https://flash.jin10.com/detail/20261228035747705800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
+        },
+        {
+          "title": "伊朗提供关于“直接谈判”的情况",
+          "url": "https://flash.jin10.com/detail/20261228035116607800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时40分"
         },
         {
           "title": "伊朗政府：伊朗希望建造20座小型核电站，认为与俄罗斯在该领域的合作为优先事项",
@@ -52,76 +256,48 @@
           "time_info": "01时12分"
         },
         {
-          "title": "伊朗原子能组织主席：伊核工业活动“步伐未放缓”",
-          "url": "https://wallstreetcn.com/livenews/3221326",
-          "source": "华尔街见闻-快讯",
+          "title": "美媒：万斯和贝森特曾致信伊朗提议举行直接谈判以“避免局势升级”",
+          "url": "https://flash.jin10.com/detail/20261228021352451800",
+          "source": "金十数据",
           "ranks": [
-            17
+            21
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时12分"
+          "time_info": "05时40分"
         },
         {
-          "title": "伊朗总统：虽面临敌人多重施压，但仍确保各项物资供应",
-          "url": "https://wallstreetcn.com/livenews/3221303",
-          "source": "华尔街见闻-快讯",
+          "title": "据报美国曾向伊朗建议在“数日内”进行直接谈判",
+          "url": "https://flash.jin10.com/detail/20261228020839414800",
+          "source": "金十数据",
           "ranks": [
-            28
+            22
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时12分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "特朗普",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
-          "url": "https://wallstreetcn.com/articles/3788982",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时12分"
+          "time_info": "05时40分"
         },
         {
-          "title": "胡锡进：古巴危机无论怎么发展，都很可能成为特朗普个人的失败",
-          "url": "https://news.ifeng.com/c/8zCThVXTauT",
-          "source": "凤凰网",
+          "title": "贝森特：祝贺伊斯兰革命卫队，伊朗里亚尔成为2026年全球表现最差的货币",
+          "url": "https://flash.jin10.com/detail/20261228015056741800",
+          "source": "金十数据",
           "ranks": [
-            4
+            23
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时12分"
+          "time_info": "05时40分"
         },
         {
-          "title": "小特朗普谈“谁来接班特朗普”：没人能直接“加冕”",
-          "url": "https://news.ifeng.com/c/8zCmJ7ADMLS",
-          "source": "凤凰网",
+          "title": "纽约时报：美国空军秘密报告揭露对伊朗战争初期准备不足",
+          "url": "https://flash.jin10.com/detail/20261228010307347800",
+          "source": "金十数据",
           "ranks": [
-            5
+            30
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时12分"
-        },
-        {
-          "title": "特朗普政府会下令对古巴开战吗",
-          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%E6%94%BF%E5%BA%9C%E4%BC%9A%E4%B8%8B%E4%BB%A4%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%BC%80%E6%88%98%E5%90%97",
-          "source": "百度热搜",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时12分"
+          "time_info": "05时40分"
         }
       ]
     },
@@ -134,11 +310,12 @@
           "url": "https://www.zhihu.com/question/2120502745593671812",
           "source": "知乎",
           "ranks": [
-            8
+            8,
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时12分"
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
         }
       ]
     },
@@ -171,8 +348,8 @@
             7
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时12分"
+          "appearance_count": 2,
+          "time_info": "[01时12分 ~ 05时40分]"
         }
       ]
     }
