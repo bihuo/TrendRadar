@@ -1,22 +1,23 @@
 {
-  "generated_at": "2026-12-30T08:01:25.296734+08:00",
-  "total_titles_processed": 443,
+  "generated_at": "2026-12-30T13:01:26.873160+08:00",
+  "total_titles_processed": 662,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 14,
+      "match_count": 21,
       "titles": [
         {
           "title": "特朗普威胁古巴“并未结束”",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28385480&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%A8%81%E8%83%81%E5%8F%A4%E5%B7%B4%E2%80%9C%E5%B9%B6%E6%9C%AA%E7%BB%93%E6%9D%9F%E2%80%9D",
           "source": "贴吧",
           "ranks": [
-            2
+            2,
+            4
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时24分 ~ 08时01分]"
+          "appearance_count": 5,
+          "time_info": "[02时24分 ~ 13时01分]"
         },
         {
           "title": "美国打击古巴后，遭特朗普裁撤的美国之音紧急召回西语记者",
@@ -43,15 +44,61 @@
           "time_info": "[02时24分 ~ 08时01分]"
         },
         {
+          "title": "特朗普重返白宫后对8国动火",
+          "url": "https://news.ifeng.com/c/8zGpaW3G92j",
+          "source": "凤凰网",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
           "title": "美国空袭古巴遭联合国多方批评！英法罕见与美分歧，特朗普陷外交孤立",
           "url": "https://flash.jin10.com/detail/20261230071807622800",
           "source": "金十数据",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
+        },
+        {
+          "title": "金正恩称仍对特朗普个人有好感",
+          "url": "https://wallstreetcn.com/livenews/3223012",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "特朗普谈拒签芯片管制法案原因",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28385468&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0",
+          "source": "贴吧",
+          "ranks": [
+            12,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[02时24分 ~ 13时01分]"
+        },
+        {
+          "title": "特朗普已对古巴发动“精准打击”",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384540&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E2%80%9C%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB%E2%80%9D",
+          "source": "贴吧",
+          "ranks": [
+            19,
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 5,
+          "time_info": "[02时24分 ~ 13时01分]"
         },
         {
           "title": "在特朗普眼里，古巴已经沦为转移矛盾的“流量耗材”",
@@ -71,28 +118,6 @@
           "ranks": [
             8,
             9
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时24分 ~ 08时01分]"
-        },
-        {
-          "title": "特朗普谈拒签芯片管制法案原因",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28385468&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E8%B0%88%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%E5%8E%9F%E5%9B%A0",
-          "source": "贴吧",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时24分 ~ 08时01分]"
-        },
-        {
-          "title": "特朗普已对古巴发动“精准打击”",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28384540&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E5%B7%B2%E5%AF%B9%E5%8F%A4%E5%B7%B4%E5%8F%91%E5%8A%A8%E2%80%9C%E7%B2%BE%E5%87%86%E6%89%93%E5%87%BB%E2%80%9D",
-          "source": "贴吧",
-          "ranks": [
-            19
           ],
           "is_new": false,
           "appearance_count": 4,
@@ -132,15 +157,48 @@
           "time_info": "[08时00分 ~ 08时01分]"
         },
         {
+          "title": "金正恩：对特朗普仍有“好感”，但立场不会变",
+          "url": "https://news.ifeng.com/c/8zGrgdqdSeW",
+          "source": "凤凰网",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
           "title": "特朗普高级顾问库什纳：Affinity Partners（库什纳创立的私募股权公司）从未考察、评估或考虑过任何在古巴的投资。",
           "url": "https://flash.jin10.com/detail/20261230065155806800",
           "source": "金十数据",
           "ranks": [
             11
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
+        },
+        {
+          "title": "特朗普为何突袭古巴？或是急于靠一场“胜利”挽回声誉",
+          "url": "https://flash.jin10.com/detail/20261230120418030800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "特朗普涉台表态让民进党“跌落悬崖”",
+          "url": "https://www.toutiao.com/trending/7724901819545030198/",
+          "source": "今日头条",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
         },
         {
           "title": "美国法官裁定付费优先获取特朗普帖文或违宪",
@@ -149,9 +207,31 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
+        },
+        {
+          "title": "国台办回应台当局指责特朗普相关言论",
+          "url": "https://www.toutiao.com/trending/7724922231146417707/",
+          "source": "今日头条",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "金正恩称对特朗普仍有“好感”",
+          "url": "https://www.toutiao.com/trending/7724887710162243099/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
         },
         {
           "title": "报道：特朗普曾获以色列情报指古巴无人机构成威胁",
@@ -160,9 +240,114 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 9,
+      "titles": [
+        {
+          "title": "据伊朗媒体Fars News：伊朗革命卫队称，约一小时前一艘违规油轮在霍尔木兹海峡东部触雷后起火。 伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
+          "url": "https://wallstreetcn.com/livenews/3222775",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时25分"
+        },
+        {
+          "title": "据伊朗媒体Fars News：伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
+          "url": "https://flash.jin10.com/detail/20261230014346942800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时25分"
+        },
+        {
+          "title": "伊朗称两艘违规油轮在霍尔木兹海峡发生爆炸",
+          "url": "https://flash.jin10.com/detail/20261230122512660800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "伊朗伊斯兰革命卫队：两艘违规油轮在霍尔木兹海峡东部和西部发生爆炸。",
+          "url": "https://flash.jin10.com/detail/20261230122336332800",
+          "source": "金十数据",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "伊朗警告韩国，若其在霍尔木兹海峡附近进行海军行动，将面临“后果”。",
+          "url": "https://wallstreetcn.com/livenews/3223011",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "伊朗方面警告韩国，若其在霍尔木兹海峡附近采取海军行动，将面临“后果”。",
+          "url": "https://flash.jin10.com/detail/20261230121929222800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题及地区最新局势交换意见。",
+          "url": "https://wallstreetcn.com/livenews/3222748",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时25分"
+        },
+        {
+          "title": "她曾准确预判伊朗战争油市冲击！如今再预警：2027原油或过剩500万桶/日",
+          "url": "https://flash.jin10.com/detail/20261230114939341800",
+          "source": "金十数据",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "美国副总统万斯预计将于周二与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题。（Axios）",
+          "url": "https://wallstreetcn.com/livenews/3222737",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时25分"
         }
       ]
     },
@@ -182,6 +367,18 @@
           "time_info": "[02时24分 ~ 02时25分]"
         },
         {
+          "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
+          "url": "https://www.cls.cn/detail/2576325",
+          "source": "财联社热门",
+          "ranks": [
+            6,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时00分 ~ 13时01分]"
+        },
+        {
           "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
           "url": "https://www.cls.cn/detail/2576173",
           "source": "财联社热门",
@@ -192,17 +389,6 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[02时24分 ~ 08时01分]"
-        },
-        {
-          "title": "【早报】深夜全线走弱，美股、原油、黄金齐跌；2027年“国补”政策来了；事关央企稳市，国资委重磅发声",
-          "url": "https://www.cls.cn/detail/2576325",
-          "source": "财联社热门",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时00分 ~ 08时01分]"
         },
         {
           "title": "美股连续第二日收跌 AI交易再遭冲击",
@@ -244,55 +430,55 @@
           "ranks": [
             23
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
         }
       ]
     },
     {
-      "keyword_group": "伊朗",
+      "keyword_group": "谷歌 google gemini",
       "match_count": 4,
       "titles": [
         {
-          "title": "据伊朗媒体Fars News：伊朗革命卫队称，约一小时前一艘违规油轮在霍尔木兹海峡东部触雷后起火。 伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
-          "url": "https://wallstreetcn.com/livenews/3222775",
-          "source": "华尔街见闻-快讯",
+          "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",
+          "url": "https://wallstreetcn.com/articles/3789156",
+          "source": "华尔街见闻",
           "ranks": [
-            1
+            7
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时25分"
+          "appearance_count": 3,
+          "time_info": "[08时00分 ~ 13时01分]"
         },
         {
-          "title": "据伊朗媒体Fars News：伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。",
-          "url": "https://flash.jin10.com/detail/20261230014346942800",
+          "title": "谷歌 Gemini 测试环境遭入侵、两款 AI 模型代码被窃，相关企业该如何强化防护？",
+          "url": "https://www.zhihu.com/question/2121381224530850139",
+          "source": "知乎",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "英伟达AI芯片霸主地位遭遇挑战！谷歌、AMD加紧抢夺市场 大客户开始寻找替代方案",
+          "url": "https://www.cls.cn/detail/2576290",
+          "source": "财联社热门",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "消息人士：Alphabet(GOOGL.O)旗下的谷歌预计将在2027年达到与英伟达(NVDA.O)相当的芯片产量。英伟达的芯片客户越来越愿意将谷歌和Advanced Micro Devices视为替代选择。",
+          "url": "https://flash.jin10.com/detail/20261230010144531800",
           "source": "金十数据",
           "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时25分"
-        },
-        {
-          "title": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题及地区最新局势交换意见。",
-          "url": "https://wallstreetcn.com/livenews/3222748",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时25分"
-        },
-        {
-          "title": "美国副总统万斯预计将于周二与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题。（Axios）",
-          "url": "https://wallstreetcn.com/livenews/3222737",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
+            26
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -302,7 +488,7 @@
     },
     {
       "keyword_group": "美债",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "AI担忧与美债收益率双重施压，标普500年内首次“死亡交叉”，网络安全股普涨，黄金两连跌",
@@ -316,6 +502,29 @@
           "time_info": "[08时00分 ~ 08时01分]"
         },
         {
+          "title": "AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元",
+          "url": "https://wallstreetcn.com/articles/3789121",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "13时01分"
+        },
+        {
+          "title": "美股收盘：三大指数连续第二日收跌 AI交易再遭冲击 美债收益率升破5%",
+          "url": "https://www.cls.cn/detail/2576307",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[08时00分 ~ 13时01分]"
+        },
+        {
           "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
           "url": "https://wallstreetcn.com/articles/3789121",
           "source": "华尔街见闻",
@@ -325,45 +534,6 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[02时24分 ~ 02时25分]"
-        },
-        {
-          "title": "美股收盘：三大指数连续第二日收跌 AI交易再遭冲击 美债收益率升破5%",
-          "url": "https://www.cls.cn/detail/2576307",
-          "source": "财联社热门",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时00分 ~ 08时01分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "谷歌圣诞节遭黑客入侵，两款Gemini 4模型代码被盗，硅谷AI安全警报拉响",
-          "url": "https://wallstreetcn.com/articles/3789156",
-          "source": "华尔街见闻",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时00分 ~ 08时01分]"
-        },
-        {
-          "title": "消息人士：Alphabet(GOOGL.O)旗下的谷歌预计将在2027年达到与英伟达(NVDA.O)相当的芯片产量。英伟达的芯片客户越来越愿意将谷歌和Advanced Micro Devices视为替代选择。",
-          "url": "https://flash.jin10.com/detail/20261230010144531800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时25分"
         }
       ]
     },
@@ -431,7 +601,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时01分"
         }
