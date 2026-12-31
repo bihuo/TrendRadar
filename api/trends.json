@@ -1,12 +1,24 @@
 {
-  "generated_at": "2026-12-31T08:54:16.357497+08:00",
-  "total_titles_processed": 476,
+  "generated_at": "2026-12-31T15:33:19.412018+08:00",
+  "total_titles_processed": 703,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 15,
+      "match_count": 21,
       "titles": [
+        {
+          "title": "普京与特朗普通话，商定明年1月举行俄美乌三方会谈",
+          "url": "https://original.ifeng.com/c/8zIP51ei6Ff",
+          "source": "凤凰网",
+          "ranks": [
+            5,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时53分 ~ 15时33分]"
+        },
         {
           "title": "美媒：特朗普说鲁比奥“每小时都在和古巴谈”时，谈判根本没重启",
           "url": "https://news.ifeng.com/c/8zHj7MOv9Uk",
@@ -42,15 +54,15 @@
           "time_info": "[03时59分 ~ 04时00分]"
         },
         {
-          "title": "普京与特朗普通话，商定明年1月举行俄美乌三方会谈",
-          "url": "https://original.ifeng.com/c/8zIP51ei6Ff",
-          "source": "凤凰网",
+          "title": "特朗普签公告对精炼铜征收15%关税",
+          "url": "https://www.toutiao.com/trending/7725330711690874409/",
+          "source": "今日头条",
           "ranks": [
-            5
+            4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[08时53分 ~ 08时54分]"
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "美国航司促特朗普勿对巴西飞机征10%关税",
@@ -59,9 +71,20 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时54分"
+        },
+        {
+          "title": "【特朗普签署法案禁止中国汽车进入美国市场，中方：强烈不满，坚决反对】外交部发言人毛宁主持例行记者会，据彭博社援引知情人士报道，美国总统特朗普已于周三签署了《联网汽车安全法案》，该法案将禁止中国汽车进入美国市场。外交部对此有何评论？ 毛宁表示，美方违背市场经济规律，泛化国家安全概念，将经贸问题政治化、武器化，中方对此强烈不满，坚决反对。毛宁指出，这种保护主义措施，损害美国消费者的利益，无助于美国产业发展，破坏全球产供链稳定。中方将坚决维护自身的正当合法权益。（北京日报）",
+          "url": "https://wallstreetcn.com/livenews/3223989",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时33分"
         },
         {
           "title": "特朗普威胁古巴“并未结束”",
@@ -87,6 +110,18 @@
           "time_info": "[03时59分 ~ 08时54分]"
         },
         {
+          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34819160",
+          "source": "澎湃新闻",
+          "ranks": [
+            12,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时53分 ~ 15时33分]"
+        },
+        {
           "title": "打击古巴后特朗普称“不道歉”：美国自卫不需要他人许可",
           "url": "https://m.thepaper.cn/newsDetail_forward_34813245",
           "source": "澎湃新闻",
@@ -99,15 +134,26 @@
           "time_info": "[03时59分 ~ 08时54分]"
         },
         {
-          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34819160",
-          "source": "澎湃新闻",
+          "title": "美预测市场迎重大变局！特朗普签署法案：禁止针对战争等事件投注",
+          "url": "https://www.cls.cn/detail/2577868",
+          "source": "财联社热门",
           "ranks": [
-            12
+            8
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[08时53分 ~ 08时54分]"
+          "time_info": "[15时32分 ~ 15时33分]"
+        },
+        {
+          "title": "伊媒发布虚拟刺杀特朗普视频",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E5%AA%92%E5%8F%91%E5%B8%83%E8%99%9A%E6%8B%9F%E5%88%BA%E6%9D%80%E7%89%B9%E6%9C%97%E6%99%AE%E8%A7%86%E9%A2%91%23&t=31&band_rank=8&Refer=top",
+          "source": "微博",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "特朗普称其与普京通话 讨论俄乌战事",
@@ -121,6 +167,17 @@
           "time_info": "[03时59分 ~ 04时00分]"
         },
         {
+          "title": "伊朗官媒发布虚拟刺杀特朗普视频",
+          "url": "https://www.baidu.com/s?wd=%E4%BC%8A%E6%9C%97%E5%AE%98%E5%AA%92%E5%8F%91%E5%B8%83%E8%99%9A%E6%8B%9F%E5%88%BA%E6%9D%80%E7%89%B9%E6%9C%97%E6%99%AE%E8%A7%86%E9%A2%91",
+          "source": "百度热搜",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
+        },
+        {
           "title": "特朗普抱怨自己做什么都得不到认可",
           "url": "https://www.toutiao.com/trending/7725048576061833754/",
           "source": "今日头条",
@@ -130,6 +187,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[03时59分 ~ 04时00分]"
+        },
+        {
+          "title": "伊朗官媒发布虚拟刺杀特朗普视频",
+          "url": "https://www.toutiao.com/trending/7725224676133388810/",
+          "source": "今日头条",
+          "ranks": [
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "特朗普谈拒签芯片管制法案原因",
@@ -149,7 +217,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时54分"
         },
@@ -160,7 +228,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时54分"
         },
@@ -179,7 +247,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 9,
+      "match_count": 11,
       "titles": [
         {
           "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
@@ -191,6 +259,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[08时53分 ~ 08时54分]"
+        },
+        {
+          "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+          "url": "https://wallstreetcn.com/articles/3789207",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
@@ -270,13 +349,24 @@
           "time_info": "[03时59分 ~ 04时00分]"
         },
         {
+          "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
+          "url": "https://wallstreetcn.com/articles/3789262",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
+        },
+        {
           "title": "美股“七巨头”料将罕见录得年度下跌 全年市值合计或缩水2500亿美元",
           "url": "https://flash.jin10.com/detail/20261231073511942800",
           "source": "金十数据",
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时54分"
         }
@@ -284,29 +374,42 @@
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 7,
+      "match_count": 9,
       "titles": [
         {
           "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
           "url": "https://www.zhihu.com/question/2121637234361364601",
           "source": "知乎",
           "ranks": [
-            1
+            1,
+            11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时53分 ~ 08时54分]"
+          "appearance_count": 4,
+          "time_info": "[08时53分 ~ 15时33分]"
         },
         {
           "title": "模型被盗引发焦虑，谷歌拉响最高警报",
           "url": "https://news.ifeng.com/c/8zHgOFONKrf",
           "source": "凤凰网",
           "ranks": [
-            7
+            7,
+            8
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时59分 ~ 08时54分]"
+          "appearance_count": 6,
+          "time_info": "[03时59分 ~ 15时33分]"
+        },
+        {
+          "title": "黑客盯上的不止谷歌？Anthropic被曝遭遇类似网络攻击未遂",
+          "url": "https://www.cls.cn/detail/2577907",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
@@ -330,6 +433,17 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[03时59分 ~ 08时54分]"
+        },
+        {
+          "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞",
+          "url": "https://wallstreetcn.com/articles/3789259",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
         },
         {
           "title": "美联储即将发布会议纪要，美国三大股指、纳斯达克100指数指数跌幅扩大至1%，半导体指数跌1.6%。 CoreWeave跌超4.7%，Cerebras跌3.6%，Nebius跌2.9%，英伟达跌2.8%，蔚来跌2.2%，美光跌2%，谷歌A跌1.7%，苹果跌1.4%，Lumentum、SK海力士ADR、闪迪、阿斯麦ADR至少跌0.5%，理想涨0.4%，Anthropic涨0.7%，Ionq涨6.6%。 纳斯达克金龙中国指数跌1%，麦思智能跌逾14%，比特小鹿跌逾8%，POLIBELI跌逾8%，亚盛医药跌逾7%，小马智行跌逾5%。",
@@ -360,7 +474,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时54分"
         }
@@ -368,7 +482,7 @@
     },
     {
       "keyword_group": "伊朗",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "鲁比奥豪赌古巴，万斯深困伊朗，2028“鲁万之争”暗流涌动",
@@ -409,6 +523,57 @@
           "source": "今日头条",
           "ranks": [
             28
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[03时59分 ~ 04时00分]"
+        },
+        {
+          "title": "伊朗称有7艘油轮在霍尔木兹海峡以东触雷起火",
+          "url": "https://wallstreetcn.com/livenews/3223961",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时33分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "claude",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约",
+          "url": "https://wallstreetcn.com/articles/3789254",
+          "source": "华尔街见闻",
+          "ranks": [
+            4,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[08时53分 ~ 15时33分]"
+        },
+        {
+          "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
+          "url": "https://www.zhihu.com/question/2121886807457521907",
+          "source": "知乎",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时32分 ~ 15时33分]"
+        },
+        {
+          "title": "怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？",
+          "url": "https://www.zhihu.com/question/2121624287287173614",
+          "source": "知乎",
+          "ranks": [
+            13
           ],
           "is_new": false,
           "appearance_count": 2,
@@ -456,36 +621,8 @@
       ]
     },
     {
-      "keyword_group": "claude",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "SpaceX被曝蒸馏Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约",
-          "url": "https://wallstreetcn.com/articles/3789254",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时53分 ~ 08时54分]"
-        },
-        {
-          "title": "怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？",
-          "url": "https://www.zhihu.com/question/2121624287287173614",
-          "source": "知乎",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时59分 ~ 04时00分]"
-        }
-      ]
-    },
-    {
       "keyword_group": "金价",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "金价700多专柜1000多的原因",
@@ -498,6 +635,17 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[03时59分 ~ 08时54分]"
+        },
+        {
+          "title": "金十图示：2026年12月31日（周四）上海金午盘价为768.82元/克，较国际金价(765.73元/克)，高3.09元/克",
+          "url": "https://flash.jin10.com/detail/20261231150740623800",
+          "source": "金十数据",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "15时33分"
         }
       ]
     },
