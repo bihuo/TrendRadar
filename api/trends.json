@@ -1,11 +1,11 @@
 {
-  "generated_at": "2027-01-01T10:20:00.519378+08:00",
-  "total_titles_processed": 494,
+  "generated_at": "2027-01-01T18:43:31.838817+08:00",
+  "total_titles_processed": 726,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "特朗普",
-      "match_count": 31,
+      "match_count": 38,
       "titles": [
         {
           "title": "鲁比奥是美国打古巴背后重要推手？储殷：特朗普是为鲁比奥铺路",
@@ -19,15 +19,40 @@
           "time_info": "[05时39分 ~ 10时20分]"
         },
         {
-          "title": "特朗普禁止中国汽车进入美国市场",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
-          "source": "贴吧",
+          "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
+          "url": "https://wallstreetcn.com/articles/3789298",
+          "source": "华尔街见闻",
           "ranks": [
+            4,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时19分 ~ 18时43分]"
+        },
+        {
+          "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
+          "url": "https://www.cls.cn/detail/2579095",
+          "source": "财联社热门",
+          "ranks": [
+            2,
             4
           ],
           "is_new": false,
           "appearance_count": 3,
-          "time_info": "[05时39分 ~ 10时20分]"
+          "time_info": "[10时19分 ~ 18时43分]"
+        },
+        {
+          "title": "特朗普称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来",
+          "url": "https://news.ifeng.com/c/8zJAi2yJigJ",
+          "source": "凤凰网",
+          "ranks": [
+            5,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时19分 ~ 18时43分]"
         },
         {
           "title": "布油重返90美元 特朗普掀超级行情",
@@ -41,37 +66,27 @@
           "time_info": "[10时19分 ~ 10时20分]"
         },
         {
-          "title": "【早报】国常会重磅部署，要深入实施就业优先战略；特朗普：尚未决定是否打击伊朗",
-          "url": "https://www.cls.cn/detail/2579095",
-          "source": "财联社热门",
+          "title": "特朗普禁止中国汽车进入美国市场",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28389891&amp;topic_name=%E7%89%B9%E6%9C%97%E6%99%AE%E7%A6%81%E6%AD%A2%E4%B8%AD%E5%9B%BD%E6%B1%BD%E8%BD%A6%E8%BF%9B%E5%85%A5%E7%BE%8E%E5%9B%BD%E5%B8%82%E5%9C%BA",
+          "source": "贴吧",
           "ranks": [
-            2
+            4,
+            12
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
+          "appearance_count": 4,
+          "time_info": "[05时39分 ~ 18时43分]"
         },
         {
-          "title": "布油盘中涨超7%！特朗普被曝考虑再次大规模打击伊朗，后称尚未决定动武",
-          "url": "https://wallstreetcn.com/articles/3789298",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
-        },
-        {
-          "title": "特朗普称伊朗欺骗美国51年，英媒追问：多出来的4年从何而来",
-          "url": "https://news.ifeng.com/c/8zJAi2yJigJ",
+          "title": "特朗普：美国正在撤侨",
+          "url": "https://news.ifeng.com/c/8zKLFQgQP4r",
           "source": "凤凰网",
           "ranks": [
-            5
+            1
           ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         },
         {
           "title": "特朗普谈伊朗：暂无迫在眉睫的行动。",
@@ -80,7 +95,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -91,7 +106,7 @@
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -102,7 +117,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -124,7 +139,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -146,9 +161,21 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
+        },
+        {
+          "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 | 环球市场",
+          "url": "https://www.cls.cn/detail/2579094",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时19分 ~ 18时43分]"
         },
         {
           "title": "特朗普签署法案，禁止中国汽车进入美国市场！中方：将坚决维护自身的正当合法权益",
@@ -156,17 +183,6 @@
           "source": "华尔街见闻",
           "ranks": [
             8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
-        },
-        {
-          "title": "美国弗吉尼亚州因网络攻击宣布进入紧急状态 特朗普称尚未决定是否再袭伊朗 | 环球市场",
-          "url": "https://www.cls.cn/detail/2579094",
-          "source": "财联社热门",
-          "ranks": [
-            9
           ],
           "is_new": false,
           "appearance_count": 2,
@@ -190,7 +206,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -204,6 +220,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时39分"
+        },
+        {
+          "title": "特朗普：我们与中国的关系非常好",
+          "url": "https://www.baidu.com/s?wd=%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%8E%E4%B8%AD%E5%9B%BD%E7%9A%84%E5%85%B3%E7%B3%BB%E9%9D%9E%E5%B8%B8%E5%A5%BD",
+          "source": "百度热搜",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "特朗普称没听说伊朗多地爆炸",
+          "url": "https://www.toutiao.com/trending/7725744090377096767/",
+          "source": "今日头条",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         },
         {
           "title": "特朗普六度打击“台独”",
@@ -250,6 +288,17 @@
           "time_info": "05时39分"
         },
         {
+          "title": "特朗普称没听说伊朗多地爆炸",
+          "url": "https://wallstreetcn.com/livenews/3224607",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
           "title": "美国总统特朗普对NBC新闻表示，他已听取以色列情报简报，情报显示古巴无人机可能以他的海湖庄园为目标。",
           "url": "https://wallstreetcn.com/livenews/3224504",
           "source": "华尔街见闻-快讯",
@@ -259,6 +308,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时39分"
+        },
+        {
+          "title": "马斯克现身特朗普新年派对",
+          "url": "https://www.toutiao.com/trending/7725708895981650441/",
+          "source": "今日头条",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "马斯克带娃和女伴现身特朗普新年派对",
+          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%E5%B8%A6%E5%A8%83%E5%92%8C%E5%A5%B3%E4%BC%B4%E7%8E%B0%E8%BA%AB%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%B0%E5%B9%B4%E6%B4%BE%E5%AF%B9",
+          "source": "百度热搜",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         },
         {
           "title": "中方回应“特朗普签署中国汽车禁令”",
@@ -278,7 +349,7 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -344,27 +415,242 @@
           "ranks": [
             28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
+        },
+        {
+          "title": "特朗普跨年夜称和中国关系非常好",
+          "url": "https://wallstreetcn.com/livenews/3224593",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "伊朗",
+      "match_count": 19,
+      "titles": [
+        {
+          "title": "伊朗议长：美国一直把谈判当作骗人的工具，想的是吞并别国",
+          "url": "https://original.ifeng.com/c/8zJTvkzegxb",
+          "source": "凤凰网",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时39分 ~ 10时20分]"
+        },
+        {
+          "title": "伊朗外长在废墟前答凤凰：看不到美方诚意，他们内部有些混乱",
+          "url": "https://original.ifeng.com/c/8zKFTGbLIIb",
+          "source": "凤凰网",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗将举行地区国家外长会议",
+          "url": "https://wallstreetcn.com/livenews/3224620",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：伊朗从未干涉任何其他国家的内政",
+          "url": "https://flash.jin10.com/detail/20270101173303548800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部发言人巴加埃周四表示，伊朗打击的是对其发动袭击的来源地点，其军事打击不应被解读为对邻国的攻击。 伊朗很遗憾发现自己与一些邻国陷入对抗，但伊朗进行了自卫，德黑兰是在行使国际法赋予的自卫权。 否认伊朗向古巴提供无人机及其他防御性武器，称相关说法“完全不实”。 指责华盛顿违反国际法，并称2026年是试图复活殖民主义的一年。",
+          "url": "https://wallstreetcn.com/livenews/3224512",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时39分"
+        },
+        {
+          "title": "伊朗否认南部地区遭袭，美国否认打击伊朗",
+          "url": "https://wallstreetcn.com/livenews/3224560",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "10时20分"
+        },
+        {
+          "title": "伊朗外交部：以色列虽已更换政府 但本性难移",
+          "url": "https://flash.jin10.com/detail/20270101172510566800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：地区国家已看清谁真正追求和平与外交",
+          "url": "https://flash.jin10.com/detail/20270101172416793800",
+          "source": "金十数据",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：伊朗谈判期间两度遭袭 到底谁应感到羞愧？",
+          "url": "https://flash.jin10.com/detail/20270101171434791800",
+          "source": "金十数据",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：我们一直反复强调，伊朗采取的防御性打击绝不能被视为对邻国的攻击。根据国际法，我们有权在自卫过程中打击发动袭击的源头和起点。",
+          "url": "https://flash.jin10.com/detail/20270101171257544800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：当邻国领土违背国际法基本原则和睦邻友好原则，沦为对我们发动攻击的平台时，根据国际法以及基本的人道和理性原则，我们就有义务进行自卫。",
+          "url": "https://flash.jin10.com/detail/20270101171056678800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
+          "url": "https://wallstreetcn.com/livenews/3224502",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时39分"
+        },
+        {
+          "title": "伊朗外交部：我们深感遗憾，因为我们的邻国，特别是波斯湾南岸国家，竟然站到了我们的对立面。这从来都不是我们所希望看到的，我们始终将自己视为地区各国的友好伙伴。",
+          "url": "https://flash.jin10.com/detail/20270101171040484800",
+          "source": "金十数据",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外长称已准备好应对战争",
+          "url": "https://wallstreetcn.com/livenews/3224602",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗外交部：关于西亚地区的另一个重要问题是，依赖进口、依靠从国外购买装备来维持的安全体系并不能真正发挥作用，反而可能成为自身的负担，甚至成为整个地区的安全隐患。",
+          "url": "https://flash.jin10.com/detail/20270101171024733800",
+          "source": "金十数据",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "伊朗称捣毁一涉摩萨德武器走私网络",
+          "url": "https://wallstreetcn.com/livenews/3224548",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "10时20分"
+        },
+        {
+          "title": "伊朗外交部：伊朗向世界展示了一种全新的国家安全模式，即以人民为基础的安全模式。这种安全模式的支撑力量只有人民自身，以及伊朗青年通过自身努力研发和制造的装备与技术。",
+          "url": "https://flash.jin10.com/detail/20270101171016416800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "据伊通社（IRNA）：伊朗驻英国大使走访了亚美尼亚裔伊朗公民理查德·让的家中。理查德·让已被监禁二十多年，大使强调将继续向英国政府跟进，以改善他的健康状况和关押条件。",
+          "url": "https://flash.jin10.com/detail/20270101043930118800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时39分"
+        },
+        {
+          "title": "伊朗总统佩泽希齐扬：作为拥有悠久文明建设历史的民族，我们深知，真正的力量在于以负责任的方式行使权力。过去一年中，那些只懂得利用权力进行破坏、从未致力于建设的人，终将受到历史的谴责。",
+          "url": "https://flash.jin10.com/detail/20270101165541133800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 13,
+      "match_count": 14,
       "titles": [
-        {
-          "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
-          "url": "https://www.cls.cn/detail/2579083",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
-        },
         {
           "title": "周四（12月31日），美股行业ETF几乎全线溃败，全球航空业ETF收跌3.56%，半导体ETF跌1.4%，科技行业ETF、全球科技股指数ETF至多跌1.36%，网络股指数ETF跌0.66%，能源业ETF涨0.16%。 2026年全年，能源业ETF累计上涨44.13%，生物科技指数ETF涨28.87%，半导体ETF涨20.05%，医疗业ETF、日常消费品ETF、全球科技股指数ETF、科技行业ETF至少涨13.8%，可选消费ETF则跌1.32%，全球航空业ETF、区域银行ETF、银行业ETF至多跌5.39%。",
           "url": "https://wallstreetcn.com/livenews/3224522",
@@ -386,6 +672,18 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时39分"
+        },
+        {
+          "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
+          "url": "https://www.cls.cn/detail/2579083",
+          "source": "财联社热门",
+          "ranks": [
+            4,
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时19分 ~ 18时43分]"
         },
         {
           "title": "莫德纳全年涨约760%，Okta、戴尔、闪迪、派拓网络涨约180%，领跑标普500指数的成分股，Adobe、Salesforce、雅宝、甲骨文、ServiceNOW、耐克、Reddit、Coinbase等表现垫底。 2026年，标普累涨约5.9%，道指涨2.8%，纳指涨5%，均连涨四年。 四季度，美股费城半导体指数累跌26.5%，存储芯片指数跌41.6%，光通信网络指数跌30%，半导体设备指数跌30.6%，科技股七巨头指数跌13.3%、超大市值科技股指数跌10.2%。降息赢家指数跌5.9%。",
@@ -431,6 +729,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时39分"
+        },
+        {
+          "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
+          "url": "https://wallstreetcn.com/articles/3789343",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         },
         {
           "title": "美股周线、月线及季度表现全线承压 纳指本季度跌幅近9%",
@@ -494,81 +803,60 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         }
       ]
     },
     {
-      "keyword_group": "伊朗",
-      "match_count": 6,
+      "keyword_group": "Tibo chatgpt openai",
+      "match_count": 4,
       "titles": [
         {
-          "title": "伊朗议长：美国一直把谈判当作骗人的工具，想的是吞并别国",
-          "url": "https://original.ifeng.com/c/8zJTvkzegxb",
-          "source": "凤凰网",
+          "title": "OpenAI称突破理论物理",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E7%AA%81%E7%A0%B4%E7%90%86%E8%AE%BA%E7%89%A9%E7%90%86",
+          "source": "bilibili 热搜",
           "ranks": [
-            4
+            4,
+            18
           ],
           "is_new": false,
           "appearance_count": 3,
-          "time_info": "[05时39分 ~ 10时20分]"
+          "time_info": "[10时19分 ~ 18时43分]"
         },
         {
-          "title": "伊朗外交部发言人巴加埃周四表示，伊朗打击的是对其发动袭击的来源地点，其军事打击不应被解读为对邻国的攻击。 伊朗很遗憾发现自己与一些邻国陷入对抗，但伊朗进行了自卫，德黑兰是在行使国际法赋予的自卫权。 否认伊朗向古巴提供无人机及其他防御性武器，称相关说法“完全不实”。 指责华盛顿违反国际法，并称2026年是试图复活殖民主义的一年。",
-          "url": "https://wallstreetcn.com/livenews/3224512",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时39分"
-        },
-        {
-          "title": "伊朗否认南部地区遭袭，美国否认打击伊朗",
-          "url": "https://wallstreetcn.com/livenews/3224560",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
-        {
-          "title": "伊朗称霍尔木兹海峡附近发生四起油轮爆炸事件",
-          "url": "https://wallstreetcn.com/livenews/3224502",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时39分"
-        },
-        {
-          "title": "伊朗称捣毁一涉摩萨德武器走私网络",
-          "url": "https://wallstreetcn.com/livenews/3224548",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
-        {
-          "title": "据伊通社（IRNA）：伊朗驻英国大使走访了亚美尼亚裔伊朗公民理查德·让的家中。理查德·让已被监禁二十多年，大使强调将继续向英国政府跟进，以改善他的健康状况和关押条件。",
-          "url": "https://flash.jin10.com/detail/20270101043930118800",
+          "title": "据国际网络安全文摘：有研究人员发现，即使关闭AI训练和数据分析功能，ChatGPT桌面应用仍会向OpenAI发送用户的私人代码。免费版、Plus、Pro和Team账户均受到影响。一名研究人员设置了虚假的密码，然后在ChatGPT中输入“hi”。仅仅两秒后，OpenAI就收到了这些密码。该应用还发送了研究人员在其他程序中创建、且从未向ChatGPT提及过的文件。",
+          "url": "https://flash.jin10.com/detail/20270101051743347800",
           "source": "金十数据",
           "ranks": [
-            26
+            8
           ],
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时39分"
+        },
+        {
+          "title": "中国男子被困柬埔寨诈骗园区，偷偷向ChatGPT求助，成功逃脱",
+          "url": "https://news.ifeng.com/c/8zKPOgPbbWh",
+          "source": "凤凰网",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
+        },
+        {
+          "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想？",
+          "url": "https://www.zhihu.com/question/2122245020744996650",
+          "source": "知乎",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时43分"
         }
       ]
     },
@@ -584,8 +872,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
+          "appearance_count": 3,
+          "time_info": "[10时19分 ~ 18时43分]"
         },
         {
           "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
@@ -605,7 +893,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         }
@@ -637,34 +925,6 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[10时19分 ~ 10时20分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "Tibo chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "OpenAI称突破理论物理",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E7%AA%81%E7%A0%B4%E7%90%86%E8%AE%BA%E7%89%A9%E7%90%86",
-          "source": "bilibili 热搜",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[10时19分 ~ 10时20分]"
-        },
-        {
-          "title": "据国际网络安全文摘：有研究人员发现，即使关闭AI训练和数据分析功能，ChatGPT桌面应用仍会向OpenAI发送用户的私人代码。免费版、Plus、Pro和Team账户均受到影响。一名研究人员设置了虚假的密码，然后在ChatGPT中输入“hi”。仅仅两秒后，OpenAI就收到了这些密码。该应用还发送了研究人员在其他程序中创建、且从未向ChatGPT提及过的文件。",
-          "url": "https://flash.jin10.com/detail/20270101051743347800",
-          "source": "金十数据",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时39分"
         }
       ]
     },
